@@ -1,0 +1,1 @@
+Collect i before entering f; f ends life without i. On m, use the opposite direction. You can carry three items. Cross h leftward to spend i and leave h open. Collect v and w across f, return through h, then collect u and reach e with u, v and w.

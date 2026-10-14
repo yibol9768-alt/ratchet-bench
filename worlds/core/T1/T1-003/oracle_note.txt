@@ -1,0 +1,1 @@
+Avoid x. Collect i, then enter h to spend i and open h permanently. Entering m slides in the same direction until other ground or a wall. Enter g at displayed phase 0, 1 or 2; every action advances phase modulo 4. Collect v and w, then return to e holding both.

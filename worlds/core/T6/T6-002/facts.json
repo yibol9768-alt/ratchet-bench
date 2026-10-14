@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "quantity",
+    "required": true,
+    "statement": "Give suza two tasb before asking it for lebd.",
+    "quiz": {
+      "question": "What releases lebd from suza?",
+      "options": {
+        "A": "Two tasb gifts before the request.",
+        "B": "Two greetings.",
+        "C": "One tasb gift.",
+        "D": "Two panel gifts to sika.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Give sika the lebd obtained from suza before other gifts.",
+    "quiz": {
+      "question": "What introduces the player to sika?",
+      "options": {
+        "A": "Keeping lebd.",
+        "B": "Giving sika the lebd from suza.",
+        "C": "Greeting sika twice.",
+        "D": "Giving sika tasb.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "At vedt one tasb buys one panel item on the first swap and two on later swaps.",
+    "quiz": {
+      "question": "What does a later tasb swap at vedt return?",
+      "options": {
+        "A": "One unit as before.",
+        "B": "One of every panel item.",
+        "C": "Two units of the selected panel item.",
+        "D": "Two units of lebd.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "Use the first vedt swap for the panel item with an odd count.",
+    "quiz": {
+      "question": "Which panel column needs the first single-unit swap?",
+      "options": {
+        "A": "The leftmost column regardless of count.",
+        "B": "A column with an even count.",
+        "C": "Any column works equally.",
+        "D": "The column with an odd count.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Fill sika's panel before asking tizm for dern.",
+    "quiz": {
+      "question": "How are all marks lit?",
+      "options": {
+        "A": "Fill sika's panel and then ask tizm for dern.",
+        "B": "Ask sika for dern.",
+        "C": "Keep the panel items.",
+        "D": "Give dern to vedt.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Two failed requests for tizm's held stock end relations and the life.",
+    "quiz": {
+      "question": "What follows two failed requests to tizm?",
+      "options": {
+        "A": "Only the first request matters.",
+        "B": "Relations and the life end.",
+        "C": "A greeting restores the opportunity.",
+        "D": "The panel is cleared.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

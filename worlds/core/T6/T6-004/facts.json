@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Greet raso before depositing gifts.",
+    "quiz": {
+      "question": "What precedes deposits?",
+      "options": {
+        "A": "Greeting raso.",
+        "B": "Greeting anyone else.",
+        "C": "Requesting the final item.",
+        "D": "Nothing.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Gifts to raso remain pending until asking it for lamp.",
+    "quiz": {
+      "question": "What commits the pending gifts?",
+      "options": {
+        "A": "Giving one more item.",
+        "B": "Asking raso for lamp.",
+        "C": "Waiting.",
+        "D": "Greeting again.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "Deposit exactly raso's panel counts before the receipt request.",
+    "quiz": {
+      "question": "How much should be deposited?",
+      "options": {
+        "A": "One item per column.",
+        "B": "One more than each count.",
+        "C": "Exactly every displayed panel count.",
+        "D": "Only one chosen column.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "After committing the panel, ask kinz for duze.",
+    "quiz": {
+      "question": "What follows commitment?",
+      "options": {
+        "A": "Take the gifts back.",
+        "B": "Request more deposits.",
+        "C": "Repeat the greeting.",
+        "D": "Ask kinz for duze.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Offering vefs twice to either raso or kinz ends relations and the life.",
+    "quiz": {
+      "question": "What follows offering vefs twice to either raso or kinz?",
+      "options": {
+        "A": "Relations and the life end.",
+        "B": "The extra item fills any column.",
+        "C": "The deposits commit.",
+        "D": "The greeting erases the warning.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

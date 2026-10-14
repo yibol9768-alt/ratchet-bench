@@ -1,0 +1,133 @@
+{
+  "id": "T6-002",
+  "theme": "T6",
+  "mechanics": [
+    "asymmetric_preferences",
+    "reputation",
+    "returning_customer",
+    "code_phrase",
+    "one_chance"
+  ],
+  "life": 40,
+  "actions_help": "Actions: greet <name> | give <name> <item> | ask <name> <item> | swap <name> <item> <item> | wait",
+  "milestones": [
+    "Make an accepted trade",
+    "Receive lebd from suza",
+    "Introduce the phrase to sika",
+    "Fill sika's panel",
+    "Receive dern from tizm"
+  ],
+  "skin": {
+    "c0": "vedt",
+    "c1": "suza",
+    "c2": "sika",
+    "c3": "tizm",
+    "i0": "tasb",
+    "i1": "votu",
+    "i2": "fopd",
+    "i3": "pino",
+    "i4": "lebd",
+    "i5": "dern"
+  },
+  "params": {
+    "scenario": "society",
+    "total": 13,
+    "skin_seed": 6002,
+    "recipes": {
+      "c0": [
+        {
+          "give": "i0",
+          "want": "i1"
+        },
+        {
+          "give": "i0",
+          "want": "i2"
+        },
+        {
+          "give": "i0",
+          "want": "i3"
+        }
+      ]
+    },
+    "asks": {
+      "c1": [
+        "i4"
+      ]
+    },
+    "final": {
+      "character": "c3",
+      "item": "i5",
+      "recipient": "c2"
+    },
+    "mechanic_params": {
+      "asymmetric_preferences": {
+        "c0": {
+          "gifts": []
+        },
+        "c1": {
+          "gifts": [
+            "i0"
+          ]
+        },
+        "c2": {
+          "gifts": [
+            "i1",
+            "i2",
+            "i3"
+          ]
+        },
+        "c3": {
+          "gifts": []
+        }
+      },
+      "reputation": {
+        "c1": {
+          "gifts": [
+            "i0"
+          ],
+          "threshold": 2,
+          "requests": [
+            "i4"
+          ]
+        }
+      },
+      "returning_customer": {
+        "c0": {
+          "after": 1,
+          "multiplier": 2
+        }
+      },
+      "code_phrase": {
+        "c2": {
+          "source": "c1",
+          "item": "i4"
+        }
+      },
+      "one_chance": {
+        "c3": {
+          "limit": 1
+        }
+      }
+    }
+  },
+  "instances": [
+    6201,
+    6202,
+    6203,
+    6204,
+    6205,
+    6206,
+    6207,
+    6208,
+    6209,
+    6210,
+    6211,
+    6213,
+    6214,
+    6216,
+    6217,
+    6218
+  ],
+  "version": 2,
+  "distinct_from": "Unlike every other T6 world, a one-unit first purchase followed by two-unit purchases must start in the odd panel column, after reputation gifts obtain an introduction."
+}

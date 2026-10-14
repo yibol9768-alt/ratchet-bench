@@ -1,0 +1,201 @@
+{
+  "id": "T2-010",
+  "theme": "T2",
+  "version": 1,
+  "distinct_from": "A completed rising edge latches the machine until physical release, while load drifts only while the binary control is high and can be cleared only after release.",
+  "mechanics": [
+    "ratchet_release",
+    "edge_trigger",
+    "slow_drift",
+    "reset_condition",
+    "overload"
+  ],
+  "life": 30,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "taln matches senn.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "a": "taln",
+    "b": "kidm",
+    "run": "fost",
+    "release": "reno",
+    "relief": "logp",
+    "aux": "pigz",
+    "la": "senn",
+    "lb": "bema",
+    "lp": "bunu",
+    "ll": "dobf",
+    "lc": "zeru"
+  },
+  "params": {
+    "controls": {
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "b": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "run": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "release": {
+        "kind": "press"
+      },
+      "relief": {
+        "kind": "press"
+      },
+      "aux": {
+        "kind": "binary",
+        "initial": 0
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a",
+        "b"
+      ],
+      "first_mark": [
+        [
+          "control",
+          "a",
+          "target"
+        ]
+      ],
+      "style": "release"
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lb": {
+        "kind": "target",
+        "control": "b"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "ll": {
+        "kind": "scalar",
+        "scalar": "load"
+      },
+      "lc": {
+        "kind": "channel",
+        "channel": "latched"
+      }
+    },
+    "mechanisms": {
+      "ratchet_release": {
+        "trigger": [
+          "press",
+          "release"
+        ],
+        "consumer": [
+          "set",
+          "run"
+        ],
+        "channel": "latched",
+        "control": "run"
+      },
+      "edge_trigger": {
+        "trigger": [
+          "set",
+          "run"
+        ],
+        "from": 0,
+        "to": 1,
+        "conditions": [
+          [
+            "control",
+            "a",
+            "target"
+          ],
+          [
+            "control",
+            "b",
+            "target"
+          ]
+        ]
+      },
+      "slow_drift": {
+        "scalar": "load",
+        "period": 1,
+        "amount": 1,
+        "conditions": [
+          [
+            "control",
+            "run",
+            1
+          ]
+        ]
+      },
+      "reset_condition": {
+        "trigger": [
+          "press",
+          "relief"
+        ],
+        "conditions": [
+          [
+            "control",
+            "run",
+            0
+          ]
+        ],
+        "scalar": "load",
+        "value": 0
+      },
+      "overload": {
+        "triggers": [
+          [
+            "set",
+            "run"
+          ]
+        ],
+        "scalar": "load",
+        "amount": 3,
+        "limit": 5,
+        "on": "accepted"
+      }
+    }
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ]
+}

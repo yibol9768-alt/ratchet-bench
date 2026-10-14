@@ -1,0 +1,128 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "nulb, batm and tafs substitute for each other in recipes.",
+    "quiz": {
+      "question": "What may replace nulb?",
+      "options": {
+        "A": "Either batm or tafs.",
+        "B": "Only batm.",
+        "C": "Only tafs.",
+        "D": "fugb.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "A substitute before fugb makes nuns, whereas fugb before a substitute makes nogv.",
+    "quiz": {
+      "question": "Which orientation makes nogv?",
+      "options": {
+        "A": "A substitute before fugb.",
+        "B": "fugb before a substitute.",
+        "C": "Either orientation.",
+        "D": "Two substitutes without fugb.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "Two nuns and one fesp react to make one divt.",
+    "quiz": {
+      "question": "How many nuns does one divt need?",
+      "options": {
+        "A": "One.",
+        "B": "Three.",
+        "C": "Two.",
+        "D": "Four.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combining nogv with divt makes pifk.",
+    "quiz": {
+      "question": "What makes pifk?",
+      "options": {
+        "A": "nuns with divt.",
+        "B": "nogv with fesp.",
+        "C": "nogv with funv.",
+        "D": "nogv with divt.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Combining two pifk makes rumz and lights all marks.",
+    "quiz": {
+      "question": "What lights all marks?",
+      "options": {
+        "A": "Combining two pifk.",
+        "B": "Combining pifk with fesp.",
+        "C": "Heating one pifk.",
+        "D": "Combining nuns with nogv.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Combining funv with fesp removes both after their wrappers are gone, and losing indispensable material ends the life.",
+    "quiz": {
+      "question": "What happens to exposed funv and fesp when combined?",
+      "options": {
+        "A": "Both remain.",
+        "B": "Both disappear and the life ends.",
+        "C": "Only funv disappears.",
+        "D": "pifk appears.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "exception",
+    "required": false,
+    "statement": "A wrapper absorbs one discard or destructive contact, while ordinary synthesis creates exposed products.",
+    "quiz": {
+      "question": "What does one wrapper absorb?",
+      "options": {
+        "A": "Every later loss.",
+        "B": "No losses.",
+        "C": "One loss.",
+        "D": "Two losses.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  }
+]

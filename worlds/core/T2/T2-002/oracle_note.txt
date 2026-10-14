@@ -1,0 +1,1 @@
+For tald and nosm, off, dim, bright and blink mean 0, 1, 2 and 3. Repeat four times: read the lamps, set fedu from tald, then pipg from nosm, press bazt once, then press metb. These three setup actions separate metb presses; shorter gaps end life. A fifth metb press ends life.

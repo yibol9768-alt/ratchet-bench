@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Heating C irreversibly makes W.",
+    "quiz": {
+      "question": "How is W made?",
+      "options": {
+        "A": "Heat C.",
+        "B": "Cool C.",
+        "C": "Combine C with P.",
+        "D": "Drop C.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "W must be hot to make R, and all W must be used before R can make N.",
+    "quiz": {
+      "question": "When can you make N?",
+      "options": {
+        "A": "While any W remains.",
+        "B": "After using all hot W to make R.",
+        "C": "After cooling all W.",
+        "D": "Before making R.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine W with P for R, R with P for N, N with P for T, and T with P for A.",
+    "quiz": {
+      "question": "How do later intermediates reach A?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 8 A lights all marks.",
+    "quiz": {
+      "question": "How many A must you make?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Ten.",
+        "D": "Eight.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 8 A impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Keep it for the listed recipes.",
+        "B": "Drop a unit before every reaction.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

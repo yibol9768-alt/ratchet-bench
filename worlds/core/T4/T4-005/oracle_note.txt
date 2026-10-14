@@ -1,0 +1,1 @@
+Run bupv first. For each row under [, find the row under ] with the same X. Run zeva with the [ row first and the ] row second; it adds their Y values and consumes the [ row. Unequal X ends life after initialization. After all six pairs, run gobu.

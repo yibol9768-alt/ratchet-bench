@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "quantity",
+    "required": true,
+    "statement": "Whenever a panel item is held, give that item to zufr as the next action before any further purchase.",
+    "quiz": {
+      "question": "A reply ended with a purchase and you still hold that panel item; what must be the next action?",
+      "options": {
+        "A": "Give the held item to zufr.",
+        "B": "Keep the carried item.",
+        "C": "Ask for a different column while still carrying it.",
+        "D": "Greet the supplier.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Buy only an item still needed by zufr and repeat deliveries until both numbers of every panel fraction match.",
+    "quiz": {
+      "question": "How many gifts should each column receive?",
+      "options": {
+        "A": "One per column.",
+        "B": "Continue until both numbers in every panel fraction match.",
+        "C": "One more than its count.",
+        "D": "Any distribution with the same total.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Panel gifts to zufr build the trust required by geka.",
+    "quiz": {
+      "question": "Whose trust enables the final request?",
+      "options": {
+        "A": "Trust from supplier greetings.",
+        "B": "Trust from rival purchases.",
+        "C": "Trust accumulated by panel gifts to the recipient.",
+        "D": "Trust from waiting.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "After exact panel deliveries, ask geka for vazs.",
+    "quiz": {
+      "question": "What is the final action?",
+      "options": {
+        "A": "Give the panel items back.",
+        "B": "Ask for the final item before delivery.",
+        "C": "Trade twice with the rival.",
+        "D": "Ask geka for vazs after the panel is full.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Two attempts to buy while carrying a panel item or two trades with pazo end essential relations and the life.",
+    "quiz": {
+      "question": "What ends essential relations?",
+      "options": {
+        "A": "Repeated purchases above capacity or two rival trades.",
+        "B": "Delivering a carried panel item.",
+        "C": "A supplier greeting.",
+        "D": "Completing exact counts.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "tadi must stay at 1 before every operation.",
+    "quiz": {
+      "question": "What position must tadi have before an operation?",
+      "options": {
+        "A": "1.",
+        "B": "0.",
+        "C": "Either 0 or 1.",
+        "D": "It must alternate.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The rufz and ratk states off, dim, bright and blink mean tilt and gumu positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "0.",
+        "B": "2.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Set tilt from rufz and then gumu from ratk before each rise of takp.",
+    "quiz": {
+      "question": "Which dial should be set first?",
+      "options": {
+        "A": "gumu, then tilt.",
+        "B": "Only tilt.",
+        "C": "tilt, then gumu.",
+        "D": "Only gumu.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "danger",
+    "required": true,
+    "statement": "Press dapp once before each rise because loading an occupied slot stops everything.",
+    "quiz": {
+      "question": "What happens if dapp is pressed twice without spending the load?",
+      "options": {
+        "A": "The second load is ignored.",
+        "B": "Two operations complete.",
+        "C": "The load is doubled.",
+        "D": "Everything stops.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "quantity",
+    "required": true,
+    "statement": "A 0-to-1 rise of takp spends one load, and takp must return to 0 between rises.",
+    "quiz": {
+      "question": "How is another rise prepared after takp reaches 1?",
+      "options": {
+        "A": "Return takp to 0 and load once.",
+        "B": "Set takp to 1 again without returning to 0.",
+        "C": "Load twice.",
+        "D": "Wait while takp stays at 1.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching 0-to-1 rises of takp light all marks.",
+    "quiz": {
+      "question": "What lights all marks?",
+      "options": {
+        "A": "Four presses of dapp.",
+        "B": "Four matching rises of takp from 0 to 1.",
+        "C": "Leaving takp at 1.",
+        "D": "Four changes from 1 to 0.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

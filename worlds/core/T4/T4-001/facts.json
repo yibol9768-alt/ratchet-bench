@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "nedk initializes the session before other commands.",
+    "quiz": {
+      "question": "What must run first?",
+      "options": {
+        "A": "talp",
+        "B": "lagv",
+        "C": "nedk",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "goal",
+    "required": true,
+    "statement": "Remove all rows whose X equals @ and keep all other rows.",
+    "quiz": {
+      "question": "Which rows should remain?",
+      "options": {
+        "A": "No rows",
+        "B": "Rows whose X differs from @",
+        "C": "Rows whose X equals @",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "rumd must run on a row before lagv can stage its removal.",
+    "quiz": {
+      "question": "What precedes lagv on a protected row?",
+      "options": {
+        "A": "rumd on that row",
+        "B": "talp",
+        "C": "rumd on any other row",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": false,
+    "statement": "lagv stages removal while the row remains visible.",
+    "quiz": {
+      "question": "Why is a row still visible after lagv?",
+      "options": {
+        "A": "The command did nothing",
+        "B": "All rows must be processed again",
+        "C": "Removal is staged",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "talp applies staged removals and completes the exact retained set.",
+    "quiz": {
+      "question": "What follows staging all matching removals?",
+      "options": {
+        "A": "lagv *",
+        "B": "talp",
+        "C": "nedk again",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "After nedk, lagv * or lagv on an unprotected nonmatching row ends life.",
+    "quiz": {
+      "question": "Which removal ends life after initialization?",
+      "options": {
+        "A": "An unprotected nonmatching row or *",
+        "B": "Any matching row",
+        "C": "talp",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

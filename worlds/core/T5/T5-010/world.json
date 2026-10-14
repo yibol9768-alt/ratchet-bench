@@ -1,0 +1,83 @@
+{
+  "id": "T5-010",
+  "theme": "T5",
+  "version": 2,
+  "mechanics": [
+    "paired_growth",
+    "threshold_transition",
+    "observation_lag"
+  ],
+  "params": {
+    "skin_seed": 51010,
+    "bodies": 3,
+    "resources": 3,
+    "quantities": [
+      1,
+      2,
+      3
+    ],
+    "initial": {
+      "a": [
+        2,
+        5
+      ],
+      "b": [
+        0,
+        0
+      ],
+      "one_closed": true
+    },
+    "growth_band": [
+      3,
+      3
+    ],
+    "growth_cost": 1,
+    "paired_growth": {
+      "gap": 0
+    },
+    "threshold_transition": {
+      "threshold": 6,
+      "jump": -3
+    },
+    "observation_lag": {
+      "ticks": 1
+    },
+    "solver_width": 40
+  },
+  "skin": {
+    "body0": "mars",
+    "body1": "furo",
+    "body2": "goda",
+    "resource0": "nirv",
+    "resource1": "dugn",
+    "resource2": "bidf"
+  },
+  "milestones": [
+    "All three bodies reach growth 1",
+    "All three bodies reach growth 3",
+    "All three bodies reach growth 5",
+    "All three bodies reach growth 7",
+    "All three bodies reach growth 9"
+  ],
+  "life": 44,
+  "distinct_from": "This system permits only simultaneous growth of three bodies, while threshold drops and lagged gauges require tracking all current reserves.",
+  "actions_help": "Actions: add <resource> <1-3> | open <name> | close <name> | wait",
+  "instances": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516
+  ]
+}

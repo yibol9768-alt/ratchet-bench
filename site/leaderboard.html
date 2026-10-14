@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leaderboard · RATCHET</title>
+<meta name="description" content="How much of what an agent learns survives a 300-character handoff. Scores, handoff loss and cost for every model.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
+</head><body>
+<main>
+  <h1><span class="amber">$</span> ratchet --leaderboard</h1>
+  <p class="dim">Each model plays every world eight times in a row. In <span class="amber">Relay</span> a fresh agent plays each life and
+  sees only a 300-character note from the previous one; in <span style="color:var(--memory)">Memory</span> one agent keeps
+  everything. The gap between them is the <b>handoff loss</b>. Scores are marks (0–5) averaged over lives 5–8.</p>
+
+  <section class="panel"><span class="tag">cost × performance <span class="dim">— hover a stick, click to open</span></span>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;margin-bottom:6px">
+      <div class="legend" style="margin:0">
+        <span><i style="background:var(--relay);height:10px;width:10px;border-radius:50%"></i>Relay</span>
+        <span><i style="background:var(--memory);height:10px;width:10px"></i>Memory</span>
+        <span><i style="border:1.6px solid var(--solo);height:10px;width:10px;border-radius:50%;background:none"></i>Solo</span>
+        <span><i style="background:var(--oracle);height:10px;width:10px;clip-path:polygon(50% 0,100% 100%,0 100%)"></i>Oracle</span>
+        <span class="dim">stick length = handoff loss</span>
+      </div>
+      <div style="display:flex;gap:8px">
+        <div class="seg" id="ysel"><button data-v="score" class="on">score</button><button data-v="share">share lost</button></div>
+        <div class="seg" id="xsel"><button data-v="life" class="on">per life</button><button data-v="seq">per sequence</button></div>
+      </div>
+    </div>
+    <div id="cp"></div>
+    <p class="faint" style="font-size:12.5px;margin-top:8px">Costs are token counts from our runs × each provider's public list price
+      (<span id="pricedate"></span>), not what we paid. DeepSeek runs on our own GPUs; its cost uses DeepSeek's standard API price.</p>
+  </section>
+
+  <section class="panel"><span class="tag">ranking <span class="dim">— click a header to sort · <kbd>j</kbd>/<kbd>k</kbd> to move</span></span>
+    <div class="scroll-x"><table class="tbl" id="lb"></table></div>
+    <p class="faint" style="font-size:12.5px;margin-top:10px">loss = Memory − Relay with a 95% bootstrap interval over worlds ·
+      share = loss / (Memory − Solo) · rate = the Memory life that equals Relay's eighth generation · goal = lives that light all five marks (Relay / Memory).
+      † DeepSeek: worlds with all four conditions so far.</p>
+  </section>
+
+  <section class="panel"><span class="tag">eight lives</span>
+      <div class="cards" id="curves" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr));cursor:default"></div>
+      <div class="legend"><span><i style="background:var(--memory)"></i>memory</span><span><i style="background:var(--relay)"></i>relay</span>
+        <span><i style="background:var(--compact)"></i>compaction*</span><span><i style="background:var(--record)"></i>record*</span></div>
+    </section>
+    <section class="panel"><span class="tag">where the loss falls <span class="dim">— loss by theme</span></span>
+      <div id="heat"></div>
+      <p class="faint" style="font-size:12.5px">Strong models lose on machines and crafts, where a rule ends a life without saying why.
+        Weaker models lose on tools and trades, which stronger models find easy.</p>
+    </section>
+  </div>
+
+  <section class="panel" id="detail" hidden><span class="tag" id="dtag">model</span><div id="dbody"></div></section>
+</main>
+<script type="module" src="assets/js/pages/leaderboard.js"></script>
+</body></html>

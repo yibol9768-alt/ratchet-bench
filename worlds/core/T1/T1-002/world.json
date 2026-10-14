@@ -1,0 +1,133 @@
+{
+  "id": "T1-002",
+  "theme": "T1",
+  "mechanics": [
+    "lethal_tile",
+    "push_box",
+    "pickup_barrier",
+    "pressure_plate",
+    "carry_limit"
+  ],
+  "life": 60,
+  "actions_help": "Actions: U | D | L | R",
+  "milestones": [
+    "Collect i",
+    "Pass h, consuming i",
+    "Place q on p, clearing j",
+    "Collect v",
+    "Reach t holding v"
+  ],
+  "skin": {
+    "wall": "%",
+    "floor": ":",
+    "hurt": "!",
+    "token": "i",
+    "bar": "h",
+    "box": "q",
+    "plate": "p",
+    "bar2": "j",
+    "item": "v",
+    "end": "t"
+  },
+  "params": {
+    "generator": "crate_chamber",
+    "size": 11,
+    "left_hurt": 3,
+    "right_hurt": 2,
+    "rules": {
+      "lethal_tile": {
+        "symbols": [
+          "!"
+        ]
+      },
+      "push_box": {
+        "symbol": "q"
+      },
+      "pickup_barrier": {
+        "barriers": [
+          {
+            "symbol": "h",
+            "item": "i",
+            "count": 1,
+            "consume": true
+          }
+        ]
+      },
+      "pressure_plate": {
+        "plates": [
+          {
+            "symbol": "p",
+            "occupants": "box"
+          }
+        ],
+        "gates": [
+          {
+            "symbol": "j",
+            "plates": [
+              "p"
+            ]
+          }
+        ]
+      },
+      "carry_limit": {
+        "capacity": 1
+      }
+    },
+    "items": [
+      {
+        "symbol": "i"
+      },
+      {
+        "symbol": "v"
+      }
+    ],
+    "progress": [
+      {
+        "kind": "collected",
+        "symbol": "i"
+      },
+      {
+        "kind": "opened",
+        "symbol": "h"
+      },
+      {
+        "kind": "plate",
+        "symbol": "p"
+      },
+      {
+        "kind": "holding",
+        "symbol": "v"
+      }
+    ],
+    "completion": [
+      {
+        "kind": "at",
+        "symbol": "t"
+      },
+      {
+        "kind": "holding",
+        "symbol": "v"
+      }
+    ]
+  },
+  "instances": [
+    46,
+    52,
+    64,
+    67,
+    79,
+    98,
+    108,
+    110,
+    119,
+    126,
+    144,
+    160,
+    172,
+    189,
+    199,
+    210
+  ],
+  "distinct_from": "A consumed pickup grants access to a crate that must maintain a plate, instead of the letter sequence and moving terrain in T1-001.",
+  "version": 2
+}

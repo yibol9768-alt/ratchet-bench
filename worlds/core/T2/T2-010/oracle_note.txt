@@ -1,0 +1,1 @@
+On senn and bema, off/dim/bright/blink mean taln and kidm 0/1/2/3. Match both dials, then raise fost from 0 to 1. After each rise, press reno to lower fost, then press logp to clear load. Operations and moves with fost at 1 add load; load over 5 stops everything. Four matching rises light all marks.

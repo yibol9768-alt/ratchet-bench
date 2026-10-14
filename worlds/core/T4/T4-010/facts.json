@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "fivg 1 enables exchanges.",
+    "quiz": {
+      "question": "What enables exchanges?",
+      "options": {
+        "A": "fivg 0",
+        "B": "kira",
+        "C": "fivg 1",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "goal",
+    "required": true,
+    "statement": "Exchange X across every reciprocal Y pair exactly once.",
+    "quiz": {
+      "question": "Which rows form a pair?",
+      "options": {
+        "A": "Rows with equal X",
+        "B": "Rows naming each other in Y",
+        "C": "Adjacent listed rows",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "gofn takes a [ row then its ] partner and exchanges both X values.",
+    "quiz": {
+      "question": "Which arguments exchange one pair?",
+      "options": {
+        "A": "The [ row, then its ] partner",
+        "B": "The ] row, then its [ partner",
+        "C": "One command on each member",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": false,
+    "statement": "The Y links remain unchanged during an exchange.",
+    "quiz": {
+      "question": "What happens to Y?",
+      "options": {
+        "A": "It swaps with X",
+        "B": "It is exchanged between rows",
+        "C": "It stays unchanged",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "A mismatched or repeated pair ends life in mode 1.",
+    "quiz": {
+      "question": "What happens on a mismatched or repeated pair?",
+      "options": {
+        "A": "Nothing happens",
+        "B": "Life ends",
+        "C": "It completes the pair",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "After every pair is exchanged, fivg 0 then kira completes the store.",
+    "quiz": {
+      "question": "What follows exchanging every pair?",
+      "options": {
+        "A": "fivg 0 then kira",
+        "B": "kira",
+        "C": "fivg 1 then kira",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The tald and nosm states off, dim, bright and blink mean fedu and pipg positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Before every metb press, read the current lamps and set fedu from tald and then pipg from nosm.",
+    "quiz": {
+      "question": "In what order should the dials be set before metb?",
+      "options": {
+        "A": "pipg first, then fedu.",
+        "B": "fedu from tald, then pipg from nosm.",
+        "C": "Set only fedu.",
+        "D": "Set both once at the start.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Press bazt once in each round after setting the dials to make vipo match zism.",
+    "quiz": {
+      "question": "What should follow the two dial settings in each round?",
+      "options": {
+        "A": "Press metb anyway.",
+        "B": "Change pipg.",
+        "C": "Press bazt once to make vipo match zism.",
+        "D": "Wait without changing anything.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "danger",
+    "required": true,
+    "statement": "The fedu setting, pipg setting and bazt press provide the three intervening actions required between metb presses.",
+    "quiz": {
+      "question": "What must separate two metb presses?",
+      "options": {
+        "A": "No moves.",
+        "B": "One move.",
+        "C": "The dials may be left unchanged instead.",
+        "D": "At least 3 moves.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching metb operations light all marks.",
+    "quiz": {
+      "question": "How many matching metb operations light all marks?",
+      "options": {
+        "A": "Four.",
+        "B": "One.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "The fifth metb press stops everything, even if earlier presses did not advance.",
+    "quiz": {
+      "question": "Which metb attempts count toward the four-press allowance?",
+      "options": {
+        "A": "Only matching attempts.",
+        "B": "All attempts.",
+        "C": "Only attempts after the first mark.",
+        "D": "Only attempts with vipo bright.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

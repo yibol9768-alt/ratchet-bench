@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Greet sekf before asking it for poff.",
+    "quiz": {
+      "question": "What precedes obtaining the introduction item?",
+      "options": {
+        "A": "Greeting sekf.",
+        "B": "Greeting only the recipient.",
+        "C": "Giving the final item.",
+        "D": "Waiting twice.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Give zamf the poff obtained from sekf before other deliveries.",
+    "quiz": {
+      "question": "What introduces the recipient?",
+      "options": {
+        "A": "Keeping the introduction item.",
+        "B": "Giving it the poff obtained from sekf.",
+        "C": "Greeting the supplier.",
+        "D": "Giving a panel item first.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "At golg, two pomk buy one panel item.",
+    "quiz": {
+      "question": "What is each purchase's input cost?",
+      "options": {
+        "A": "One pomk.",
+        "B": "One of every panel item.",
+        "C": "Two pomk.",
+        "D": "The introduction item.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "After each swap give the item to zamf, fill its panel, and then ask votz for rigr.",
+    "quiz": {
+      "question": "Which purchase and delivery pattern completes the route?",
+      "options": {
+        "A": "Make all purchases consecutively.",
+        "B": "Deliver only one of each item.",
+        "C": "Return every purchase to the supplier.",
+        "D": "Swap, deliver, repeat until the panel is full, then request the final item.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "A visit to golg on consecutive moves causes a refusal, and a second such refusal ends relations and the life.",
+    "quiz": {
+      "question": "What keeps supplier relations available?",
+      "options": {
+        "A": "Put a move elsewhere between visits.",
+        "B": "Repeat the greeting instead of leaving.",
+        "C": "Visit twice consecutively.",
+        "D": "Wait until after all consecutive visits.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

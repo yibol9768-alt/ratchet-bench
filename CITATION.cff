@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use RATCHET, please cite it as below."
+title: "RATCHET: Agents Cannot Hand Over What They Have Not Yet Understood"
+type: software
+version: 0.1.0
+authors:
+  - name: "Anonymous"
+license: MIT
+keywords: [benchmark, agents, handoff, memory, compaction, interactive environments]

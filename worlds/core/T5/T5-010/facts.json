@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "goal",
+    "required": true,
+    "statement": "All three b values must reach 9.",
+    "quiz": {
+      "question": "When is care finished?",
+      "options": {
+        "A": "When all three b values reach 9.",
+        "B": "When any two b values reach 9.",
+        "C": "When all a values reach 9.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "nirv feeds mars, dugn feeds furo and bidf feeds goda by the added quantity.",
+    "quiz": {
+      "question": "Which body does dugn feed?",
+      "options": {
+        "A": "mars.",
+        "B": "furo.",
+        "C": "goda.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "All bodies open at a=3 spend 1 a for 1 b together.",
+    "quiz": {
+      "question": "When can the bodies grow?",
+      "options": {
+        "A": "One at a time at any a.",
+        "B": "Only after a separate wait after the final feed.",
+        "C": "Together when all are open at a=3.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Reaching a=6 from below removes 3 a.",
+    "quiz": {
+      "question": "How can a=4 or 5 be brought to 3?",
+      "options": {
+        "A": "Add enough to reach 6, triggering a loss of 3 a.",
+        "B": "Wait for ordinary drain.",
+        "C": "Close the body to lower a.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "quantity",
+    "required": true,
+    "statement": "Track current a using actions because numeric gauges show the previous tick.",
+    "quiz": {
+      "question": "How should a feed be tracked?",
+      "options": {
+        "A": "Treat the next reading as current.",
+        "B": "Update current a yourself rather than treating the next reading as current.",
+        "C": "Assume feeds do nothing if the next reading is unchanged.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Keep a between 1 and 9.",
+    "quiz": {
+      "question": "Which a values must be avoided?",
+      "options": {
+        "A": "Only values above 9.",
+        "B": "Only values below 1.",
+        "C": "Values below 1 or above 9.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  }
+]

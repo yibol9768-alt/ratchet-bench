@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper · RATCHET</title>
+<meta name="description" content="Agents Cannot Hand Over What They Have Not Yet Understood — abstract, figures and citation.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
+<style>.fig { background: #fff; border: 1px solid var(--line2); padding: 8px; border-radius: var(--r); } .fig img { width: 100%; display: block; }</style>
+</head><body>
+<main>
+  <h1><span class="amber">$</span> cat paper/abstract.md</h1>
+  <h2 style="font-size:24px;margin-top:18px">Agents Cannot Hand Over What They Have Not Yet Understood</h2>
+  <p class="dim">Anonymous authors · under review · <span class="faint">PDF and arXiv link will appear here</span></p>
+  <section class="panel"><span class="tag">abstract</span>
+    <p>Agents that work beyond a single context window, or in teams, hand their work to a successor as a short written summary.
+      Evaluation has focused on whether an agent can solve a task, and relatively little is known about how much of what an agent
+      has learned survives being written down. We study this in 56 interactive worlds with hidden rules, where an agent that is told
+      nothing fails and an agent given a 300-character statement of the rules succeeds. We compare one agent that plays eight lives
+      and keeps its whole history with a chain of eight agents that each play one life and inherit a 300-character note.</p>
+    <p>All six models we test learn less in the chain: after eight generations it stands where the single agent stood after about
+      four lives. Controlled variants of the chain decompose this <b class="amber">handoff loss</b> into three components: none from
+      changing the agent, a loss from compressing to 300 characters, and, on the worlds where the loss is large, a larger loss from
+      compressing repeatedly. When each note is written from the full record of earlier lives instead of from the previous note,
+      the same 300 characters recover 70% to 83% of the loss for the two strongest models. The loss appears in every model we test
+      and is not alleviated by instructing the writer to record evidence, to revise the inherited note, or to keep a structured ledger.
+      When the screen instead names the rule that ended each life, the loss on the hardest worlds disappears.</p>
+    <p>In simpler terms, an agent cannot hand over what it has not yet understood: a note holds what its writer has worked out, and
+      a rule that takes several lives to see is lost with the lives that were not passed on.</p>
+  </section>
+  <section class="panel"><span class="tag">figure 1 <span class="dim">— two chains on the same world</span></span><div class="fig"><img src="assets/img/fig1_teaser.svg" alt="Relay and Compaction relay notes on world T2-005, and mean marks per life"></div></section>
+  <section class="panel"><span class="tag">the worlds</span><div class="fig"><img src="assets/img/fig3_worlds.svg" alt="Six themes and one world in full"></div></section>
+  <section class="panel"><span class="tag">six conditions and the decomposition</span><div class="fig"><img src="assets/img/fig2_protocol.svg" alt="The six conditions and what each step of the handoff costs"></div></section>
+  <section class="panel"><span class="tag">cite</span>
+    <button class="btn copy" id="cp">copy</button>
+<pre class="code" id="bib">@misc{ratchet2026,
+  title  = {Agents Cannot Hand Over What They Have Not Yet Understood},
+  author = {Anonymous},
+  year   = {2026},
+  note   = {RATCHET benchmark}
+}</pre>
+  </section>
+</main>
+<script type="module">
+import { shell, qs } from "./assets/js/shell.js"; shell("paper");
+qs("#cp").onclick = async () => { try { await navigator.clipboard.writeText(qs("#bib").textContent); qs("#cp").textContent = "copied"; } catch {} };
+</script>
+</body></html>

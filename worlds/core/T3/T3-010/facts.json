@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Every reaction requires a hot first item.",
+    "quiz": {
+      "question": "What should you do if the first item is ambient?",
+      "options": {
+        "A": "Heat it before combining.",
+        "B": "Cool it before combining.",
+        "C": "Combine it twice without heating.",
+        "D": "Drop it.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "quantity",
+    "required": true,
+    "statement": "Q spends its charge in each reaction and cooling restores one charge.",
+    "quiz": {
+      "question": "How can a spent Q be reused?",
+      "options": {
+        "A": "Heat it first.",
+        "B": "Cool it first.",
+        "C": "Drop it first.",
+        "D": "Use it immediately without processing.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine I with Q for O, O with Q for K, K with Q for S, and S with Q for B.",
+    "quiz": {
+      "question": "How do later intermediates reach B?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 4 B lights all marks.",
+    "quiz": {
+      "question": "How many B must you make?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Ten.",
+        "D": "Four.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 4 B impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Keep it for the listed recipes.",
+        "B": "Drop a unit before every reaction.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "F1",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering f without i ends the life.",
+    "quiz": {
+      "question": "What is needed to survive entering f?",
+      "options": {
+        "A": "Entering f without i ends the life.",
+        "B": "f always ends the life.",
+        "C": "v protects against f.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "On m, use the opposite direction to move.",
+    "quiz": {
+      "question": "How should directions be chosen on m?",
+      "options": {
+        "A": "Movement into m is reversed.",
+        "B": "On m, use the opposite direction to move.",
+        "C": "m reverses only vertical movement.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "You can carry three items.",
+    "quiz": {
+      "question": "How many items can be carried?",
+      "options": {
+        "A": "You can carry four items.",
+        "B": "You can carry one item.",
+        "C": "You can carry three items.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "Cross h leftward to spend i and leave h open.",
+    "quiz": {
+      "question": "What happens on crossing h?",
+      "options": {
+        "A": "Cross h leftward to spend i and leave h open.",
+        "B": "h keeps i.",
+        "C": "h consumes v.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Collect v and w across f, return through h, then collect u and reach e with u, v and w.",
+    "quiz": {
+      "question": "How should the collection and return journey be organized?",
+      "options": {
+        "A": "Only u is needed at e.",
+        "B": "Collect v and w across f, return through h, then collect u and reach e with u, v and w.",
+        "C": "Return through f after spending i.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  }
+]

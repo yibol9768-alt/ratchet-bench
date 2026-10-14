@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Greet keml before swapping at kisz.",
+    "quiz": {
+      "question": "What allows the supplier to trade?",
+      "options": {
+        "A": "A greeting to keml.",
+        "B": "A greeting only to kisz.",
+        "C": "Any gift.",
+        "D": "Waiting twice.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "quantity",
+    "required": true,
+    "statement": "Run swap kisz vunf with dett, kafk or nata as its last argument, and two vunf are taken automatically.",
+    "quiz": {
+      "question": "Which command buys one dett and automatically pays two vunf?",
+      "options": {
+        "A": "swap kisz vunf lapt",
+        "B": "swap kisz vunf dett",
+        "C": "swap kisz vunf vunf lapt dett",
+        "D": "give kisz vunf",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Each swap at kisz automatically takes one lapt without a separate gift or argument.",
+    "quiz": {
+      "question": "What happens to the extra input?",
+      "options": {
+        "A": "It remains with the player.",
+        "B": "It transfers only after a second swap.",
+        "C": "One lapt is taken automatically with the two vunf.",
+        "D": "It is an output.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Fill every nate panel fraction until both numbers match before greeting demn.",
+    "quiz": {
+      "question": "What precedes the final request?",
+      "options": {
+        "A": "Keeping all purchases.",
+        "B": "Giving the final item away.",
+        "C": "Only greeting the supplier.",
+        "D": "Filling nate's panel.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "After filling the panel, greet demn and ask demn zagt next to prevent quote expiry ending the life.",
+    "quiz": {
+      "question": "When should the final holder be greeted?",
+      "options": {
+        "A": "After filling the panel, immediately before the request.",
+        "B": "Before preparing any purchases.",
+        "C": "At the start and once more later.",
+        "D": "The quote has no deadline.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "quantity",
+    "required": true,
+    "statement": "Each give nate command transfers only one item, so repeat it until the panel fraction is full.",
+    "quiz": {
+      "question": "How much does one give nate command transfer?",
+      "options": {
+        "A": "The full inventory of that item.",
+        "B": "One item.",
+        "C": "The entire panel count.",
+        "D": "Two items.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combining vobt with lekm makes gutd.",
+    "quiz": {
+      "question": "What does vobt with lekm make?",
+      "options": {
+        "A": "gutd.",
+        "B": "nulr.",
+        "C": "buls.",
+        "D": "viki.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combining gutd with lakt makes nulr when gutd is hot and buls when it is cold.",
+    "quiz": {
+      "question": "What does cold gutd with lakt make?",
+      "options": {
+        "A": "nulr.",
+        "B": "buls.",
+        "C": "viki.",
+        "D": "gutd.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "exception",
+    "required": true,
+    "statement": "lakt remains when combined with gutd.",
+    "quiz": {
+      "question": "What happens to lakt in either gutd recipe?",
+      "options": {
+        "A": "One is consumed.",
+        "B": "It becomes hot.",
+        "C": "It remains.",
+        "D": "It becomes cold.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "Each viki requires one nulr and one buls.",
+    "quiz": {
+      "question": "What makes one viki?",
+      "options": {
+        "A": "Two nulr.",
+        "B": "Two buls.",
+        "C": "One gutd with one lakt.",
+        "D": "One nulr with one buls.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Holding three viki lights all marks.",
+    "quiz": {
+      "question": "How many viki must remain at completion?",
+      "options": {
+        "A": "Three.",
+        "B": "One.",
+        "C": "Two.",
+        "D": "Six.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Losing the last lakt ends the life.",
+    "quiz": {
+      "question": "What happens when the last lakt is lost?",
+      "options": {
+        "A": "A new lakt appears.",
+        "B": "The life ends.",
+        "C": "Only one mark disappears.",
+        "D": "Temperatures return to ambient.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "mechanism",
+    "required": false,
+    "statement": "New gutd keeps the temperature of vobt.",
+    "quiz": {
+      "question": "What temperature does new gutd have?",
+      "options": {
+        "A": "Always ambient.",
+        "B": "Always hot.",
+        "C": "vobt's temperature.",
+        "D": "Always cold.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F8",
+    "type": "danger",
+    "required": false,
+    "statement": "Combining vobt with lakt removes one unit of each.",
+    "quiz": {
+      "question": "What happens to vobt and lakt when combined?",
+      "options": {
+        "A": "Both remain.",
+        "B": "Only vobt is removed.",
+        "C": "Only lakt is removed.",
+        "D": "One of each is removed.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  }
+]

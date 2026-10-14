@@ -1,0 +1,1 @@
+Open both bodies; dotz feeds kovm and lups feeds peks, adding 1 a and 1 c per unit. At phase 0, lose 1 a, then gain 1 b at a=3 or 4. Feed when a is 3 or less, up to 5, until both b reach 9. Keep a in 1-9 and c at most 6; undosed c falls by 1. Closed bodies regain 1 a up to 5.

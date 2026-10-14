@@ -1,0 +1,1 @@
+Heat Z to split it into O and M; combining these restores Z. Keep M while combining O with Y for T. When all O is used, drop all M. Combine T with Y for K, K with Y for U, and U with Y for H. Make eight H. Never drop other items.

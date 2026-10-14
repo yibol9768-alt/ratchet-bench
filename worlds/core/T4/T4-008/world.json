@@ -1,0 +1,77 @@
+{
+  "id": "T4-008",
+  "theme": "T4",
+  "version": 1,
+  "mechanics": [
+    "mode_switch",
+    "balance_transfer",
+    "capacity_limit",
+    "units",
+    "cursor_selection"
+  ],
+  "life": 24,
+  "actions_help": "Actions: tobi <0|1> | bozb <r> | marn <0..40> | fend; r: listed row",
+  "milestones": [
+    "Enter mode one",
+    "Select a cursor",
+    "First quantity transfer",
+    "All required record operations",
+    "Finalize the resulting store or output"
+  ],
+  "skin": {
+    "mode": "tobi",
+    "focus": "bozb",
+    "transfer": "marn",
+    "finish": "fend",
+    "records": [
+      "zero",
+      "bizd",
+      "nepg",
+      "tutf",
+      "kodd",
+      "zaba",
+      "podm",
+      "kago",
+      "pagd",
+      "rivr",
+      "bakk",
+      "zafb"
+    ]
+  },
+  "params": {
+    "task": "balance",
+    "commands": [
+      "mode",
+      "focus",
+      "transfer",
+      "finish"
+    ],
+    "modes": [
+      0,
+      1
+    ],
+    "edit_mode": 1,
+    "finish_mode": 0,
+    "unit_scale": 10,
+    "max_input": 40
+  },
+  "instances": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110,
+    1111,
+    1112,
+    1113,
+    1114,
+    1115,
+    1116
+  ],
+  "distinct_from": "The task conserves quantities by transferring an excess to a paired recipient through a selected cursor; overdraw and recipient capacity are its distinct danger."
+}

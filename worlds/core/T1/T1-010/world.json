@@ -1,0 +1,356 @@
+{
+  "mechanics": [
+    "paired_delivery",
+    "teleport_pair",
+    "carry_limit",
+    "guarded_tile",
+    "one_way"
+  ],
+  "life": 45,
+  "milestones": [
+    "Collect i",
+    "Deliver i to a",
+    "Collect v",
+    "Deliver v to b",
+    "Reach e after both deliveries"
+  ],
+  "skin": {
+    "wall": ":",
+    "floor": ".",
+    "tile_a": "a",
+    "tile_b": "b",
+    "tile_e": "e",
+    "tile_f": "f",
+    "tile_i": "i",
+    "tile_o": "o",
+    "tile_v": "v"
+  },
+  "params": {
+    "generator": "workshop",
+    "template": [
+      ":::::::::::",
+      ":@...:....:",
+      ":....:....:",
+      ":....:....:",
+      ":....:....:",
+      ":....f....:",
+      ":....:....:",
+      ":..:.:....:",
+      ":..o::..o.:",
+      ":e.:.:....:",
+      ":::::::::::"
+    ],
+    "scatter": [
+      {
+        "symbols": [
+          "i"
+        ],
+        "cells": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "v",
+          "b"
+        ],
+        "cells": [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "a"
+        ],
+        "cells": [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "f",
+          "f"
+        ],
+        "cells": [
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      }
+    ],
+    "rules": {
+      "paired_delivery": {
+        "pads": [
+          {
+            "symbol": "a",
+            "item": "i"
+          },
+          {
+            "symbol": "b",
+            "item": "v",
+            "after": "a"
+          }
+        ]
+      },
+      "teleport_pair": {
+        "pairs": [
+          {
+            "symbol": "o"
+          }
+        ]
+      },
+      "carry_limit": {
+        "capacity": 1
+      },
+      "guarded_tile": {
+        "tiles": [
+          {
+            "symbol": "f",
+            "item": "i"
+          }
+        ]
+      },
+      "one_way": {
+        "lanes": [
+          {
+            "symbol": "o",
+            "direction": "L"
+          }
+        ]
+      }
+    },
+    "items": [
+      {
+        "symbol": "i"
+      },
+      {
+        "symbol": "v"
+      }
+    ],
+    "progress": [
+      {
+        "kind": "collected",
+        "symbol": "i"
+      },
+      {
+        "kind": "delivered",
+        "symbol": "a"
+      },
+      {
+        "kind": "collected",
+        "symbol": "v"
+      },
+      {
+        "kind": "delivered",
+        "symbol": "b"
+      }
+    ],
+    "completion": [
+      {
+        "kind": "at",
+        "symbol": "e"
+      },
+      {
+        "kind": "delivered",
+        "symbol": "a"
+      },
+      {
+        "kind": "delivered",
+        "symbol": "b"
+      }
+    ]
+  },
+  "instances": [
+    3,
+    8,
+    9,
+    12,
+    13,
+    14,
+    21,
+    24,
+    25,
+    26,
+    31,
+    33,
+    37,
+    38,
+    40,
+    41
+  ],
+  "distinct_from": "Success distributes two different items to ordered pads and leaves holding empty, rather than bringing a collected item to a final destination.",
+  "id": "T1-010",
+  "theme": "T1",
+  "actions_help": "Actions: U | D | L | R",
+  "version": 1
+}

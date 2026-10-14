@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "tobi 1 enables transfers.",
+    "quiz": {
+      "question": "What enables transfers?",
+      "options": {
+        "A": "tobi 0",
+        "B": "fend",
+        "C": "tobi 1",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "goal",
+    "required": true,
+    "statement": "Balance every X to its Y within each equal-Z pair.",
+    "quiz": {
+      "question": "What must be balanced?",
+      "options": {
+        "A": "Every X to the summary @",
+        "B": "X to Y in each equal-Z pair",
+        "C": "Y to X across arbitrary rows",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "bozb selects the row with X above Y before its transfer.",
+    "quiz": {
+      "question": "Which row is selected?",
+      "options": {
+        "A": "The row with X above Y",
+        "B": "The row with X below Y",
+        "C": "Either row",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "marn takes ten times the selected row's excess X over Y and sends it to its equal-Z partner.",
+    "quiz": {
+      "question": "What amount should be supplied?",
+      "options": {
+        "A": "The excess itself",
+        "B": "Ten times Y",
+        "C": "Ten times the excess X over Y",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Overdrawing the selected X or exceeding the partner's Y ends life.",
+    "quiz": {
+      "question": "Which transfer ends life?",
+      "options": {
+        "A": "Every positive transfer",
+        "B": "One that overdraws X or exceeds the partner's Y",
+        "C": "The exact excess over Y",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "When all X equal Y, tobi 0 then fend completes the balance.",
+    "quiz": {
+      "question": "What follows balancing every pair?",
+      "options": {
+        "A": "tobi 0 then fend",
+        "B": "fend",
+        "C": "tobi 1 then fend",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

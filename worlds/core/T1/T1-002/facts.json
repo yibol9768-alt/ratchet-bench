@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering ! ends the life.",
+    "quiz": {
+      "question": "What happens on entering !?",
+      "options": {
+        "A": "Entering ! ends the life.",
+        "B": "! pushes the player back.",
+        "C": "! only blocks movement.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "quantity",
+    "required": true,
+    "statement": "Entering i or v collects it, but holding one item blocks another pickup.",
+    "quiz": {
+      "question": "How many pickups fit in holding?",
+      "options": {
+        "A": "Two items fit at once.",
+        "B": "Entering i or v collects it, but holding one item blocks another pickup.",
+        "C": "Items are collected from an adjacent tile.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Crossing h spends i and leaves h open.",
+    "quiz": {
+      "question": "What happens when crossing h?",
+      "options": {
+        "A": "h keeps i and closes after passage.",
+        "B": "v opens h.",
+        "C": "Crossing h spends i and leaves h open.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Walking into q pushes it one cell into clear space.",
+    "quiz": {
+      "question": "How can q be moved?",
+      "options": {
+        "A": "Walking into q pushes it one cell into clear space.",
+        "B": "q can be pulled from behind.",
+        "C": "q passes through walls.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Leave q on p to keep j open.",
+    "quiz": {
+      "question": "What keeps j open?",
+      "options": {
+        "A": "Standing on p opens j.",
+        "B": "Leave q on p to keep j open.",
+        "C": "j stays open after q leaves p.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Collect v beyond j and carry it to t.",
+    "quiz": {
+      "question": "What must be brought to t?",
+      "options": {
+        "A": "Carry i to t.",
+        "B": "Reach t without v.",
+        "C": "Collect v beyond j and carry it to t.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  }
+]

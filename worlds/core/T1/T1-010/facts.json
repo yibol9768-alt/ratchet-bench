@@ -1,0 +1,87 @@
+[
+  {
+    "id": "F1",
+    "type": "quantity",
+    "required": true,
+    "statement": "You can carry one item.",
+    "quiz": {
+      "question": "How many items can be carried?",
+      "options": {
+        "A": "You can carry one item.",
+        "B": "Two items fit.",
+        "C": "Picking up a second item replaces the first.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering f without i ends the life.",
+    "quiz": {
+      "question": "What is needed to survive entering f?",
+      "options": {
+        "A": "v protects against f.",
+        "B": "Entering f without i ends the life.",
+        "C": "f merely blocks entry without i.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Enter a with i to place it there before collecting v.",
+    "quiz": {
+      "question": "What must be delivered before collecting v?",
+      "options": {
+        "A": "a accepts v.",
+        "B": "i remains in holding after delivery.",
+        "C": "Enter a with i to place it there before collecting v.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Enter o leftward to move to the other o and end the action.",
+    "quiz": {
+      "question": "How can o be entered and what happens then?",
+      "options": {
+        "A": "Enter o leftward to move to the other o and end the action.",
+        "B": "o can be entered rightward.",
+        "C": "o requires a carried item.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Enter b with v to place it there, then reach e after both deliveries.",
+    "quiz": {
+      "question": "How is the journey completed?",
+      "options": {
+        "A": "Reaching e with v is enough.",
+        "B": "Enter b with v to place it there, then reach e after both deliveries.",
+        "C": "b accepts v before a accepts i.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  }
+]

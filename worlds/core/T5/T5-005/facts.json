@@ -1,0 +1,121 @@
+[
+  {
+    "id": "F1",
+    "type": "goal",
+    "required": true,
+    "statement": "Both b values must reach 9.",
+    "quiz": {
+      "question": "When is care complete?",
+      "options": {
+        "A": "When both b reach 9.",
+        "B": "When either b reaches 9.",
+        "C": "When both a reach 5.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "dotz feeds open kovm and lups feeds open peks by the supplied quantity.",
+    "quiz": {
+      "question": "Which resource feeds peks?",
+      "options": {
+        "A": "dotz.",
+        "B": "lups.",
+        "C": "Both feed the lowest row.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "At phase 0, open bodies lose 1 a and then gain 1 b at a=3 or 4.",
+    "quiz": {
+      "question": "When is reserve sampled for growth?",
+      "options": {
+        "A": "Before the loss.",
+        "B": "Only at phase 1.",
+        "C": "After the phase-zero loss of 1 a.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "Feed when a is 3 or less, raising it no higher than 5.",
+    "quiz": {
+      "question": "How should a low reserve be refilled?",
+      "options": {
+        "A": "Feed when a is 3 or less, up to 5.",
+        "B": "Wait indefinitely at a=2.",
+        "C": "Always add enough to reach 9.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Undosed c falls by 1 each tick.",
+    "quiz": {
+      "question": "How does c recover without a dose?",
+      "options": {
+        "A": "It stays constant.",
+        "B": "It falls by 1 toward zero.",
+        "C": "It falls only at phase zero.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "exception",
+    "required": true,
+    "statement": "Closed bodies regain 1 a each tick up to 5.",
+    "quiz": {
+      "question": "What does closing do for reserve below 5?",
+      "options": {
+        "A": "It drains reserve.",
+        "B": "It grows b while a freezes.",
+        "C": "It regains 1 a per tick up to 5.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "danger",
+    "required": true,
+    "statement": "Keep a in 1-9 and c at most 6.",
+    "quiz": {
+      "question": "Which combination stays within both limits?",
+      "options": {
+        "A": "a=5 and c=6.",
+        "B": "a=0 and c=0.",
+        "C": "a=5 and c=7.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

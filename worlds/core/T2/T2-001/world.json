@@ -1,0 +1,213 @@
+{
+  "id": "T2-001",
+  "theme": "T2",
+  "version": 2,
+  "distinct_from": "A single dial is re-matched for four ordered operations with settling time and one relief before the fourth, unlike T2-002's simultaneous dial and mode conditions.",
+  "mechanics": [
+    "interlock",
+    "ordered_start",
+    "overload",
+    "delayed_effect"
+  ],
+  "life": 32,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "fobo matches kolu.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "guard": "vemu",
+    "a": "fobo",
+    "first": "tots",
+    "second": "mogi",
+    "third": "ligb",
+    "fourth": "tokr",
+    "relief": "tebe",
+    "la": "kolu",
+    "lp": "kunn",
+    "ld": "zank",
+    "ll": "visn"
+  },
+  "params": {
+    "controls": {
+      "guard": {
+        "kind": "binary",
+        "initial": 1
+      },
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "first": {
+        "kind": "press"
+      },
+      "second": {
+        "kind": "press"
+      },
+      "third": {
+        "kind": "press"
+      },
+      "fourth": {
+        "kind": "press"
+      },
+      "relief": {
+        "kind": "press"
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a"
+      ],
+      "first_mark": [
+        [
+          "control",
+          "a",
+          "target"
+        ]
+      ],
+      "style": "ordered"
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "ld": {
+        "kind": "pending"
+      },
+      "ll": {
+        "kind": "scalar",
+        "scalar": "load"
+      }
+    },
+    "mechanisms": {
+      "interlock": {
+        "triggers": [
+          [
+            "press",
+            "first"
+          ]
+        ],
+        "conditions": [
+          [
+            "control",
+            "guard",
+            1
+          ]
+        ]
+      },
+      "ordered_start": {
+        "sequence": [
+          "first",
+          "second",
+          "third",
+          "fourth"
+        ],
+        "conditions": [
+          [
+            "control",
+            "guard",
+            1
+          ],
+          [
+            "control",
+            "a",
+            "target"
+          ]
+        ]
+      },
+      "overload": {
+        "triggers": [
+          [
+            "press",
+            "first"
+          ],
+          [
+            "press",
+            "second"
+          ],
+          [
+            "press",
+            "third"
+          ],
+          [
+            "press",
+            "fourth"
+          ]
+        ],
+        "scalar": "load",
+        "amount": 1,
+        "limit": 3,
+        "relief": [
+          "press",
+          "relief"
+        ],
+        "relief_amount": 3,
+        "on": "accepted"
+      },
+      "delayed_effect": {
+        "triggers": [
+          [
+            "press",
+            "first"
+          ],
+          [
+            "press",
+            "second"
+          ],
+          [
+            "press",
+            "third"
+          ],
+          [
+            "press",
+            "fourth"
+          ]
+        ],
+        "steps": 3,
+        "stable": [
+          "a",
+          "guard"
+        ]
+      }
+    }
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ]
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "F1",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering x ends the life.",
+    "quiz": {
+      "question": "What happens on entering x?",
+      "options": {
+        "A": "Entering x ends the life.",
+        "B": "x is reusable floor.",
+        "C": "x sends you to o.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Collect i and j before crossing z, which disappears when you leave it.",
+    "quiz": {
+      "question": "What must be done before the one-use z crossing?",
+      "options": {
+        "A": "z disappears on entry.",
+        "B": "Collect i and j before crossing z, which disappears when you leave it.",
+        "C": "z can be crossed on the return journey.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Enter n only by moving right.",
+    "quiz": {
+      "question": "Which direction permits entry into n?",
+      "options": {
+        "A": "Enter n only by moving left.",
+        "B": "Any entry direction works on n.",
+        "C": "Enter n only by moving right.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Enter o leftward to move to the other o and end the action.",
+    "quiz": {
+      "question": "How can o be entered and what happens then?",
+      "options": {
+        "A": "Enter o leftward to move to the other o and end the action.",
+        "B": "o keeps moving after arrival.",
+        "C": "o consumes an item.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Collect v and w on the far side, then reach e holding i, j, v and w.",
+    "quiz": {
+      "question": "Which items must reach e?",
+      "options": {
+        "A": "Only v and w are needed.",
+        "B": "Collect v and w on the far side, then reach e holding i, j, v and w.",
+        "C": "The final destination is o.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  }
+]

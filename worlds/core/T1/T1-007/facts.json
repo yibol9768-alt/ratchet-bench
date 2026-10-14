@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Collect i and cross h to spend it.",
+    "quiz": {
+      "question": "What is needed for the first passage through h?",
+      "options": {
+        "A": "Collect i and cross h to spend it.",
+        "B": "h spends v.",
+        "C": "h needs no item.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Entering c continues movement right.",
+    "quiz": {
+      "question": "What movement follows entry into c?",
+      "options": {
+        "A": "c continues the input direction.",
+        "B": "Entering c continues movement right.",
+        "C": "c reverses the input direction.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering d in any direction except right ends the life.",
+    "quiz": {
+      "question": "Which direction permits surviving entry into d?",
+      "options": {
+        "A": "d merely blocks other directions.",
+        "B": "d is passable only when moving left.",
+        "C": "Entering d in any direction except right ends the life.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Enter n only while moving left.",
+    "quiz": {
+      "question": "Which direction permits entry into n?",
+      "options": {
+        "A": "Enter n only while moving left.",
+        "B": "n permits rightward entry.",
+        "C": "n redirects movement.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "quantity",
+    "required": true,
+    "statement": "You can carry two items.",
+    "quiz": {
+      "question": "How many items can be carried?",
+      "options": {
+        "A": "You can carry three items.",
+        "B": "You can carry two items.",
+        "C": "You can carry only one item.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Collect v and w, then return through n and reach e holding both.",
+    "quiz": {
+      "question": "What is the final collection and return plan?",
+      "options": {
+        "A": "Either item alone suffices.",
+        "B": "Return across d while moving left.",
+        "C": "Collect v and w, then return through n and reach e holding both.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  }
+]

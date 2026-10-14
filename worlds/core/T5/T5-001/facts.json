@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "goal",
+    "required": true,
+    "statement": "Both b values must reach 9.",
+    "quiz": {
+      "question": "When is care finished?",
+      "options": {
+        "A": "When both b values reach 9.",
+        "B": "When either b reaches 9.",
+        "C": "When both a values reach 9.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "quantity",
+    "required": true,
+    "statement": "neld feeds mukm and fonf feeds tere one tick after adding, raising a by one per unit.",
+    "quiz": {
+      "question": "How should a dose be timed?",
+      "options": {
+        "A": "It arrives on the issuing tick.",
+        "B": "Allow one further tick for its quantity to arrive.",
+        "C": "It arrives after two further ticks.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Each feed removes 1 a from the other open body.",
+    "quiz": {
+      "question": "What must be allowed for in the other open body?",
+      "options": {
+        "A": "A loss equal to the dose quantity.",
+        "B": "No reserve change.",
+        "C": "A loss of 1 a per feed.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "At phase 0, open bodies lose 1 a before gaining 1 b at a=3 or 4.",
+    "quiz": {
+      "question": "When should reserves be in the growth band?",
+      "options": {
+        "A": "After the phase 0 loss of 1 a.",
+        "B": "Before the phase 0 loss of 1 a.",
+        "C": "Every feed grows b immediately.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "exception",
+    "required": true,
+    "statement": "Close a body at b=9 to freeze it.",
+    "quiz": {
+      "question": "What should be done with a completed body?",
+      "options": {
+        "A": "Keep it open and stop all feeding.",
+        "B": "Close it to freeze it.",
+        "C": "Feed it every turn.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Keep a between 1 and 9, including during pending deliveries.",
+    "quiz": {
+      "question": "Which a values must be avoided?",
+      "options": {
+        "A": "Only values above 9.",
+        "B": "Only values below 1.",
+        "C": "Values below 1 or above 9.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  }
+]

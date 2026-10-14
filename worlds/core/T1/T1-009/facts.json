@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering the same z twice ends the life.",
+    "quiz": {
+      "question": "How many times can the same z be entered?",
+      "options": {
+        "A": "Entering the same z twice ends the life.",
+        "B": "Entering two different z tiles ends the life.",
+        "C": "z disappears after one entry.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Enter i to collect it before completing the journey.",
+    "quiz": {
+      "question": "How is i collected?",
+      "options": {
+        "A": "i is collected from an adjacent tile.",
+        "B": "Enter i to collect it before completing the journey.",
+        "C": "i must be pushed onto p.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "Cross g when phase is 0; each action flips phase.",
+    "quiz": {
+      "question": "At which phase can g be crossed, and what changes phase?",
+      "options": {
+        "A": "g opens at phase 1.",
+        "B": "Only movement changes phase.",
+        "C": "Cross g when phase is 0; each action flips phase.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Push q onto p and leave it there to keep j open.",
+    "quiz": {
+      "question": "What keeps j open?",
+      "options": {
+        "A": "Push q onto p and leave it there to keep j open.",
+        "B": "Standing on p opens j.",
+        "C": "j stays open after q leaves p.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Collect v beyond j and carry it to e.",
+    "quiz": {
+      "question": "What must reach e?",
+      "options": {
+        "A": "Reach e without v.",
+        "B": "Collect v beyond j and carry it to e.",
+        "C": "Carry i to j to finish.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Enter n only while moving left.",
+    "quiz": {
+      "question": "Which direction permits entry into n?",
+      "options": {
+        "A": "Right.",
+        "B": "Any direction.",
+        "C": "Left.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  }
+]

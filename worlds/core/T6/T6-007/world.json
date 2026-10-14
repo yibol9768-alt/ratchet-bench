@@ -1,0 +1,162 @@
+{
+  "id": "T6-007",
+  "version": 1,
+  "theme": "T6",
+  "mechanics": [
+    "stock_rotation",
+    "asymmetric_preferences",
+    "bundled_trade",
+    "offending_gift"
+  ],
+  "life": 27,
+  "distinct_from": "Unlike every other T6 world, the available output rotates after each purchase and skips depleted stock, so the visible dot determines the next purchasable item.",
+  "skin": {
+    "c0": "lirl",
+    "c1": "muvn",
+    "c2": "summ",
+    "c3": "digl",
+    "i0": "riru",
+    "i1": "giga",
+    "i2": "dezf",
+    "i3": "zusi",
+    "i4": "larn",
+    "i5": "milt",
+    "i6": "makt"
+  },
+  "params": {
+    "scenario": "custom",
+    "skin_seed": 6007,
+    "initial": {
+      "player": {
+        "i6": 1
+      },
+      "stock": {
+        "c3": {
+          "i5": 1
+        }
+      }
+    },
+    "allocation": {
+      "total": 8,
+      "items": [
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "source": "c0",
+      "recipient": "c2",
+      "input": "i0",
+      "currency": {
+        "i0": 1,
+        "i4": 1
+      }
+    },
+    "recipes": {
+      "c0": [
+        {
+          "give": "i0",
+          "want": "i1"
+        },
+        {
+          "give": "i0",
+          "want": "i2"
+        },
+        {
+          "give": "i0",
+          "want": "i3"
+        }
+      ]
+    },
+    "final": {
+      "character": "c3",
+      "item": "i5",
+      "recipient": "c2"
+    },
+    "mechanic_params": {
+      "stock_rotation": {
+        "c0": {
+          "items": [
+            "i1",
+            "i2",
+            "i3"
+          ]
+        }
+      },
+      "asymmetric_preferences": {
+        "c2": {
+          "gifts": [
+            "i1",
+            "i2",
+            "i3"
+          ]
+        }
+      },
+      "bundled_trade": {
+        "c0": {
+          "extras": {
+            "i4": 1
+          }
+        }
+      },
+      "offending_gift": {
+        "c0": [
+          "i6"
+        ]
+      }
+    },
+    "prepare": [],
+    "finish": [],
+    "stages": [
+      {
+        "kind": "traded",
+        "character": "c0"
+      },
+      {
+        "kind": "paid_any",
+        "character": "c2"
+      },
+      {
+        "kind": "empty",
+        "character": "c0",
+        "items": [
+          "i1",
+          "i2",
+          "i3"
+        ]
+      },
+      {
+        "kind": "full",
+        "character": "c2"
+      }
+    ],
+    "essential": [
+      "c0"
+    ]
+  },
+  "instances": [
+    7000,
+    7001,
+    7002,
+    7004,
+    7005,
+    7006,
+    7007,
+    7008,
+    7009,
+    7011,
+    7012,
+    7013,
+    7014,
+    7015,
+    7016,
+    7017
+  ],
+  "actions_help": "Actions: greet <name> | give <name> <item> | ask <name> <item> | swap <name> <item> <item> | wait",
+  "milestones": [
+    "Buy the indicated output",
+    "Deliver a first panel gift",
+    "Exhaust the rotating supplier's output stock",
+    "Complete all panel deliveries",
+    "Receive the final item"
+  ]
+}

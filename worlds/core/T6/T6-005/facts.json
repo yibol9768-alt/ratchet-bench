@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "quantity",
+    "required": true,
+    "statement": "Give guvd two lirg before asking it for takn.",
+    "quiz": {
+      "question": "What precedes borrowing?",
+      "options": {
+        "A": "Two lirg gifts to guvd.",
+        "B": "Two greetings.",
+        "C": "One gift.",
+        "D": "A final request.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Keep the takn borrowed from guvd while swapping togg for panel items at gims.",
+    "quiz": {
+      "question": "What permits purchases?",
+      "options": {
+        "A": "Having held it earlier and returned it.",
+        "B": "Carrying takn received from guvd.",
+        "C": "Greeting the supplier.",
+        "D": "Initially owning an unrelated item.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Return borrowed takn to guvd after the purchases.",
+    "quiz": {
+      "question": "What settles the loan?",
+      "options": {
+        "A": "Greeting the lender.",
+        "B": "Keeping it.",
+        "C": "Giving takn back to guvd.",
+        "D": "Giving it to the recipient.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Fill vumv's panel and return the loan before asking tovi for febm.",
+    "quiz": {
+      "question": "What is needed for the last request?",
+      "options": {
+        "A": "Only the full panel.",
+        "B": "Only the borrowed item.",
+        "C": "An empty panel.",
+        "D": "A full panel and the returned loan.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Two failed requests to tovi end relations and the life.",
+    "quiz": {
+      "question": "What follows two premature requests?",
+      "options": {
+        "A": "Relations and the life end.",
+        "B": "The loan is cleared.",
+        "C": "The second request always succeeds.",
+        "D": "Only the first request matters.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

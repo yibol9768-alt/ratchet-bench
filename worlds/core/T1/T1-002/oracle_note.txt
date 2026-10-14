@@ -1,0 +1,1 @@
+Avoid !. Enter i or v to collect it; you can carry one item. Crossing h spends i and leaves h open. Walk into q to push it one cell into clear space. Leave q on p to keep j open. Collect v beyond j, then carry it to t.

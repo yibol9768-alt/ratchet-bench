@@ -1,0 +1,235 @@
+{
+  "id": "T3-009",
+  "theme": "T3",
+  "version": 1,
+  "distinct_from": "A reversible split leaves a witness that must first be retained and later fully removed, imposing opposite inventory conditions on consecutive stages.",
+  "mechanics": [
+    "reversible_split",
+    "recipe_interlock",
+    "residue_inhibition",
+    "batch_completion"
+  ],
+  "life": 45,
+  "actions_help": "Actions: combine <A> <B> | heat <A> | cool <A> | drop <A>",
+  "skin": {
+    "a": "Z",
+    "b": "O",
+    "c": "T",
+    "d": "K",
+    "e": "U",
+    "f": "H",
+    "k": "Y",
+    "x": "M"
+  },
+  "params": {
+    "initial": {
+      "a": 2,
+      "k": 50,
+      "x": 1
+    },
+    "milestone_items": [
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "milestone_counts": [
+      1,
+      1,
+      1,
+      1,
+      8
+    ],
+    "reserves": [
+      {
+        "minimum": 8,
+        "weights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1,
+          "e": 1,
+          "f": 1
+        }
+      }
+    ],
+    "splits": {
+      "a": {
+        "action": "heat",
+        "outputs": [
+          [
+            "b",
+            1
+          ],
+          [
+            "x",
+            1
+          ]
+        ]
+      }
+    },
+    "generator": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "count": 8,
+      "costs": [
+        6,
+        4,
+        3,
+        2,
+        1
+      ],
+      "work": 28,
+      "temperature": "ambient"
+    },
+    "processing_budget": {
+      "costs": {
+        "a": 4,
+        "b": 4,
+        "c": 3,
+        "d": 2,
+        "e": 1,
+        "f": 0
+      },
+      "target": 8,
+      "partners": [
+        "k"
+      ],
+      "resource": "units"
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "b",
+          "k"
+        ],
+        "outputs": [
+          [
+            "c",
+            1
+          ]
+        ],
+        "requires": [
+          "x"
+        ]
+      },
+      {
+        "inputs": [
+          "c",
+          "k"
+        ],
+        "outputs": [
+          [
+            "d",
+            1
+          ]
+        ],
+        "inhibitors": [
+          "x"
+        ]
+      },
+      {
+        "inputs": [
+          "d",
+          "k"
+        ],
+        "outputs": [
+          [
+            "e",
+            1
+          ]
+        ]
+      },
+      {
+        "inputs": [
+          "e",
+          "k"
+        ],
+        "outputs": [
+          [
+            "f",
+            1
+          ]
+        ]
+      },
+      {
+        "inputs": [
+          "b",
+          "x"
+        ],
+        "outputs": [
+          [
+            "a",
+            1
+          ]
+        ]
+      }
+    ],
+    "solution": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "target": 8,
+      "route": [
+        {
+          "verbs": [
+            "heat"
+          ]
+        },
+        {
+          "partner": "k",
+          "clear_after": [
+            "x"
+          ]
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        }
+      ]
+    }
+  },
+  "milestones": [
+    "Produce O",
+    "Produce T",
+    "Produce K",
+    "Produce U",
+    "Produce 8 H"
+  ],
+  "instances": [
+    33900,
+    33901,
+    33902,
+    33903,
+    33904,
+    33905,
+    33906,
+    33907,
+    33910,
+    33911,
+    33915,
+    33917,
+    33918,
+    33924,
+    33930,
+    33933
+  ]
+}

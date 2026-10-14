@@ -1,0 +1,222 @@
+{
+  "id": "T3-006",
+  "theme": "T3",
+  "version": 1,
+  "distinct_from": "A heat-then-cool cycle feeds a directional catalyst contact whose reversed orientation consumes the catalyst, rather than producing an alternate branch.",
+  "mechanics": [
+    "thermal_cycle",
+    "order_sensitive",
+    "catalyst",
+    "batch_completion",
+    "ruinous_combination"
+  ],
+  "life": 44,
+  "actions_help": "Actions: combine <A> <B> | heat <A> | cool <A> | drop <A>",
+  "skin": {
+    "a": "U",
+    "b": "E",
+    "c": "A",
+    "d": "O",
+    "e": "L",
+    "f": "S",
+    "k": "M",
+    "x": "W"
+  },
+  "params": {
+    "initial": {
+      "a": 2,
+      "k": 3
+    },
+    "milestone_items": [
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "milestone_counts": [
+      1,
+      1,
+      1,
+      1,
+      8
+    ],
+    "reserves": [
+      {
+        "minimum": 8,
+        "weights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1,
+          "e": 1,
+          "f": 1
+        }
+      },
+      {
+        "minimum": 1,
+        "weights": {
+          "k": 1
+        }
+      }
+    ],
+    "cycles": {
+      "a": {
+        "actions": [
+          "heat",
+          "cool"
+        ],
+        "product": "b"
+      }
+    },
+    "ruinous": [
+      {
+        "inputs": [
+          "k",
+          "b"
+        ],
+        "ordered": true
+      }
+    ],
+    "generator": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "count": 8,
+      "costs": [
+        6,
+        4,
+        3,
+        2,
+        1
+      ],
+      "work": 28,
+      "temperature": "ambient"
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "b",
+          "k"
+        ],
+        "outputs": [
+          [
+            "c",
+            1
+          ]
+        ],
+        "ordered": true,
+        "catalysts": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "c",
+          "k"
+        ],
+        "outputs": [
+          [
+            "d",
+            1
+          ]
+        ],
+        "catalysts": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "d",
+          "k"
+        ],
+        "outputs": [
+          [
+            "e",
+            1
+          ]
+        ],
+        "catalysts": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "e",
+          "k"
+        ],
+        "outputs": [
+          [
+            "f",
+            1
+          ]
+        ],
+        "catalysts": [
+          "k"
+        ]
+      }
+    ],
+    "solution": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "target": 8,
+      "route": [
+        {
+          "verbs": [
+            "heat",
+            "cool"
+          ]
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        }
+      ]
+    }
+  },
+  "milestones": [
+    "Produce E",
+    "Produce A",
+    "Produce O",
+    "Produce L",
+    "Produce 8 S"
+  ],
+  "instances": [
+    33600,
+    33601,
+    33602,
+    33603,
+    33604,
+    33606,
+    33607,
+    33609,
+    33610,
+    33612,
+    33613,
+    33617,
+    33618,
+    33619,
+    33620,
+    33624
+  ]
+}

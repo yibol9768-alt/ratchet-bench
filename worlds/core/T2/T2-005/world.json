@@ -1,0 +1,177 @@
+{
+  "id": "T2-005",
+  "theme": "T2",
+  "version": 1,
+  "distinct_from": "Each operation must be delivered at a particular timer age before an open window expires; earlier worlds have no expiring delivery window.",
+  "mechanics": [
+    "timed_window",
+    "slow_drift",
+    "reset_condition",
+    "ordered_start"
+  ],
+  "life": 33,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "The timed window opens.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "a": "rapl",
+    "b": "fogn",
+    "arm": "dimn",
+    "run": "budo",
+    "guard": "ruld",
+    "aux": "nufz",
+    "la": "kitm",
+    "lb": "kosg",
+    "lp": "vuzn",
+    "ll": "bome",
+    "lc": "keve"
+  },
+  "params": {
+    "controls": {
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "b": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "arm": {
+        "kind": "press"
+      },
+      "run": {
+        "kind": "press"
+      },
+      "guard": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "aux": {
+        "kind": "binary",
+        "initial": 0
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a",
+        "b"
+      ],
+      "first_mark": [
+        [
+          "channel",
+          "armed",
+          1
+        ]
+      ],
+      "style": "window"
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lb": {
+        "kind": "target",
+        "control": "b"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "ll": {
+        "kind": "scalar",
+        "scalar": "age"
+      },
+      "lc": {
+        "kind": "channel",
+        "channel": "armed"
+      }
+    },
+    "mechanisms": {
+      "timed_window": {
+        "trigger": [
+          "press",
+          "arm"
+        ],
+        "consumer": [
+          "press",
+          "run"
+        ],
+        "channel": "armed",
+        "scalar": "age",
+        "age": 2,
+        "maximum": 3
+      },
+      "slow_drift": {
+        "scalar": "age",
+        "period": 1,
+        "amount": 1
+      },
+      "reset_condition": {
+        "trigger": [
+          "press",
+          "arm"
+        ],
+        "conditions": [],
+        "scalar": "age",
+        "value": 0
+      },
+      "ordered_start": {
+        "sequence": [
+          "run",
+          "run",
+          "run",
+          "run"
+        ],
+        "conditions": [
+          [
+            "control",
+            "a",
+            "target"
+          ],
+          [
+            "control",
+            "b",
+            "target"
+          ]
+        ]
+      }
+    }
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ]
+}

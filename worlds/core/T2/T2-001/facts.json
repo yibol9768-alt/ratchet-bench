@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "vemu must stay at 1 before every operation.",
+    "quiz": {
+      "question": "What position must vemu have before an operation?",
+      "options": {
+        "A": "1.",
+        "B": "0.",
+        "C": "Either 0 or 1.",
+        "D": "It must alternate.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The kolu states off, dim, bright and blink mean fobo positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What fobo position does kolu bright indicate?",
+      "options": {
+        "A": "0.",
+        "B": "2.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Match fobo to the current kolu reading before each of the four operations.",
+    "quiz": {
+      "question": "When must fobo be matched to kolu?",
+      "options": {
+        "A": "Only at startup.",
+        "B": "Only before tokr.",
+        "C": "Before every operation.",
+        "D": "Only while zank blinks.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Press tots, mogi, ligb and tokr in that order to light all marks.",
+    "quiz": {
+      "question": "Which operation order lights all marks?",
+      "options": {
+        "A": "tokr, ligb, mogi, tots.",
+        "B": "Any order.",
+        "C": "Press tots four times.",
+        "D": "tots, mogi, ligb, tokr.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "quantity",
+    "required": true,
+    "statement": "Each operation needs three further moves with fobo unchanged before it completes.",
+    "quiz": {
+      "question": "What should follow each operation press?",
+      "options": {
+        "A": "Three moves with fobo unchanged.",
+        "B": "Immediately re-match fobo.",
+        "C": "One wait only.",
+        "D": "Change fobo away and back.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Press tebe after ligb and before tokr because the fourth operation without relief stops everything.",
+    "quiz": {
+      "question": "When must tebe be pressed?",
+      "options": {
+        "A": "After tokr.",
+        "B": "After ligb and before tokr.",
+        "C": "Only before tots.",
+        "D": "It is unnecessary.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

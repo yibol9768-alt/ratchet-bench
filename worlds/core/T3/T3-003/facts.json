@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Heating H twice creates S.",
+    "quiz": {
+      "question": "How do you create S?",
+      "options": {
+        "A": "Heat H twice.",
+        "B": "Cool H twice.",
+        "C": "Heat H once.",
+        "D": "Combine H with V.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "danger",
+    "required": true,
+    "statement": "New S disappears after two subsequent moves.",
+    "quiz": {
+      "question": "When must new S be used?",
+      "options": {
+        "A": "After collecting every batch.",
+        "B": "On the next move as instructed.",
+        "C": "After three additional moves.",
+        "D": "Only after cooling it twice.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine S with V for A, A with V for J, J with V for E, and E with V for Q.",
+    "quiz": {
+      "question": "How do later intermediates reach Q?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "exception",
+    "required": true,
+    "statement": "V remains in ordinary recipes.",
+    "quiz": {
+      "question": "What happens to V in ordinary recipes?",
+      "options": {
+        "A": "It is consumed every time.",
+        "B": "It becomes the next intermediate.",
+        "C": "Its count doubles.",
+        "D": "It remains.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 8 Q lights all marks.",
+    "quiz": {
+      "question": "How many Q must you make?",
+      "options": {
+        "A": "Eight.",
+        "B": "One.",
+        "C": "Two.",
+        "D": "Ten.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 8 Q impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Drop a unit before every reaction.",
+        "B": "Keep it for the listed recipes.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

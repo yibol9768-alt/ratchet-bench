@@ -1,0 +1,1 @@
+Collect i and cross h to spend it. Entering c continues movement right. Enter d only while moving right; other entries end life. Enter n only while moving left. You can carry two items. Collect v and w, then return through n and reach e holding both.

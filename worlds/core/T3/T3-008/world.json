@@ -1,0 +1,224 @@
+{
+  "id": "T3-008",
+  "theme": "T3",
+  "version": 1,
+  "distinct_from": "Repeated alternating thermal treatment is followed by a non-consuming temperature transfer before synthesis, so contact itself prepares the next reaction.",
+  "mechanics": [
+    "annealing",
+    "contact_transfer",
+    "catalyst",
+    "batch_completion"
+  ],
+  "life": 57,
+  "actions_help": "Actions: combine <A> <B> | heat <A> | cool <A> | drop <A>",
+  "skin": {
+    "a": "H",
+    "b": "I",
+    "c": "F",
+    "d": "U",
+    "e": "Z",
+    "f": "T",
+    "k": "A",
+    "x": "Q"
+  },
+  "params": {
+    "initial": {
+      "a": 2,
+      "k": [
+        "hot",
+        "hot",
+        "hot"
+      ]
+    },
+    "milestone_items": [
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "milestone_counts": [
+      1,
+      1,
+      1,
+      1,
+      9
+    ],
+    "reserves": [
+      {
+        "minimum": 9,
+        "weights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1,
+          "e": 1,
+          "f": 1
+        }
+      },
+      {
+        "minimum": 1,
+        "weights": {
+          "k": 1
+        }
+      }
+    ],
+    "annealing": {
+      "a": {
+        "actions": [
+          "heat",
+          "cool",
+          "heat",
+          "cool"
+        ],
+        "product": "b"
+      }
+    },
+    "generator": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "count": 9,
+      "costs": [
+        9,
+        5,
+        3,
+        2,
+        1
+      ],
+      "work": 37,
+      "temperature": "cold"
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "b",
+          "k"
+        ],
+        "outputs": [
+          [
+            "c",
+            1
+          ]
+        ],
+        "contact": [
+          "b",
+          "k"
+        ],
+        "catalysts": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "c",
+          "k"
+        ],
+        "outputs": [
+          [
+            "d",
+            1
+          ]
+        ],
+        "catalysts": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "d",
+          "k"
+        ],
+        "outputs": [
+          [
+            "e",
+            1
+          ]
+        ],
+        "catalysts": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "e",
+          "k"
+        ],
+        "outputs": [
+          [
+            "f",
+            1
+          ]
+        ],
+        "catalysts": [
+          "k"
+        ]
+      }
+    ],
+    "solution": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "target": 9,
+      "route": [
+        {
+          "verbs": [
+            "heat",
+            "cool",
+            "heat",
+            "cool"
+          ]
+        },
+        {
+          "partner": "k",
+          "contacts": 2
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        }
+      ]
+    }
+  },
+  "milestones": [
+    "Produce I",
+    "Produce F",
+    "Produce U",
+    "Produce Z",
+    "Produce 9 T"
+  ],
+  "instances": [
+    33800,
+    33801,
+    33802,
+    33803,
+    33804,
+    33806,
+    33808,
+    33810,
+    33811,
+    33813,
+    33815,
+    33818,
+    33819,
+    33823,
+    33827,
+    33828
+  ]
+}

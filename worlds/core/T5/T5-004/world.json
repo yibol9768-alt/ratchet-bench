@@ -1,0 +1,79 @@
+{
+  "id": "T5-004",
+  "theme": "T5",
+  "version": 2,
+  "mechanics": [
+    "reserve_transfer",
+    "periodic_rhythm",
+    "paired_growth"
+  ],
+  "params": {
+    "skin_seed": 51004,
+    "bodies": 2,
+    "resources": 2,
+    "quantities": [
+      1,
+      2,
+      3
+    ],
+    "initial": {
+      "a": [
+        4,
+        6
+      ],
+      "b": [
+        0,
+        0
+      ],
+      "one_closed": true,
+      "sum_min": 9
+    },
+    "growth_band": [
+      3,
+      3
+    ],
+    "growth_cost": 0,
+    "periodic_rhythm": {
+      "period": 2,
+      "drain": 0
+    },
+    "paired_growth": {
+      "gap": 1
+    },
+    "solver_width": 40
+  },
+  "skin": {
+    "body0": "sudo",
+    "body1": "gifk",
+    "resource0": "varg",
+    "resource1": "lizg"
+  },
+  "milestones": [
+    "Both bodies reach growth 1",
+    "Both bodies reach growth 3",
+    "Both bodies reach growth 5",
+    "Both bodies reach growth 7",
+    "Both bodies reach growth 9"
+  ],
+  "life": 58,
+  "distinct_from": "This system conserves reserve through transfers and limits growth imbalance, so care must alternate between bodies.",
+  "actions_help": "Actions: add <resource> <1-3> | open <name> | close <name> | wait",
+  "instances": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    510,
+    511,
+    512,
+    513,
+    514,
+    516,
+    521,
+    523
+  ]
+}

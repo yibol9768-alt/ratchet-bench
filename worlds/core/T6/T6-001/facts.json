@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Greet each person before trading with that person.",
+    "quiz": {
+      "question": "What must precede a trade?",
+      "options": {
+        "A": "A greeting to that person.",
+        "B": "A greeting to anyone.",
+        "C": "A gift to lemv.",
+        "D": "No greeting is needed.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Ask lutb for negr before trading with busr.",
+    "quiz": {
+      "question": "What enables busr to trade?",
+      "options": {
+        "A": "Holding a row item alone.",
+        "B": "Receiving negr from lutb.",
+        "C": "Greeting lemv.",
+        "D": "Giving negr to sezl.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Swap the first row item for the second at lutb and the second for the third at busr.",
+    "quiz": {
+      "question": "How do the displayed rows work?",
+      "options": {
+        "A": "Reverse each row at busr.",
+        "B": "Give every row item to lemv.",
+        "C": "Trade along each row through lutb then busr.",
+        "D": "Use busr before lutb.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Give sezl the counts on its panel before asking it for sokv.",
+    "quiz": {
+      "question": "How are all marks lit?",
+      "options": {
+        "A": "Ask lutb for sokv first.",
+        "B": "Keep the panel items.",
+        "C": "Give sokv to busr.",
+        "D": "Fill sezl's panel, then ask sezl for sokv.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Offering venz to sezl twice ends relations and the life.",
+    "quiz": {
+      "question": "What follows two offers of venz to sezl?",
+      "options": {
+        "A": "Relations and the life end.",
+        "B": "Both offers fill the panel.",
+        "C": "Only the second offer is accepted.",
+        "D": "A greeting clears both offers.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Trading with lemv twice ends sezl's relations and the life.",
+    "quiz": {
+      "question": "What follows two successful trades with lemv?",
+      "options": {
+        "A": "busr releases extra stock.",
+        "B": "sezl ends relations and the life ends.",
+        "C": "Only lemv changes attitude.",
+        "D": "sezl accepts any item.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

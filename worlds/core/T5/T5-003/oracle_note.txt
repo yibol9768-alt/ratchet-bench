@@ -1,0 +1,1 @@
+Work on one body at a time; keep the other closed. Open at a=4 and close at a=3. Each open tick loses 1 a, then gains 1 b at a=3. Closed bodies regain 1 a up to 6. Repeat until both b reach 9. Avoid gagf: feeding pauses growth for two ticks. Keep a in 1-9.

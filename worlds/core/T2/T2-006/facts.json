@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The lize and makd states off, dim, bright and blink mean nozu and mepv positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Press zesf once as the first action to make mata bright before any sampling round.",
+    "quiz": {
+      "question": "What must be the first action, before any sampling round?",
+      "options": {
+        "A": "Press tozf.",
+        "B": "Press zesf once to make mata bright.",
+        "C": "Press rifr.",
+        "D": "Set the dials equal to one another.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "In every round, set nozu to the value shown by lize and mepv to the value shown by makd before pressing tozf.",
+    "quiz": {
+      "question": "How should the dials be set before each tozf?",
+      "options": {
+        "A": "Set nozu and mepv equal to each other.",
+        "B": "Use the values from the previous round.",
+        "C": "Set nozu from lize and mepv from makd.",
+        "D": "Leave both unchanged.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "After tozf, press riku and then rifr without changing the dial settings.",
+    "quiz": {
+      "question": "When must riku be pressed?",
+      "options": {
+        "A": "Before tozf.",
+        "B": "Only at startup.",
+        "C": "After rifr.",
+        "D": "After each tozf and before rifr.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Pressing tozf again before an accepted rifr changes the target lamps ends the life.",
+    "quiz": {
+      "question": "What must happen before tozf may be pressed again?",
+      "options": {
+        "A": "rifr must be accepted and change the target lamps.",
+        "B": "Any rifr press is sufficient, even if nothing happens.",
+        "C": "riku alone must be pressed.",
+        "D": "The dials must be set equal to each other.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching rifr operations light all marks.",
+    "quiz": {
+      "question": "How many matching rifr operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

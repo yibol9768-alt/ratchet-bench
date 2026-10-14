@@ -1,0 +1,319 @@
+{
+  "mechanics": [
+    "conveyor_tile",
+    "directional_fatal",
+    "carry_limit",
+    "one_way",
+    "pickup_barrier"
+  ],
+  "life": 45,
+  "milestones": [
+    "Collect i",
+    "Cross h, spending i",
+    "Collect v",
+    "Collect w",
+    "Reach e holding v and w"
+  ],
+  "skin": {
+    "wall": "*",
+    "floor": ".",
+    "tile_c": "c",
+    "tile_d": "d",
+    "tile_e": "e",
+    "tile_h": "h",
+    "tile_i": "i",
+    "tile_n": "n",
+    "tile_v": "v",
+    "tile_w": "w"
+  },
+  "params": {
+    "generator": "workshop",
+    "template": [
+      "***********",
+      "*@...*....*",
+      "*....*....*",
+      "*....*....*",
+      "*..***....*",
+      "*..hcd....*",
+      "*..***....*",
+      "*....*....*",
+      "*....n....*",
+      "*e...*....*",
+      "***********"
+    ],
+    "scatter": [
+      {
+        "symbols": [
+          "i"
+        ],
+        "cells": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "v",
+          "w",
+          "d",
+          "d"
+        ],
+        "cells": [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "d",
+          "d"
+        ],
+        "cells": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      }
+    ],
+    "rules": {
+      "conveyor_tile": {
+        "tiles": [
+          {
+            "symbol": "c",
+            "direction": "R"
+          }
+        ]
+      },
+      "directional_fatal": {
+        "tiles": [
+          {
+            "symbol": "d",
+            "direction": "R"
+          }
+        ]
+      },
+      "carry_limit": {
+        "capacity": 2
+      },
+      "one_way": {
+        "lanes": [
+          {
+            "symbol": "n",
+            "direction": "L"
+          }
+        ]
+      },
+      "pickup_barrier": {
+        "barriers": [
+          {
+            "symbol": "h",
+            "item": "i"
+          }
+        ]
+      }
+    },
+    "items": [
+      {
+        "symbol": "i"
+      },
+      {
+        "symbol": "v"
+      },
+      {
+        "symbol": "w"
+      }
+    ],
+    "progress": [
+      {
+        "kind": "collected",
+        "symbol": "i"
+      },
+      {
+        "kind": "opened",
+        "symbol": "h"
+      },
+      {
+        "kind": "collected",
+        "symbol": "v"
+      },
+      {
+        "kind": "collected",
+        "symbol": "w"
+      }
+    ],
+    "completion": [
+      {
+        "kind": "at",
+        "symbol": "e"
+      },
+      {
+        "kind": "holding",
+        "symbol": "v"
+      },
+      {
+        "kind": "holding",
+        "symbol": "w"
+      }
+    ]
+  },
+  "instances": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    9,
+    14,
+    15,
+    19,
+    23,
+    26,
+    28,
+    32,
+    39,
+    45,
+    46
+  ],
+  "distinct_from": "The entry direction itself can be fatal, and a forced rightward conveyor crossing requires a separate leftward return lane.",
+  "id": "T1-007",
+  "theme": "T1",
+  "actions_help": "Actions: U | D | L | R",
+  "version": 1
+}

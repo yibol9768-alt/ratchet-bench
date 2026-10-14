@@ -1,0 +1,1 @@
+Set debd to 1. For sasb and fenp, off, dim, bright and blink mean 0, 1, 2 and 3. Set nafd one step at a time through 0,1,2,3,0 until it matches sasb; jumps end life. Set tada from fenp, press nirz and then tono. Repeat four times using new lamps. Leave two actions between tonos or life ends.

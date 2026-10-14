@@ -1,0 +1,1 @@
+Run nedk first. Remove only rows whose X equals @; keep all others. For each matching row, run rumd on it, then lagv on it to stage removal. After all matches are staged, run talp to apply them. After nedk, lagv * or lagv on an unprotected nonmatching row ends life.

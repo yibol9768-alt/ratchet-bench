@@ -1,0 +1,1 @@
+Open mars, furo and goda. nirv feeds mars, dugn feeds furo and bidf feeds goda by its quantity. Bring each a to 3; reaching 6 from below removes 3 a. All open at a=3 spend 1 a for 1 b together. Track current a yourself: gauges show the previous tick. Repeat to b=9. Keep a in 1-9.

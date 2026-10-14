@@ -1,0 +1,191 @@
+{
+  "id": "T2-006",
+  "theme": "T2",
+  "version": 2,
+  "distinct_from": "Operations use a consumable captured snapshot rather than live dial positions, and overwriting an unused snapshot stops the machine.",
+  "mechanics": [
+    "sample_hold",
+    "confirmation",
+    "combination_condition",
+    "bistable"
+  ],
+  "life": 34,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "A sample is captured.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "a": "nozu",
+    "b": "mepv",
+    "sample": "tozf",
+    "run": "rifr",
+    "mode": "zesf",
+    "confirm": "riku",
+    "la": "lize",
+    "lb": "makd",
+    "lp": "dont",
+    "lm": "mata",
+    "ls": "gizk",
+    "lt": "lugv"
+  },
+  "params": {
+    "controls": {
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "b": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "sample": {
+        "kind": "press"
+      },
+      "run": {
+        "kind": "press"
+      },
+      "mode": {
+        "kind": "press"
+      },
+      "confirm": {
+        "kind": "press"
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a",
+        "b"
+      ],
+      "first_mark": [
+        [
+          "channel",
+          "sampled",
+          1
+        ]
+      ],
+      "style": "sample"
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lb": {
+        "kind": "target",
+        "control": "b"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "lm": {
+        "kind": "channel",
+        "channel": "mode"
+      },
+      "ls": {
+        "kind": "sample",
+        "control": "a"
+      },
+      "lt": {
+        "kind": "sample",
+        "control": "b"
+      }
+    },
+    "mechanisms": {
+      "sample_hold": {
+        "trigger": [
+          "press",
+          "sample"
+        ],
+        "consumers": [
+          [
+            "press",
+            "run"
+          ]
+        ],
+        "controls": [
+          "a",
+          "b"
+        ],
+        "channel": "sampled",
+        "reject_overwrite": true
+      },
+      "confirmation": {
+        "trigger": [
+          "press",
+          "confirm"
+        ],
+        "consumer": [
+          "press",
+          "run"
+        ],
+        "controls": [
+          "a",
+          "b"
+        ],
+        "channel": "confirmed",
+        "invalidators": [
+          [
+            "press",
+            "sample"
+          ]
+        ]
+      },
+      "combination_condition": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "conditions": [
+          [
+            "channel",
+            "mode",
+            1
+          ]
+        ]
+      },
+      "bistable": {
+        "trigger": [
+          "press",
+          "mode"
+        ],
+        "channel": "mode"
+      }
+    }
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ]
+}

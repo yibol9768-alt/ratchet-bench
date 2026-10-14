@@ -1,0 +1,1 @@
+Avoid x, including beyond a slide. Entering ~ keeps moving in the same direction until other ground or a wall, and entering o moves you to the other o. Visit c, then a, then b to open D; later letters reset unfinished progress. Earlier letters do nothing. Collect G, then reach E with G.

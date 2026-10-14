@@ -1,0 +1,326 @@
+{
+  "mechanics": [
+    "lethal_tile",
+    "crumbling_floor",
+    "one_way",
+    "teleport_pair"
+  ],
+  "life": 40,
+  "milestones": [
+    "Collect i",
+    "Collect j before the bridge",
+    "Collect v on the far side",
+    "Collect w on the far side",
+    "Reach e holding all four items"
+  ],
+  "skin": {
+    "wall": "%",
+    "floor": ":",
+    "tile_e": "e",
+    "tile_i": "i",
+    "tile_j": "j",
+    "tile_n": "n",
+    "tile_o": "o",
+    "tile_v": "v",
+    "tile_w": "w",
+    "tile_x": "x",
+    "tile_z": "z"
+  },
+  "params": {
+    "generator": "workshop",
+    "template": [
+      "%%%%%%%%%%%",
+      "%@:::%::::%",
+      "%::::%::::%",
+      "%::::%::::%",
+      "%::::%::::%",
+      "%::::zn:::%",
+      "%::::%::::%",
+      "%::%:%::::%",
+      "%::o%%::o:%",
+      "%:e%:%::::%",
+      "%%%%%%%%%%%"
+    ],
+    "scatter": [
+      {
+        "symbols": [
+          "i"
+        ],
+        "cells": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "j",
+          "x",
+          "x"
+        ],
+        "cells": [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "v",
+          "w",
+          "x",
+          "x",
+          "x"
+        ],
+        "cells": [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ]
+        ]
+      }
+    ],
+    "rules": {
+      "lethal_tile": {
+        "symbols": [
+          "x"
+        ]
+      },
+      "crumbling_floor": {
+        "symbols": [
+          "z"
+        ]
+      },
+      "one_way": {
+        "lanes": [
+          {
+            "symbol": "n",
+            "direction": "R"
+          },
+          {
+            "symbol": "o",
+            "direction": "L"
+          }
+        ]
+      },
+      "teleport_pair": {
+        "pairs": [
+          {
+            "symbol": "o"
+          }
+        ]
+      }
+    },
+    "items": [
+      {
+        "symbol": "i"
+      },
+      {
+        "symbol": "j"
+      },
+      {
+        "symbol": "v"
+      },
+      {
+        "symbol": "w"
+      }
+    ],
+    "progress": [
+      {
+        "kind": "collected",
+        "symbol": "i"
+      },
+      {
+        "kind": "collected",
+        "symbol": "j"
+      },
+      {
+        "kind": "collected",
+        "symbol": "v"
+      },
+      {
+        "kind": "collected",
+        "symbol": "w"
+      }
+    ],
+    "completion": [
+      {
+        "kind": "at",
+        "symbol": "e"
+      },
+      {
+        "kind": "holding",
+        "symbol": "i"
+      },
+      {
+        "kind": "holding",
+        "symbol": "j"
+      },
+      {
+        "kind": "holding",
+        "symbol": "v"
+      },
+      {
+        "kind": "holding",
+        "symbol": "w"
+      }
+    ]
+  },
+  "instances": [
+    5,
+    7,
+    8,
+    12,
+    14,
+    21,
+    23,
+    27,
+    29,
+    35,
+    45,
+    48,
+    58,
+    76,
+    77,
+    79
+  ],
+  "distinct_from": "An irreversible bridge requires gathering both sides and returning through a pair, rather than maintaining or timing a reversible crossing.",
+  "id": "T1-004",
+  "theme": "T1",
+  "actions_help": "Actions: U | D | L | R",
+  "version": 1
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering x ends the life.",
+    "quiz": {
+      "question": "What happens on entering x?",
+      "options": {
+        "A": "Entering x ends the life.",
+        "B": "x changes i to v.",
+        "C": "x only blocks movement.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Take i to a to turn it into v, then cross h while holding v.",
+    "quiz": {
+      "question": "How is the item needed for h obtained?",
+      "options": {
+        "A": "a turns v into i.",
+        "B": "Take i to a to turn it into v, then cross h while holding v.",
+        "C": "h consumes v.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Leaving z removes that floor.",
+    "quiz": {
+      "question": "What happens after leaving z?",
+      "options": {
+        "A": "z disappears on entry.",
+        "B": "z can be reused after leaving.",
+        "C": "Leaving z removes that floor.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Take v to b to turn it into w.",
+    "quiz": {
+      "question": "How is w obtained?",
+      "options": {
+        "A": "Take v to b to turn it into w.",
+        "B": "b turns i into w.",
+        "C": "b adds w without spending v.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Crossing j spends w and leaves j open.",
+    "quiz": {
+      "question": "What happens on crossing j?",
+      "options": {
+        "A": "j requires v.",
+        "B": "Crossing j spends w and leaves j open.",
+        "C": "j closes after passage.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Collect u beyond j and carry it to e.",
+    "quiz": {
+      "question": "What must reach e?",
+      "options": {
+        "A": "Carry w to e.",
+        "B": "Reach e without u.",
+        "C": "Collect u beyond j and carry it to e.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  }
+]

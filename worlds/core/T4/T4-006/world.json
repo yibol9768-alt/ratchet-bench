@@ -1,0 +1,72 @@
+{
+  "id": "T4-006",
+  "theme": "T4",
+  "version": 1,
+  "mechanics": [
+    "mode_switch",
+    "snapshot_restore",
+    "epoch_binding",
+    "error_codes"
+  ],
+  "life": 15,
+  "actions_help": "Actions: sazu <0|1> | sire <r> <0|1|2> | kork; r: listed row",
+  "milestones": [
+    "Enter mode one",
+    "First record operation",
+    "Half the record operations",
+    "All required record operations",
+    "Finalize the resulting store or output"
+  ],
+  "skin": {
+    "mode": "sazu",
+    "restore": "sire",
+    "finish": "kork",
+    "records": [
+      "sufs",
+      "sedm",
+      "sefs",
+      "kubz",
+      "valb",
+      "tukk",
+      "kugo",
+      "digu",
+      "take",
+      "nulo",
+      "dift",
+      "kudl"
+    ]
+  },
+  "params": {
+    "task": "restore",
+    "commands": [
+      "mode",
+      "restore",
+      "finish"
+    ],
+    "modes": [
+      0,
+      1
+    ],
+    "edit_mode": 1,
+    "finish_mode": 0
+  },
+  "instances": [
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914,
+    915,
+    916
+  ],
+  "distinct_from": "The task recovers only divergent values from an immutable visible snapshot with an epoch parameter, unlike setting a common value or merging records."
+}

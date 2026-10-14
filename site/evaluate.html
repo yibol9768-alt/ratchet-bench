@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evaluate your model · RATCHET</title>
+<meta name="description" content="Run RATCHET on any OpenAI-compatible endpoint and put your model on the leaderboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
+</head><body>
+<main>
+  <h1><span class="amber">$</span> man ratchet</h1>
+  <p class="dim">The benchmark is a Python package with no dependencies beyond the standard library. It talks to any OpenAI-compatible
+    endpoint (chat or responses API), so it runs against hosted models and local servers such as vLLM alike.</p>
+
+  <section class="panel"><span class="tag">1 · install</span>
+<pre class="code"><span class="p">$ </span>git clone &lt;repository&gt; ratchet-bench && cd ratchet-bench
+<span class="p">$ </span>pip install -e .
+<span class="p">$ </span>ratchet-play worlds/core/T2/T2-005          <span class="c"># play a world yourself in the terminal</span></pre>
+  </section>
+
+  <section class="panel"><span class="tag">2 · one world, one condition</span>
+<pre class="code"><span class="p">$ </span>export MY_KEY=...                               <span class="c"># read from the environment, never logged</span>
+<span class="p">$ </span>ratchet-run --world worlds/core/T2/T2-005 --condition relay \
+      --base-url https://api.example.com/v1 --model my-model --key-env MY_KEY</pre>
+    <table class="tbl" style="max-width:820px;margin-top:10px">
+      <tr><th class="l">--condition</th><th class="l">what it runs</th><th class="l">default size</th></tr>
+      <tr><td class="l amber">relay</td><td class="l">a fresh agent per life, a 300-character note between lives</td><td class="l">3 chains × 8 generations</td></tr>
+      <tr><td class="l">memory</td><td class="l">one agent plays all eight lives and keeps its history</td><td class="l">3 runs × 8 lives</td></tr>
+      <tr><td class="l">solo</td><td class="l">one life, no information</td><td class="l">5 lives</td></tr>
+      <tr><td class="l violet">oracle</td><td class="l">one life with the designer's note</td><td class="l">5 lives</td></tr>
+      <tr><td class="l cyan">compaction</td><td class="l">relay, but each note's writer reads the full record</td><td class="l">3 chains × 8</td></tr>
+      <tr><td class="l green">record</td><td class="l">relay with the full record passed on instead of a note</td><td class="l">3 chains × 8</td></tr>
+    </table>
+  </section>
+
+  <section class="panel"><span class="tag">3 · the whole leaderboard protocol</span>
+<pre class="code"><span class="p">$ </span>ratchet-suite --split core --conditions solo,oracle,relay,memory \
+      --base-url https://api.example.com/v1 --model my-model --key-env MY_KEY --parallel 8
+<span class="c"># 56 worlds × (5 + 5 + 24 + 24) lives ≈ 3,250 lives; resumable with --resume</span></pre>
+    <p class="dim" style="font-size:13.5px;margin-top:10px">At list prices this costs roughly <span id="costs"></span> for the models on the leaderboard.
+      Compaction and record relay are optional; they decompose the loss.</p>
+  </section>
+
+  <section class="panel"><span class="tag">4 · submit</span>
+    <p>Open an issue on the repository with your <code>runs/</code> directory (or the summary it prints) and the model's name, provider and
+      reasoning setting. We rerun a sample of worlds before adding a model. Automated submission will follow.</p>
+    <p class="dim" style="font-size:13.5px">Rules: the model sees only what the harness shows it; no world-specific prompts; report the
+      reasoning effort; one entry per model and setting.</p>
+  </section>
+</main>
+<script type="module">
+import { shell, data, fmt, qs } from "./assets/js/shell.js"; shell("evaluate");
+const m = await data("models");
+qs("#costs").innerHTML = m.filter(x => x.cost_per_life.relay).map(x => `${x.label} ${fmt.usd(x.cost_per_life.relay * 3250)}`).join(" · ");
+</script>
+</body></html>

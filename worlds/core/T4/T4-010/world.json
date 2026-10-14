@@ -1,0 +1,72 @@
+{
+  "id": "T4-010",
+  "theme": "T4",
+  "version": 1,
+  "mechanics": [
+    "mode_switch",
+    "pair_swap",
+    "parity_guard",
+    "immutable_column"
+  ],
+  "life": 15,
+  "actions_help": "Actions: fivg <0|1> | gofn <a> <b> | kira; a: [ row; b: ] row",
+  "milestones": [
+    "Enter mode one",
+    "First record operation",
+    "Half the record operations",
+    "All required record operations",
+    "Finalize the resulting store or output"
+  ],
+  "skin": {
+    "mode": "fivg",
+    "swap": "gofn",
+    "finish": "kira",
+    "records": [
+      "volb",
+      "retg",
+      "zola",
+      "vigv",
+      "bora",
+      "lefp",
+      "tass",
+      "rerg",
+      "mutl",
+      "ponb",
+      "luke",
+      "bosd"
+    ]
+  },
+  "params": {
+    "task": "swap",
+    "commands": [
+      "mode",
+      "swap",
+      "finish"
+    ],
+    "modes": [
+      0,
+      1
+    ],
+    "edit_mode": 1,
+    "finish_mode": 0
+  },
+  "instances": [
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309,
+    1310,
+    1311,
+    1312,
+    1313,
+    1314,
+    1315,
+    1316
+  ],
+  "distinct_from": "The task exchanges values across reciprocal pairs exactly once while preserving their links; its involution and repeat-pair corruption differ from value assignment, restoration, and quantity transfer."
+}

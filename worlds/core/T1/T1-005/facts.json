@@ -1,0 +1,87 @@
+[
+  {
+    "id": "F1",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering x ends the life.",
+    "quiz": {
+      "question": "What happens on entering x?",
+      "options": {
+        "A": "Entering x ends the life.",
+        "B": "x blocks movement.",
+        "C": "x changes the level.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Entering s swaps the level, opening A at 1 and B at 0.",
+    "quiz": {
+      "question": "How does entering s affect the two passages?",
+      "options": {
+        "A": "Entering s opens both passages.",
+        "B": "Entering s swaps the level, opening A at 1 and B at 0.",
+        "C": "s changes only once.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Walk into q to push it one cell into clear space.",
+    "quiz": {
+      "question": "How can q be moved past A?",
+      "options": {
+        "A": "q can be pulled.",
+        "B": "q passes closed A.",
+        "C": "Walk into q to push it one cell into clear space.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "Enter n rightward and r leftward.",
+    "quiz": {
+      "question": "Which entry directions do n and r permit?",
+      "options": {
+        "A": "Enter n rightward and r leftward.",
+        "B": "Enter n by moving left.",
+        "C": "n permits every direction.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Collect i, v and w and carry all three to e.",
+    "quiz": {
+      "question": "Which items must reach e?",
+      "options": {
+        "A": "One item is enough.",
+        "B": "Collect i, v and w and carry all three to e.",
+        "C": "Carry q to e.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  }
+]

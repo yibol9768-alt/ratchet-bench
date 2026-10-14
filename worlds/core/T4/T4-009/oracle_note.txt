@@ -1,0 +1,1 @@
+Run fipk first. Start with the row named by @ and run labu on it. Then run labu on the row named in its X, following X links until X is a dot. Skipping a link or repeating a row ends life after initialization. After the dot, run vinp. kunb also means labu.

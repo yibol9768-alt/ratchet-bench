@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The nusp states off, dim, bright and blink mean pukn positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What pukn position does nusp bright indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Before every bapu press, pukn must match the current nusp reading.",
+    "quiz": {
+      "question": "When should pukn be matched to nusp?",
+      "options": {
+        "A": "Only before the first press.",
+        "B": "Before every bapu press.",
+        "C": "Only after the last press.",
+        "D": "Only when no marks are lit.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Each dort press adds one charge.",
+    "quiz": {
+      "question": "What does each dort press add?",
+      "options": {
+        "A": "Two charges.",
+        "B": "A completed operation.",
+        "C": "One charge.",
+        "D": "A different dial position.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "Each matching bapu press requires and spends one charge.",
+    "quiz": {
+      "question": "How much charge does a matching bapu spend?",
+      "options": {
+        "A": "None.",
+        "B": "All charges.",
+        "C": "Two charges.",
+        "D": "One charge.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "A third unspent charge stops everything.",
+    "quiz": {
+      "question": "What happens if dort is pressed three times without a matching bapu?",
+      "options": {
+        "A": "Everything stops.",
+        "B": "Three marks light.",
+        "C": "The third press does nothing.",
+        "D": "The dial changes.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching bapu operations light all marks.",
+    "quiz": {
+      "question": "How many matching bapu operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

@@ -1,0 +1,325 @@
+{
+  "mechanics": [
+    "visit_limit",
+    "push_box",
+    "pressure_plate",
+    "timed_gate",
+    "one_way"
+  ],
+  "life": 49,
+  "milestones": [
+    "Collect i",
+    "Cross g",
+    "Leave q on p",
+    "Collect v beyond j",
+    "Reach e holding v with q still on p"
+  ],
+  "skin": {
+    "wall": "=",
+    "floor": "_",
+    "tile_e": "e",
+    "tile_g": "g",
+    "tile_i": "i",
+    "tile_j": "j",
+    "tile_p": "p",
+    "tile_q": "q",
+    "tile_v": "v",
+    "tile_z": "z",
+    "tile_n": "n"
+  },
+  "params": {
+    "generator": "workshop",
+    "template": [
+      "===========",
+      "=@___======",
+      "=____=____=",
+      "=____=____=",
+      "=____=____=",
+      "=___zg____=",
+      "=____===j==",
+      "=____=____=",
+      "=____gn___=",
+      "=e___=____=",
+      "==========="
+    ],
+    "scatter": [
+      {
+        "symbols": [
+          "i"
+        ],
+        "cells": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "z"
+        ],
+        "cells": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "v"
+        ],
+        "cells": [
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            9,
+            9
+          ]
+        ]
+      },
+      {
+        "symbols": [
+          "q",
+          "p"
+        ],
+        "cells": [
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ]
+        ]
+      }
+    ],
+    "rules": {
+      "visit_limit": {
+        "tiles": [
+          {
+            "symbol": "z",
+            "limit": 1
+          }
+        ]
+      },
+      "push_box": {
+        "symbol": "q"
+      },
+      "pressure_plate": {
+        "plates": [
+          {
+            "symbol": "p",
+            "occupants": "box"
+          }
+        ],
+        "gates": [
+          {
+            "symbol": "j",
+            "plates": [
+              "p"
+            ]
+          }
+        ]
+      },
+      "timed_gate": {
+        "gates": [
+          {
+            "symbol": "g",
+            "interval": 1
+          }
+        ]
+      },
+      "one_way": {
+        "lanes": [
+          {
+            "symbol": "n",
+            "direction": "L"
+          }
+        ]
+      }
+    },
+    "items": [
+      {
+        "symbol": "i"
+      },
+      {
+        "symbol": "v"
+      }
+    ],
+    "progress": [
+      {
+        "kind": "collected",
+        "symbol": "i"
+      },
+      {
+        "kind": "visited",
+        "symbol": "g"
+      },
+      {
+        "kind": "plate",
+        "symbol": "p"
+      },
+      {
+        "kind": "collected",
+        "symbol": "v"
+      }
+    ],
+    "completion": [
+      {
+        "kind": "at",
+        "symbol": "e"
+      },
+      {
+        "kind": "holding",
+        "symbol": "v"
+      }
+    ]
+  },
+  "instances": [
+    9,
+    12,
+    14,
+    18,
+    20,
+    25,
+    32,
+    40,
+    41,
+    46,
+    53,
+    60,
+    63,
+    66,
+    70,
+    71
+  ],
+  "distinct_from": "A per-cell entry quota makes retracing fatal while a crate must maintain a separate timed expedition, rather than relying on ordinary lethal terrain.",
+  "id": "T1-009",
+  "theme": "T1",
+  "actions_help": "Actions: U | D | L | R",
+  "version": 1
+}

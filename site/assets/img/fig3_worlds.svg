@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470">
+<defs><marker id="m6B7785" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#6B7785"/></marker><marker id="m4F7CAC" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#4F7CAC"/></marker><marker id="mB9C1CB" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#B9C1CB"/></marker><marker id="m2F3E4E" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#2F3E4E"/></marker><marker id="m5A9E6F" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#5A9E6F"/></marker><marker id="mC46A5E" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#C46A5E"/></marker></defs>
+<rect width="900" height="470" fill="#ffffff"/>
+<rect x="4" y="4" width="372" height="462" rx="12" fill="#F1F3F6"/>
+<text x="14" y="30" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">56 worlds, six kinds of hidden rule</text>
+<rect x="10" y="42" width="176" height="134" rx="9" fill="#E3ECF6"/>
+<g transform="translate(56,90) scale(0.62)">
+<rect x="-46" y="-36" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="-23" y="-36" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="0" y="-36" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="23" y="-36" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="-46" y="-13" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="-23" y="-13" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="0" y="-13" width="21" height="21" rx="4" fill="none" stroke="#B9C1CB" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="23" y="-13" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="-46" y="10" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="-23" y="10" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="0" y="10" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<rect x="23" y="10" width="21" height="21" rx="4" fill="#ffffff" stroke="#8794A2" stroke-width="1.4" />
+<circle cx="-12.5" cy="-2.5" r="7" fill="#4F7CAC"/><path d="M-2 -2.5 L6 -2.5" stroke="#4F7CAC" stroke-width="2.4" marker-end="url(#m4F7CAC)"/>
+</g>
+<text x="106" y="72" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Grid</text>
+<text x="106" y="92" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">10 worlds</text>
+<text x="20" y="145" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">a tile vanishes after</text>
+<text x="20" y="163" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">it is crossed once</text>
+<rect x="192" y="42" width="176" height="134" rx="9" fill="#FBF3DE"/>
+<g transform="translate(238,90) scale(0.62)">
+<g transform="translate(0,4) scale(0.86)"><rect x="-52" y="-44" width="104" height="80" rx="13" fill="#2F3E4E"/><rect x="-44" y="-36" width="88" height="24" rx="7" fill="#243140"/><circle cx="-24" cy="10" r="13" fill="#E9EEF3"/><path d="M-24 10 L-24 0" stroke="#2F3E4E" stroke-width="3" stroke-linecap="round"/><circle cx="8" cy="10" r="13" fill="#E9EEF3"/><path d="M8 10 L16 5" stroke="#2F3E4E" stroke-width="3" stroke-linecap="round"/><rect x="29" y="-2" width="15" height="10" rx="3" fill="#E7C873"/><rect x="29" y="13" width="15" height="10" rx="3" fill="#9DBDDF"/><rect x="-40" y="36" width="80" height="7" rx="3" fill="#243140"/></g>
+<circle cx="-25.8" cy="-16.64" r="7.31" fill="#5A9E6F" opacity="0.35"/>
+<circle cx="-25.8" cy="-16.64" r="4.472" fill="#8FD3A0"/>
+<circle cx="-12.9" cy="-16.64" r="7.31" fill="#5A9E6F" opacity="0.35"/>
+<circle cx="-12.9" cy="-16.64" r="4.472" fill="#8FD3A0"/>
+<circle cx="0.0" cy="-16.64" r="4.472" fill="#566473"/>
+<circle cx="12.9" cy="-16.64" r="4.472" fill="#566473"/>
+<circle cx="25.8" cy="-16.64" r="4.472" fill="#566473"/>
+</g>
+<text x="288" y="72" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Machine</text>
+<text x="288" y="92" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">10 worlds</text>
+<text x="202" y="145" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">lamps show what the</text>
+<text x="202" y="163" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">dials must be set to</text>
+<rect x="10" y="182" width="176" height="134" rx="9" fill="#E3F0DF"/>
+<g transform="translate(56,230) scale(0.62)">
+<path d="M-39 -34 L-29 -34 L-29 -16 L-19 14 Q-17 22 -25 22 L-43 22 Q-51 22 -49 14 L-39 -16 Z" fill="#ffffff" stroke="#2F3E4E" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M-45 4 L-23 4 L-20 14 Q-19 19 -25 19 L-43 19 Q-49 19 -48 14 Z" fill="#E7C873"/>
+<path d="M-9 -34 L1 -34 L1 -16 L11 14 Q13 22 5 22 L-13 22 Q-21 22 -19 14 L-9 -16 Z" fill="#ffffff" stroke="#2F3E4E" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M-15 4 L7 4 L10 14 Q11 19 5 19 L-13 19 Q-19 19 -18 14 Z" fill="#9DBDDF"/>
+<path d="M18 2 L34 2" stroke="#2F3E4E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m2F3E4E)" />
+<rect x="38" y="-10" width="24" height="24" rx="6" fill="#5A9E6F"/>
+</g>
+<text x="106" y="212" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Craft</text>
+<text x="106" y="232" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">10 worlds</text>
+<text x="20" y="285" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">the order of inputs</text>
+<text x="20" y="303" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">decides the product</text>
+<rect x="192" y="182" width="176" height="134" rx="9" fill="#EAE6F3"/>
+<g transform="translate(238,230) scale(0.62)">
+<rect x="-48" y="-36" width="96" height="64" rx="9" fill="#2F3E4E"/><circle cx="-38" cy="-27" r="3" fill="#E7C873"/><circle cx="-28" cy="-27" r="3" fill="#9DBDDF"/>
+<text x="-38" y="-2" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="14" font-weight="normal" fill="#C9D3DE" text-anchor="start" xml:space="preserve">&gt; stage</text>
+<text x="-38" y="17" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="14" font-weight="bold" fill="#8FD3A0" text-anchor="start" xml:space="preserve">&gt; commit</text>
+</g>
+<text x="288" y="212" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Tool</text>
+<text x="288" y="232" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">10 worlds</text>
+<text x="202" y="285" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">a change takes effect</text>
+<text x="202" y="303" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">only after a commit</text>
+<rect x="10" y="322" width="176" height="134" rx="9" fill="#E3F0DF"/>
+<g transform="translate(56,370) scale(0.62)">
+<path d="M-22 8 L22 8 L16 26 L-16 26 Z" fill="#C9A27A"/><path d="M0 8 L0 -18" stroke="#5A9E6F" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M0 -8 Q-22 -12 -20 -30 Q-2 -28 0 -8 Z" fill="#5A9E6F"/><path d="M0 -16 Q22 -18 22 -36 Q2 -36 0 -16 Z" fill="#7DBB8E"/>
+<rect x="38" y="-34" width="10" height="60" rx="5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3"/><rect x="38" y="-14" width="10" height="22" fill="#5A9E6F" opacity="0.55"/><circle cx="43" cy="-6" r="4" fill="#2F3E4E"/>
+</g>
+<text x="106" y="352" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Care</text>
+<text x="106" y="372" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">6 worlds</text>
+<text x="20" y="425" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">a quantity grows only</text>
+<text x="20" y="443" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">inside a narrow band</text>
+<rect x="192" y="322" width="176" height="134" rx="9" fill="#F6E7E3"/>
+<g transform="translate(238,370) scale(0.62)">
+<circle cx="-30" cy="-18" r="13" fill="#ffffff" stroke="#4F7CAC" stroke-width="3"/><path d="M-48 24 Q-48 2 -30 2 Q-12 2 -12 24 Z" fill="#4F7CAC"/>
+<circle cx="30" cy="-18" r="13" fill="#ffffff" stroke="#C9B37A" stroke-width="3"/><path d="M12 24 Q12 2 30 2 Q48 2 48 24 Z" fill="#C9B37A"/>
+<path d="M-10 -22 L10 -22" stroke="#2F3E4E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m2F3E4E)" />
+<path d="M10 -10 L-10 -10" stroke="#2F3E4E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m2F3E4E)" />
+</g>
+<text x="288" y="352" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Trade</text>
+<text x="288" y="372" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">10 worlds</text>
+<text x="202" y="425" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">a party answers only</text>
+<text x="202" y="443" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">after a greeting</text>
+<rect x="382" y="4" width="514" height="462" rx="12" fill="#F1F3F6"/>
+<text x="392" y="30" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">One world in full</text>
+<text x="558" y="30" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">names are made-up words</text>
+<rect x="390" y="42" width="262" height="236" rx="8" fill="#2F3E4E"/>
+<text x="398" y="62" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve">Actions: press &lt;name&gt; |</text>
+<text x="398" y="80" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve"> set &lt;name&gt; &lt;0-3&gt; | wait</text>
+<text x="398" y="98" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve">panel:</text>
+<text x="398" y="116" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve"> rapl [0-3] 0  fogn [0-3] 2</text>
+<text x="398" y="134" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve"> dimn [press]  budo [press]</text>
+<text x="398" y="152" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve">lamps:</text>
+<text x="398" y="170" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve"> kitm dim   kosg off</text>
+<text x="398" y="188" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve"> bome off   keve off</text>
+<text x="398" y="206" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve">marks ○○○○○  moves left 33</text>
+<text x="398" y="238" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="bold" fill="#8FD3A0" text-anchor="start" xml:space="preserve">&gt; press dimn</text>
+<text x="398" y="260" font-family="'DejaVu Sans Mono', Menlo, monospace" font-size="13.5" font-weight="normal" fill="#D7DFE8" text-anchor="start" xml:space="preserve">marks ●○○○○  keve bright</text>
+<text x="390" y="304" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">What the agent sees and does</text>
+<text x="390" y="324" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">A text screen; one to five actions per</text>
+<text x="390" y="342" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">reply. A life ends when moves run out,</text>
+<text x="390" y="360" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">a rule stops everything, or all five</text>
+<text x="390" y="378" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">marks are lit. Each life starts from a</text>
+<text x="390" y="396" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">different situation, so copying a route</text>
+<text x="390" y="414" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">does not work: only rules carry over.</text>
+<rect x="660" y="42" width="228" height="166" rx="9" fill="#E3F0DF"/>
+<path d="M665.46 50.980000000000004 L680.9599999999999 50.980000000000004 L686.54 56.56 L686.54 77.02 L665.46 77.02 Z" fill="#FFFDF6" stroke="#CFC3A0" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M680.9599999999999 50.980000000000004 L680.9599999999999 56.56 L686.54 56.56" fill="#F2EAD0" stroke="#CFC3A0" stroke-width="1.3" stroke-linejoin="round"/>
+<g transform="translate(675,65.86) scale(0.62)" fill="none" stroke="#5A9E6F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-7" cy="0" r="5.5"/><path d="M-1.5 0 L12 0 M7 0 L7 5 M11.5 0 L11.5 4"/></g>
+<text x="692" y="62" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Designer's note</text>
+<text x="692" y="80" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">261 of 300 characters</text>
+<text x="668" y="102.0" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">kitm and kosg show the</text>
+<text x="668" y="119.4" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">settings the two dials must</text>
+<text x="668" y="136.8" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">match. Press dimn, wait once,</text>
+<text x="668" y="154.2" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">then press budo. Three moves</text>
+<text x="668" y="171.6" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">after dimn without a matching</text>
+<text x="668" y="189.0" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">budo: everything stops.</text>
+<rect x="660" y="214" width="228" height="160" rx="9" fill="#ffffff" stroke="#DDE2E8" stroke-width="1.4"/>
+<text x="668" y="234" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">One of its 6 facts</text>
+<text x="668" y="253" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">Fact: pressing dimn restarts</text>
+<text x="668" y="270" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">the timer.</text>
+<text x="668" y="292" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Q: what does dimn do?</text>
+<text x="668" y="312" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">A. pauses it</text>
+<text x="778" y="312" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">B. advances it</text>
+<text x="668" y="330" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5A9E6F" text-anchor="start" xml:space="preserve">C. restarts it</text>
+<text x="778" y="330" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">D. sets the dials</text>
+<text x="668" y="348" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">E. not stated</text>
+<rect x="660" y="380" width="228" height="82" rx="9" fill="#ffffff" stroke="#DDE2E8" stroke-width="1.4"/>
+<text x="668" y="400" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">A reader sees only a note</text>
+<rect x="668" y="410" width="66" height="20" rx="10" fill="#5A9E6F"/>
+<text x="701" y="425" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">right</text>
+<text x="701" y="450" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="middle" xml:space="preserve">picks C</text>
+<rect x="740" y="410" width="66" height="20" rx="10" fill="#C46A5E"/>
+<text x="773" y="425" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">wrong</text>
+<text x="773" y="450" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="middle" xml:space="preserve">A, B, D</text>
+<rect x="812" y="410" width="66" height="20" rx="10" fill="#8794A2"/>
+<text x="845" y="425" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">absent</text>
+<text x="845" y="450" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="middle" xml:space="preserve">picks E</text>
+</svg>

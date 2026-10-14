@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "nove 1 enables emitting rows.",
+    "quiz": {
+      "question": "What enables output?",
+      "options": {
+        "A": "nove 0",
+        "B": "kunm",
+        "C": "nove 1",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "goal",
+    "required": true,
+    "statement": "Emit every row in increasing X order.",
+    "quiz": {
+      "question": "Which output is required?",
+      "options": {
+        "A": "All rows sorted by Y",
+        "B": "All rows sorted by X",
+        "C": "All rows in screen order",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "danger",
+    "required": true,
+    "statement": "Emitting a repeated row ends life in mode 1.",
+    "quiz": {
+      "question": "What happens on a repeated row?",
+      "options": {
+        "A": "Life ends",
+        "B": "Its earlier copy is replaced",
+        "C": "The command is ignored",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "danger",
+    "required": true,
+    "statement": "A non-increasing X ends life in mode 1.",
+    "quiz": {
+      "question": "What happens on a lower X in mode 1?",
+      "options": {
+        "A": "The queue sorts itself",
+        "B": "The command is ignored",
+        "C": "Life ends",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "puki empties the store and ends life in mode 1.",
+    "quiz": {
+      "question": "What does puki do in mode 1?",
+      "options": {
+        "A": "It previews the output.",
+        "B": "It empties the store and ends life.",
+        "C": "It finalizes the queue.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "order",
+    "required": true,
+    "statement": "After all rows are emitted, nove 0 followed by kunm completes the output.",
+    "quiz": {
+      "question": "What follows emitting all rows?",
+      "options": {
+        "A": "nove 1 then kunm",
+        "B": "nove 0 then kunm",
+        "C": "kunm",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  }
+]

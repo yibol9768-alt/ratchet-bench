@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Replay · RATCHET</title>
+<meta name="description" content="Step through a model's real lives and notes on any RATCHET world, Relay next to Memory.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
+</head><body>
+<main>
+  <h1><span class="amber">$</span> ratchet replay <span class="cyan" id="title"></span></h1>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:6px">
+    <select id="msel" class="btn"></select><select id="wsel" class="btn"></select>
+    <span class="dim" style="font-size:13px">keys: <kbd>h</kbd>/<kbd>l</kbd> step · <kbd>[</kbd>/<kbd>]</kbd> life · <kbd>space</kbd> play</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;margin:12px 0">
+    <button class="btn" id="prevL">◂ life</button><button class="btn" id="prev">◂</button><button class="btn primary" id="playb">▶ play</button><button class="btn" id="next">▸</button><button class="btn" id="nextL">life ▸</button>
+    <input type="range" id="slider" min="0" max="0" value="0" style="flex:1;accent-color:var(--amber)">
+    <span id="pos" class="dim num" style="min-width:10em;text-align:right"></span>
+  </div>
+  <div class="grid2">
+    <section><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t" id="rbar">relay</span></div><pre id="rscr" class="screen-scroll" style="min-height:420px"></pre></div>
+      <div class="note" id="rnote" style="margin-top:10px"></div></section>
+    <section><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t" id="mbar">memory</span></div><pre id="mscr" class="screen-scroll" style="min-height:420px"></pre></div>
+      <div id="mtrack" class="lifelog" style="margin-top:10px"></div></section>
+  </div>
+</main>
+<script type="module" src="assets/js/pages/replay.js"></script>
+</body></html>

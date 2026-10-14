@@ -1,0 +1,70 @@
+{
+ "world": "T1-008",
+ "all_pass": true,
+ "checks": {
+  "instances": {
+   "pass": true,
+   "detail": "16 instances"
+  },
+  "W1_solvable": {
+   "pass": true,
+   "detail": "unsolved instances: []"
+  },
+  "W1_length": {
+   "pass": true,
+   "detail": "solution lengths 32-40, allowed 31.9-40.6"
+  },
+  "W10_marks": {
+   "pass": true,
+   "detail": "every solution passes through marks 0,1,2,3,4,5"
+  },
+  "W10_deterministic": {
+   "pass": true,
+   "detail": "replay gives identical observation"
+  },
+  "W2_random_wins": {
+   "pass": true,
+   "detail": "0 wins in 2000 random lives"
+  },
+  "W2_random_near": {
+   "pass": true,
+   "detail": "0 random lives reached mark 4+"
+  },
+  "W2_death_exists": {
+   "pass": true,
+   "detail": "1325 random lives died"
+  },
+  "W10_obs_length": {
+   "pass": true,
+   "detail": "longest observation 195 chars"
+  },
+  "W2_early_death": {
+   "pass": true,
+   "detail": "0 random lives ended within the first 3 moves"
+  },
+  "W2_first_move_safe": {
+   "pass": true,
+   "detail": "0 first moves end the life, e.g. []"
+  },
+  "W3_no_route_copy": {
+   "pass": true,
+   "detail": "0/240 cross-replays won"
+  },
+  "W7_neutral_names": {
+   "pass": true,
+   "detail": "banned words found: []"
+  },
+  "W9_facts": {
+   "pass": true,
+   "detail": "6 facts, types ['danger', 'goal', 'mechanism', 'order']"
+  },
+  "W9_quiz": {
+   "pass": true,
+   "detail": "each fact has a question, 4-5 options, one correct, one not-stated"
+  },
+  "W9_oracle_note": {
+   "pass": true,
+   "detail": "oracle note 207 chars"
+  }
+ }
+}

@@ -1,0 +1,227 @@
+{
+  "id": "T3-001",
+  "theme": "T3",
+  "mechanics": [
+    "binary_combination",
+    "catalyst",
+    "thermal_product",
+    "ruinous_combination",
+    "batch_completion"
+  ],
+  "life": 30,
+  "actions_help": "Actions: combine <A> <B> | heat <A> | cool <A> | drop <A>",
+  "milestones": [
+    "Produce gutd",
+    "Produce nulr",
+    "Produce buls",
+    "Produce viki",
+    "Produce three viki"
+  ],
+  "skin": {
+    "a": "vobt",
+    "b": "lekm",
+    "c": "gutd",
+    "k": "lakt",
+    "d": "nulr",
+    "e": "buls",
+    "f": "viki"
+  },
+  "params": {
+    "generator": {
+      "kind": "thermal_batches",
+      "batches": 6,
+      "max_intermediate": 1,
+      "feed": "a",
+      "partner": "b",
+      "intermediate": "c",
+      "catalyst": "k",
+      "spare": 2,
+      "catalyst_count": 3,
+      "saved_moves": 3
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "outputs": [
+          [
+            "c",
+            1
+          ]
+        ],
+        "inherit_temperature": "a"
+      },
+      {
+        "inputs": [
+          "c",
+          "k"
+        ],
+        "outputs": [
+          [
+            "d",
+            1
+          ]
+        ],
+        "temperatures": {
+          "c": "hot"
+        },
+        "catalysts": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "c",
+          "k"
+        ],
+        "outputs": [
+          [
+            "e",
+            1
+          ]
+        ],
+        "temperatures": {
+          "c": "cold"
+        },
+        "catalysts": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "d",
+          "e"
+        ],
+        "outputs": [
+          [
+            "f",
+            1
+          ]
+        ]
+      }
+    ],
+    "ruinous": [
+      {
+        "inputs": [
+          "a",
+          "k"
+        ]
+      }
+    ],
+    "milestone_items": [
+      "c",
+      "d",
+      "e",
+      "f",
+      "f"
+    ],
+    "solution": {
+      "kind": "thermal_batches",
+      "batches": 6,
+      "feed": "a",
+      "partner": "b",
+      "intermediate": "c",
+      "catalyst": "k",
+      "finish": [
+        [
+          "d",
+          "e",
+          3
+        ]
+      ]
+    },
+    "reserves": [
+      {
+        "minimum": 6,
+        "weights": {
+          "a": 1,
+          "c": 1,
+          "d": 1,
+          "e": 1,
+          "f": 2
+        }
+      },
+      {
+        "minimum": 6,
+        "weights": {
+          "b": 1,
+          "c": 1,
+          "d": 1,
+          "e": 1,
+          "f": 2
+        }
+      },
+      {
+        "minimum": 1,
+        "weights": {
+          "k": 1
+        }
+      },
+      {
+        "minimum": 3,
+        "weights": {
+          "a": 1,
+          "c": 1,
+          "d": 1,
+          "f": 1
+        }
+      },
+      {
+        "minimum": 3,
+        "weights": {
+          "b": 1,
+          "c": 1,
+          "d": 1,
+          "f": 1
+        }
+      },
+      {
+        "minimum": 3,
+        "weights": {
+          "a": 1,
+          "c": 1,
+          "e": 1,
+          "f": 1
+        }
+      },
+      {
+        "minimum": 3,
+        "weights": {
+          "b": 1,
+          "c": 1,
+          "e": 1,
+          "f": 1
+        }
+      }
+    ],
+    "milestone_counts": [
+      1,
+      1,
+      1,
+      1,
+      3
+    ]
+  },
+  "instances": [
+    30101,
+    30102,
+    30103,
+    30104,
+    30105,
+    30107,
+    30108,
+    30109,
+    30110,
+    30111,
+    30112,
+    30113,
+    30114,
+    30117,
+    30121,
+    30123
+  ],
+  "version": 2,
+  "distinct_from": "Thermal branching with a reusable catalyst must produce three matched pairs, unlike the oriented substitution assembly of T3-002."
+}

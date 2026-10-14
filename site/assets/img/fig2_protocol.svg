@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 446" width="900" height="446">
+<defs><marker id="m6B7785" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#6B7785"/></marker><marker id="m4F7CAC" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#4F7CAC"/></marker><marker id="mB9C1CB" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#B9C1CB"/></marker><marker id="m2F3E4E" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#2F3E4E"/></marker><marker id="m5A9E6F" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#5A9E6F"/></marker><marker id="mC46A5E" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#C46A5E"/></marker></defs>
+<rect width="900" height="446" fill="#ffffff"/>
+<rect x="4" y="4" width="548" height="438" rx="12" fill="#F1F3F6"/>
+<text x="14" y="30" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Six conditions on the same worlds</text>
+<text x="262" y="54" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="middle" xml:space="preserve">writer reads</text>
+<text x="336" y="54" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="middle" xml:space="preserve">next gets</text>
+<text x="398" y="54" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="middle" xml:space="preserve">agent</text>
+<text x="450" y="54" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">marks, Sol</text>
+<rect x="10" y="64" width="536" height="56" rx="9" fill="#ffffff" stroke="#DDE2E8" stroke-width="1.4"/>
+<circle cx="27" cy="92" r="14" fill="#B9C1CB"/>
+<text x="27" y="98" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">S</text>
+<text x="48" y="89" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Solo</text>
+<text x="48" y="108" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">one life, no information</text>
+<text x="266" y="96" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#B9C1CB" text-anchor="middle" xml:space="preserve">—</text>
+<text x="336" y="96" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#B9C1CB" text-anchor="middle" xml:space="preserve">—</text>
+<g transform="translate(378,96) scale(0.5)"><line x1="0" y1="-19" x2="0" y2="-25" stroke="#4F7CAC" stroke-width="2.6" stroke-linecap="round"/><circle cx="0" cy="-27" r="3.4" fill="#4F7CAC"/><rect x="-18" y="-19" width="36" height="32" rx="10" fill="#ffffff" stroke="#4F7CAC" stroke-width="2.6"/><circle cx="-7" cy="-5" r="3.4" fill="#2F3E4E"/><circle cx="7" cy="-5" r="3.4" fill="#2F3E4E"/><path d="M-5 6 L5 6" stroke="#2F3E4E" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<text x="393" y="97" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6B7785" text-anchor="start" xml:space="preserve">new</text>
+<rect x="450" y="85" width="50" height="14" rx="7" fill="#ffffff" stroke="#D5DAE1"/><rect x="450" y="85" width="12.2" height="14" rx="7" fill="#B9C1CB"/>
+<text x="506" y="98" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">1.22</text>
+<rect x="10" y="126" width="536" height="56" rx="9" fill="#FBF3DE"/>
+<circle cx="27" cy="154" r="14" fill="#C9B37A"/>
+<text x="27" y="160" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">R</text>
+<text x="48" y="151" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Relay</text>
+<text x="48" y="170" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">a note from a note + one life</text>
+<path d="M239.46 140.98 L254.96 140.98 L260.54 146.56 L260.54 167.02 L239.46 167.02 Z" fill="#FFFDF6" stroke="#CFC3A0" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M254.96 140.98 L254.96 146.56 L260.54 146.56" fill="#F2EAD0" stroke="#CFC3A0" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M243.36599999999999 147.05599999999998 L247.334 151.024 M247.334 147.05599999999998 L243.36599999999999 151.024" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<path d="M252.046 147.05599999999998 L256.014 151.024 M256.014 147.05599999999998 L252.046 151.024" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<path d="M243.36599999999999 153.87599999999998 L247.334 157.844 M247.334 153.87599999999998 L243.36599999999999 157.844" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<path d="M252.046 153.87599999999998 L256.014 157.844 M256.014 153.87599999999998 L252.046 157.844" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<text x="265" y="158" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#6B7785" text-anchor="middle" xml:space="preserve">+</text>
+<rect x="269.6" y="146.8" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="273.6" y1="150.8" x2="286.4" y2="150.8" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="273.6" y1="154.0" x2="286.4" y2="154.0" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="273.6" y1="157.2" x2="286.4" y2="157.2" stroke="#A9B4C0" stroke-width="1.2"/>
+<path d="M325.46 140.98 L340.96000000000004 140.98 L346.54 146.56 L346.54 167.02 L325.46 167.02 Z" fill="#FFFDF6" stroke="#CFC3A0" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M340.96000000000004 140.98 L340.96000000000004 146.56 L346.54 146.56" fill="#F2EAD0" stroke="#CFC3A0" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M329.36600000000004 147.05599999999998 L333.334 151.024 M333.334 147.05599999999998 L329.36600000000004 151.024" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<path d="M338.04600000000005 147.05599999999998 L342.014 151.024 M342.014 147.05599999999998 L338.04600000000005 151.024" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<path d="M329.36600000000004 153.87599999999998 L333.334 157.844 M333.334 153.87599999999998 L329.36600000000004 157.844" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<path d="M338.04600000000005 153.87599999999998 L342.014 157.844 M342.014 153.87599999999998 L338.04600000000005 157.844" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<path d="M329.36600000000004 160.696 L333.334 164.66400000000002 M333.334 160.696 L329.36600000000004 164.66400000000002" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<path d="M338.04600000000005 160.696 L342.014 164.66400000000002 M342.014 160.696 L338.04600000000005 164.66400000000002" stroke="#C46A5E" stroke-width="1.364" stroke-linecap="round"/>
+<path d="M296 154 L318 154" stroke="#6B7785" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m6B7785)" />
+<g transform="translate(378,158) scale(0.5)"><line x1="0" y1="-19" x2="0" y2="-25" stroke="#4F7CAC" stroke-width="2.6" stroke-linecap="round"/><circle cx="0" cy="-27" r="3.4" fill="#4F7CAC"/><rect x="-18" y="-19" width="36" height="32" rx="10" fill="#ffffff" stroke="#4F7CAC" stroke-width="2.6"/><circle cx="-7" cy="-5" r="3.4" fill="#2F3E4E"/><circle cx="7" cy="-5" r="3.4" fill="#2F3E4E"/><path d="M-5 6 L5 6" stroke="#2F3E4E" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<text x="393" y="159" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6B7785" text-anchor="start" xml:space="preserve">new</text>
+<rect x="450" y="147" width="50" height="14" rx="7" fill="#ffffff" stroke="#D5DAE1"/><rect x="450" y="147" width="16.5" height="14" rx="7" fill="#C9B37A"/>
+<text x="506" y="160" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">1.65</text>
+<rect x="10" y="188" width="536" height="56" rx="9" fill="#E3ECF6"/>
+<circle cx="27" cy="216" r="14" fill="#4F7CAC"/>
+<text x="27" y="222" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">C</text>
+<text x="48" y="213" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Compaction relay</text>
+<text x="48" y="232" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">the same note, from the record</text>
+<rect x="257.72" y="212.12" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="261.72" y1="216.12" x2="274.52" y2="216.12" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="261.72" y1="219.32" x2="274.52" y2="219.32" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="261.72" y1="222.51999999999998" x2="274.52" y2="222.51999999999998" stroke="#A9B4C0" stroke-width="1.2"/>
+<rect x="255.16" y="207.96" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="259.16" y1="211.96" x2="271.96" y2="211.96" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="259.16" y1="215.16" x2="271.96" y2="215.16" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="259.16" y1="218.35999999999999" x2="271.96" y2="218.35999999999999" stroke="#A9B4C0" stroke-width="1.2"/>
+<rect x="252.6" y="203.8" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="256.6" y1="207.8" x2="269.4" y2="207.8" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="256.6" y1="211.0" x2="269.4" y2="211.0" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="256.6" y1="214.2" x2="269.4" y2="214.2" stroke="#A9B4C0" stroke-width="1.2"/>
+<path d="M325.46 202.98 L340.96000000000004 202.98 L346.54 208.56 L346.54 229.02 L325.46 229.02 Z" fill="#FFFDF6" stroke="#CFC3A0" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M340.96000000000004 202.98 L340.96000000000004 208.56 L346.54 208.56" fill="#F2EAD0" stroke="#CFC3A0" stroke-width="1.3" stroke-linejoin="round"/>
+<g transform="translate(335,217.86) scale(0.62)" fill="none" stroke="#5A9E6F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-7" cy="0" r="5.5"/><path d="M-1.5 0 L12 0 M7 0 L7 5 M11.5 0 L11.5 4"/></g>
+<path d="M296 216 L318 216" stroke="#6B7785" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m6B7785)" />
+<g transform="translate(378,220) scale(0.5)"><line x1="0" y1="-19" x2="0" y2="-25" stroke="#4F7CAC" stroke-width="2.6" stroke-linecap="round"/><circle cx="0" cy="-27" r="3.4" fill="#4F7CAC"/><rect x="-18" y="-19" width="36" height="32" rx="10" fill="#ffffff" stroke="#4F7CAC" stroke-width="2.6"/><circle cx="-7" cy="-5" r="3.4" fill="#2F3E4E"/><circle cx="7" cy="-5" r="3.4" fill="#2F3E4E"/><path d="M-5 6 L5 6" stroke="#2F3E4E" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<text x="393" y="221" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6B7785" text-anchor="start" xml:space="preserve">new</text>
+<rect x="450" y="209" width="50" height="14" rx="7" fill="#ffffff" stroke="#D5DAE1"/><rect x="450" y="209" width="34.675" height="14" rx="7" fill="#4F7CAC"/>
+<text x="506" y="222" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">3.47</text>
+<rect x="10" y="250" width="536" height="56" rx="9" fill="#E3F0DF"/>
+<circle cx="27" cy="278" r="14" fill="#5A9E6F"/>
+<text x="27" y="284" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">F</text>
+<text x="48" y="275" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Record relay</text>
+<text x="48" y="294" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">the full record, to a new agent</text>
+<text x="266" y="282" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#B9C1CB" text-anchor="middle" xml:space="preserve">—</text>
+<rect x="327.72" y="274.12" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="331.72" y1="278.12" x2="344.52" y2="278.12" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="331.72" y1="281.32" x2="344.52" y2="281.32" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="331.72" y1="284.52" x2="344.52" y2="284.52" stroke="#A9B4C0" stroke-width="1.2"/>
+<rect x="325.16" y="269.96000000000004" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="329.16" y1="273.96000000000004" x2="341.96" y2="273.96000000000004" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="329.16" y1="277.16" x2="341.96" y2="277.16" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="329.16" y1="280.36" x2="341.96" y2="280.36" stroke="#A9B4C0" stroke-width="1.2"/>
+<rect x="322.6" y="265.8" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="326.6" y1="269.8" x2="339.4" y2="269.8" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="326.6" y1="273.0" x2="339.4" y2="273.0" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="326.6" y1="276.2" x2="339.4" y2="276.2" stroke="#A9B4C0" stroke-width="1.2"/>
+<g transform="translate(378,282) scale(0.5)"><line x1="0" y1="-19" x2="0" y2="-25" stroke="#4F7CAC" stroke-width="2.6" stroke-linecap="round"/><circle cx="0" cy="-27" r="3.4" fill="#4F7CAC"/><rect x="-18" y="-19" width="36" height="32" rx="10" fill="#ffffff" stroke="#4F7CAC" stroke-width="2.6"/><circle cx="-7" cy="-5" r="3.4" fill="#2F3E4E"/><circle cx="7" cy="-5" r="3.4" fill="#2F3E4E"/><path d="M-5 6 L5 6" stroke="#2F3E4E" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<text x="393" y="283" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6B7785" text-anchor="start" xml:space="preserve">new</text>
+<rect x="450" y="271" width="50" height="14" rx="7" fill="#ffffff" stroke="#D5DAE1"/><rect x="450" y="271" width="42.9" height="14" rx="7" fill="#5A9E6F"/>
+<text x="506" y="284" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">4.29</text>
+<rect x="10" y="312" width="536" height="56" rx="9" fill="#EAE6F3"/>
+<circle cx="27" cy="340" r="14" fill="#2F3E4E"/>
+<text x="27" y="346" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">M</text>
+<text x="48" y="337" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Memory</text>
+<text x="48" y="356" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">one agent keeps everything</text>
+<text x="266" y="344" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#B9C1CB" text-anchor="middle" xml:space="preserve">—</text>
+<rect x="327.72" y="336.12" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="331.72" y1="340.12" x2="344.52" y2="340.12" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="331.72" y1="343.32" x2="344.52" y2="343.32" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="331.72" y1="346.52" x2="344.52" y2="346.52" stroke="#A9B4C0" stroke-width="1.2"/>
+<rect x="325.16" y="331.96000000000004" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="329.16" y1="335.96000000000004" x2="341.96" y2="335.96000000000004" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="329.16" y1="339.16" x2="341.96" y2="339.16" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="329.16" y1="342.36" x2="341.96" y2="342.36" stroke="#A9B4C0" stroke-width="1.2"/>
+<rect x="322.6" y="327.8" width="20.8" height="14.4" rx="2.5" fill="#ffffff" stroke="#8794A2" stroke-width="1.3" />
+<line x1="326.6" y1="331.8" x2="339.4" y2="331.8" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="326.6" y1="335.0" x2="339.4" y2="335.0" stroke="#A9B4C0" stroke-width="1.2"/>
+<line x1="326.6" y1="338.2" x2="339.4" y2="338.2" stroke="#A9B4C0" stroke-width="1.2"/>
+<g transform="translate(378,344) scale(0.5)"><line x1="0" y1="-19" x2="0" y2="-25" stroke="#4F7CAC" stroke-width="2.6" stroke-linecap="round"/><circle cx="0" cy="-27" r="3.4" fill="#4F7CAC"/><rect x="-18" y="-19" width="36" height="32" rx="10" fill="#ffffff" stroke="#4F7CAC" stroke-width="2.6"/><circle cx="-7" cy="-5" r="3.4" fill="#2F3E4E"/><circle cx="7" cy="-5" r="3.4" fill="#2F3E4E"/><path d="M-6 4 Q0 10 6 4" stroke="#2F3E4E" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<text x="393" y="345" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6B7785" text-anchor="start" xml:space="preserve">same</text>
+<rect x="450" y="333" width="50" height="14" rx="7" fill="#ffffff" stroke="#D5DAE1"/><rect x="450" y="333" width="42.45" height="14" rx="7" fill="#2F3E4E"/>
+<text x="506" y="346" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">4.25</text>
+<rect x="10" y="374" width="536" height="56" rx="9" fill="#ffffff" stroke="#DDE2E8" stroke-width="1.4"/>
+<circle cx="27" cy="402" r="14" fill="#8794A2"/>
+<text x="27" y="408" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">O</text>
+<text x="48" y="399" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">Oracle</text>
+<text x="48" y="418" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">one life, the designer's note</text>
+<text x="266" y="406" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#B9C1CB" text-anchor="middle" xml:space="preserve">—</text>
+<path d="M325.46 388.98 L340.96000000000004 388.98 L346.54 394.56 L346.54 415.02 L325.46 415.02 Z" fill="#FFFDF6" stroke="#CFC3A0" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M340.96000000000004 388.98 L340.96000000000004 394.56 L346.54 394.56" fill="#F2EAD0" stroke="#CFC3A0" stroke-width="1.3" stroke-linejoin="round"/>
+<g transform="translate(335,403.86) scale(0.62)" fill="none" stroke="#5A9E6F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-7" cy="0" r="5.5"/><path d="M-1.5 0 L12 0 M7 0 L7 5 M11.5 0 L11.5 4"/></g>
+<g transform="translate(378,406) scale(0.5)"><line x1="0" y1="-19" x2="0" y2="-25" stroke="#4F7CAC" stroke-width="2.6" stroke-linecap="round"/><circle cx="0" cy="-27" r="3.4" fill="#4F7CAC"/><rect x="-18" y="-19" width="36" height="32" rx="10" fill="#ffffff" stroke="#4F7CAC" stroke-width="2.6"/><circle cx="-7" cy="-5" r="3.4" fill="#2F3E4E"/><circle cx="7" cy="-5" r="3.4" fill="#2F3E4E"/><path d="M-5 6 L5 6" stroke="#2F3E4E" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<text x="393" y="407" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6B7785" text-anchor="start" xml:space="preserve">new</text>
+<rect x="450" y="395" width="50" height="14" rx="7" fill="#ffffff" stroke="#D5DAE1"/><rect x="450" y="395" width="50.0" height="14" rx="7" fill="#8794A2"/>
+<text x="506" y="408" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">5.00</text>
+<rect x="558" y="4" width="338" height="438" rx="12" fill="#F1F3F6"/>
+<text x="568" y="30" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">What each step costs</text>
+<text x="568" y="52" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">M − R = (C − R) + (F − C) + (M − F)</text>
+<text x="572" y="83" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">gpt-6-astra</text>
+<text x="872" y="83" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#6B7785" text-anchor="end" xml:space="preserve">loss 1.31</text>
+<rect x="572" y="90" width="300" height="26" rx="6" fill="#ffffff" stroke="#D5DAE1"/>
+<rect x="572" y="90" width="186.0" height="26" rx="6" fill="#C9B37A"/><rect x="752.0" y="90" width="6" height="26" fill="#C9B37A"/>
+<rect x="758.0" y="90" width="64.95" height="26" fill="#4F7CAC"/><rect x="822.95" y="90" width="43.05000000000001" height="26" fill="#A9C3E0"/>
+<text x="665.0" y="108" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">3.10</text>
+<text x="790.475" y="108" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">+1.08</text>
+<text x="844.4749999999999" y="108" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2F3E4E" text-anchor="middle" xml:space="preserve">+0.72</text>
+<path d="M836.45 118 l-5.5 9 l11 0 z" fill="#2F3E4E"/>
+<text x="836.45" y="143" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2F3E4E" text-anchor="middle" xml:space="preserve">M 4.41</text>
+<text x="572" y="167" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">gpt-6.1-sol</text>
+<text x="872" y="167" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#6B7785" text-anchor="end" xml:space="preserve">loss 2.60</text>
+<rect x="572" y="174" width="300" height="26" rx="6" fill="#ffffff" stroke="#D5DAE1"/>
+<rect x="572" y="174" width="99.0" height="26" rx="6" fill="#C9B37A"/><rect x="665.0" y="174" width="6" height="26" fill="#C9B37A"/>
+<rect x="671.0" y="174" width="109.05000000000003" height="26" fill="#4F7CAC"/><rect x="780.05" y="174" width="49.34999999999999" height="26" fill="#A9C3E0"/>
+<text x="621.5" y="192" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">1.65</text>
+<text x="725.525" y="192" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">+1.82</text>
+<text x="804.725" y="192" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2F3E4E" text-anchor="middle" xml:space="preserve">+0.82</text>
+<path d="M826.7 202 l-5.5 9 l11 0 z" fill="#2F3E4E"/>
+<text x="826.7" y="227" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2F3E4E" text-anchor="middle" xml:space="preserve">M 4.25</text>
+<text x="572" y="251" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F3E4E" text-anchor="start" xml:space="preserve">gpt-5.6-terra</text>
+<text x="872" y="251" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#6B7785" text-anchor="end" xml:space="preserve">loss 2.03</text>
+<rect x="572" y="258" width="300" height="26" rx="6" fill="#ffffff" stroke="#D5DAE1"/>
+<rect x="572" y="258" width="93.60000000000001" height="26" rx="6" fill="#C9B37A"/><rect x="659.6" y="258" width="6" height="26" fill="#C9B37A"/>
+<rect x="665.6" y="258" width="48.44999999999998" height="26" fill="#4F7CAC"/><rect x="714.05" y="258" width="55.35000000000002" height="26" fill="#A9C3E0"/>
+<text x="618.8" y="276" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">1.56</text>
+<text x="689.825" y="276" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">+0.81</text>
+<text x="741.725" y="276" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2F3E4E" text-anchor="middle" xml:space="preserve">+0.92</text>
+<path d="M787.55 286 l-5.5 9 l11 0 z" fill="#2F3E4E"/>
+<text x="787.55" y="311" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2F3E4E" text-anchor="middle" xml:space="preserve">M 3.59</text>
+<rect x="572" y="337" width="15" height="13" rx="3" fill="#C9B37A"/>
+<text x="594" y="348" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">R: reached by Relay</text>
+<rect x="572" y="356" width="15" height="13" rx="3" fill="#4F7CAC"/>
+<text x="594" y="367" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">C − R: repeated compression</text>
+<rect x="572" y="375" width="15" height="13" rx="3" fill="#A9C3E0"/>
+<text x="594" y="386" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">F − C: one compression</text>
+<path d="M579.5 394 l-6 10 l12 0 z" fill="#2F3E4E"/>
+<text x="594" y="405" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#2F3E4E" text-anchor="start" xml:space="preserve">M: Memory</text>
+<text x="692" y="405" font-family="'Nimbus Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B7785" text-anchor="start" xml:space="preserve">M − F: -0.49, -0.04, +0.30</text>
+</svg>

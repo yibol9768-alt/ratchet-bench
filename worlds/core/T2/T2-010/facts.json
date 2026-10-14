@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The senn and bema states off, dim, bright and blink mean taln and kidm positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Match both dials to their lamps before raising fost.",
+    "quiz": {
+      "question": "When should both dials be matched?",
+      "options": {
+        "A": "Only at startup.",
+        "B": "Before each rise of fost.",
+        "C": "After each rise.",
+        "D": "Only after logp.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "After each rise, reno lowers fost to 0 and permits another rise.",
+    "quiz": {
+      "question": "What prepares another rise after an accepted operation?",
+      "options": {
+        "A": "Leave fost at 1.",
+        "B": "Set fost to 1 again.",
+        "C": "Press reno to lower fost.",
+        "D": "Press logp while fost stays at 1.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "After reno, press logp while fost is 0 to clear load.",
+    "quiz": {
+      "question": "When can logp clear the load?",
+      "options": {
+        "A": "While fost is 1.",
+        "B": "Only after all marks light.",
+        "C": "Only before the first rise.",
+        "D": "After reno, while fost is 0.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Operations and moves with fost at 1 add load, and load over 5 stops everything.",
+    "quiz": {
+      "question": "What happens if load rises above 5?",
+      "options": {
+        "A": "Everything stops.",
+        "B": "One mark lights.",
+        "C": "The load resets itself.",
+        "D": "Only logp is affected.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching 0-to-1 rises of fost light all marks.",
+    "quiz": {
+      "question": "What lights all marks?",
+      "options": {
+        "A": "Keeping fost at 1 for four moves.",
+        "B": "Four matching 0-to-1 rises.",
+        "C": "Four reno presses.",
+        "D": "Four logp presses.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

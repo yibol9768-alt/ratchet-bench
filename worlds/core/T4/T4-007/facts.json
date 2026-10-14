@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "puzg initializes the session.",
+    "quiz": {
+      "question": "What runs first?",
+      "options": {
+        "A": "sung",
+        "B": "mofs",
+        "C": "puzg",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "goal",
+    "required": true,
+    "statement": "Produce output for every [ row by matching X in the ] table.",
+    "quiz": {
+      "question": "Which matching rule creates the output?",
+      "options": {
+        "A": "Equal screen positions",
+        "B": "Equal X across the tables",
+        "C": "Equal Y across the tables",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "sung takes a [ row before a ] row.",
+    "quiz": {
+      "question": "Which row goes first?",
+      "options": {
+        "A": "The [ row",
+        "B": "The ] row",
+        "C": "Either row",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The ] row's Y is copied into separate output while both tables remain unchanged.",
+    "quiz": {
+      "question": "What does output contain?",
+      "options": {
+        "A": "The [ row's original Y",
+        "B": "The sum of both Y values",
+        "C": "The matching ] row's Y",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "After initialization, binding unequal X values ends life.",
+    "quiz": {
+      "question": "Which binding ends life?",
+      "options": {
+        "A": "Unequal Y",
+        "B": "Unequal X",
+        "C": "Equal X",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "After every [ row has output, mofs completes the view.",
+    "quiz": {
+      "question": "What follows all six outputs?",
+      "options": {
+        "A": "mofs",
+        "B": "puzg",
+        "C": "sung",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

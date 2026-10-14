@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "fipk initializes the session.",
+    "quiz": {
+      "question": "What runs first?",
+      "options": {
+        "A": "labu",
+        "B": "vinp",
+        "C": "fipk",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "goal",
+    "required": true,
+    "statement": "Follow the entire X-linked chain from @ until X is a dot.",
+    "quiz": {
+      "question": "Where does the walk start?",
+      "options": {
+        "A": "Any row",
+        "B": "The row named by @",
+        "C": "The first listed row",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "labu records a row and the next row must be the one named in its X.",
+    "quiz": {
+      "question": "Which row follows the current row?",
+      "options": {
+        "A": "The row named by its X",
+        "B": "The next listed row",
+        "C": "The row named by its Y",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "danger",
+    "required": true,
+    "statement": "After initialization, skipping a link or repeating a row ends life.",
+    "quiz": {
+      "question": "Which walk ends life?",
+      "options": {
+        "A": "Following the next X",
+        "B": "Reaching an X dot",
+        "C": "A skipped link or repeated row",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "After reaching the X dot, vinp completes the walk.",
+    "quiz": {
+      "question": "What follows the dot?",
+      "options": {
+        "A": "labu",
+        "B": "vinp",
+        "C": "fipk",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "mechanism",
+    "required": false,
+    "statement": "kunb is an alias of labu.",
+    "quiz": {
+      "question": "What does the alias do?",
+      "options": {
+        "A": "The same as labu",
+        "B": "Initializes the session",
+        "C": "Reverses the chain",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

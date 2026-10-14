@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "At lirl, swap riru for the item beside its dot.",
+    "quiz": {
+      "question": "Which output is currently purchasable?",
+      "options": {
+        "A": "The item beside the supplier's dot.",
+        "B": "Any held stock equally.",
+        "C": "Always the leftmost panel item.",
+        "D": "The last purchased item forever.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "quantity",
+    "required": true,
+    "statement": "Each lirl swap also takes one larn.",
+    "quiz": {
+      "question": "What accompanies each principal input?",
+      "options": {
+        "A": "Two output items.",
+        "B": "One larn.",
+        "C": "Nothing.",
+        "D": "The final item.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Give summ only panel items in the displayed counts.",
+    "quiz": {
+      "question": "How are the purchases delivered?",
+      "options": {
+        "A": "As reversed swaps.",
+        "B": "As gifts of the principal input.",
+        "C": "As gifts matching the panel counts.",
+        "D": "As gifts to the supplier again.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Ask digl for milt after filling summ's panel.",
+    "quiz": {
+      "question": "What completes the route?",
+      "options": {
+        "A": "A final gift to the supplier.",
+        "B": "Keeping all panel items.",
+        "C": "Asking for an absent output.",
+        "D": "The final request after filling the panel.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Two offers of makt to lirl end relations and the life.",
+    "quiz": {
+      "question": "What follows repeating the offending offer?",
+      "options": {
+        "A": "Relations and the life end.",
+        "B": "The dot rotates without a purchase.",
+        "C": "The panel fills.",
+        "D": "The supplier accepts the extra item.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

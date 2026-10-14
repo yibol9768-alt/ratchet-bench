@@ -1,0 +1,1 @@
+Keep tadi at 1. On rufz and ratk, off/dim/bright/blink mean tilt and gumu 0/1/2/3. For each rise, set tilt then gumu from those lamps and press dapp once; two unused loads stop everything. Raise takp from 0 to 1 to spend the load. Lower takp between rises. Four matching rises light all marks.

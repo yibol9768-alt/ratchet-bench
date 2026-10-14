@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The kitm and kosg states off, dim, bright and blink mean rapl and fogn positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Match rapl to kitm and fogn to kosg before opening each timed operation.",
+    "quiz": {
+      "question": "When should both dials be matched?",
+      "options": {
+        "A": "Only at startup.",
+        "B": "Before opening each operation with dimn.",
+        "C": "After pressing budo.",
+        "D": "While the timer expires.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Pressing dimn restarts the timer and opens one operation.",
+    "quiz": {
+      "question": "What does dimn do to the timer?",
+      "options": {
+        "A": "Pauses it forever.",
+        "B": "Advances an operation immediately.",
+        "C": "Restarts it.",
+        "D": "Changes the dials.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "A matching budo is accepted after dimn, one wait and then budo.",
+    "quiz": {
+      "question": "What should follow dimn?",
+      "options": {
+        "A": "Press budo immediately.",
+        "B": "Wait three times, then press budo.",
+        "C": "Wait until all marks light.",
+        "D": "Wait once, then press budo.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Three moves after dimn without an accepted budo stop everything.",
+    "quiz": {
+      "question": "What happens if three moves pass after dimn without a matching budo?",
+      "options": {
+        "A": "Everything stops.",
+        "B": "The timer pauses.",
+        "C": "An operation completes automatically.",
+        "D": "The next dial value appears.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching budo operations light all marks.",
+    "quiz": {
+      "question": "How many matching budo operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

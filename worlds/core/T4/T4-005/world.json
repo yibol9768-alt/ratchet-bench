@@ -1,0 +1,72 @@
+{
+  "id": "T4-005",
+  "theme": "T4",
+  "version": 1,
+  "mechanics": [
+    "initialization",
+    "pair_merge",
+    "conservation",
+    "consume_source"
+  ],
+  "life": 13,
+  "actions_help": "Actions: bupv | zeva <a> <b> | gobu; r: listed row; a: [ row; b: ] row",
+  "milestones": [
+    "Initialize session",
+    "First record operation",
+    "Half the record operations",
+    "All required record operations",
+    "Finalize the resulting store or output"
+  ],
+  "skin": {
+    "init": "bupv",
+    "merge": "zeva",
+    "finish": "gobu",
+    "records": [
+      "retv",
+      "nuzg",
+      "nekt",
+      "tadi",
+      "dilg",
+      "sobe",
+      "botn",
+      "vubz",
+      "zanl",
+      "bezs",
+      "dura",
+      "desu"
+    ]
+  },
+  "params": {
+    "task": "merge",
+    "commands": [
+      "init",
+      "merge",
+      "finish"
+    ],
+    "modes": [
+      0,
+      1
+    ],
+    "edit_mode": 1,
+    "finish_mode": 0
+  },
+  "instances": [
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816
+  ],
+  "distinct_from": "The task collapses equal-X pairs from two tables into summed survivors and consumes source rows, rather than filtering rows or building an output order."
+}

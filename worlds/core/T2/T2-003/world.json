@@ -1,0 +1,160 @@
+{
+  "id": "T2-003",
+  "theme": "T2",
+  "version": 1,
+  "distinct_from": "A finite reservoir is charged and spent by operations; unlike earlier worlds, the danger is accumulating unused charge.",
+  "mechanics": [
+    "charge_reservoir",
+    "combination_condition",
+    "overload",
+    "lamp_code"
+  ],
+  "life": 20,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "One charge is present.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "a": "pukn",
+    "run": "bapu",
+    "load": "dort",
+    "guard": "vevt",
+    "aux": "vidp",
+    "spare": "lire",
+    "la": "nusp",
+    "lp": "sudi",
+    "ll": "gotb",
+    "lc": "zumv"
+  },
+  "params": {
+    "controls": {
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "run": {
+        "kind": "press"
+      },
+      "load": {
+        "kind": "press"
+      },
+      "guard": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "aux": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "spare": {
+        "kind": "press"
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a"
+      ],
+      "first_mark": [
+        [
+          "scalar",
+          "stock",
+          1
+        ]
+      ],
+      "style": "charge"
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "ll": {
+        "kind": "code"
+      },
+      "lc": {
+        "kind": "channel",
+        "channel": "mode"
+      }
+    },
+    "mechanisms": {
+      "charge_reservoir": {
+        "trigger": [
+          "press",
+          "load"
+        ],
+        "consumer": [
+          "press",
+          "run"
+        ],
+        "scalar": "stock"
+      },
+      "combination_condition": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "conditions": [
+          [
+            "control",
+            "a",
+            "target"
+          ]
+        ]
+      },
+      "overload": {
+        "triggers": [],
+        "scalar": "stock",
+        "amount": 0,
+        "limit": 2
+      },
+      "lamp_code": {
+        "scalar": "stock",
+        "lamp": "ll",
+        "boundaries": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ]
+}

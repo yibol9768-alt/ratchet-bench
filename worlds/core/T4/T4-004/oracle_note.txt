@@ -1,0 +1,1 @@
+Run nove 1. Run kess on every row in increasing X order, once each. Repeating a row or emitting a non-increasing X ends life in mode 1. Leave puki alone: it empties the store in mode 1. After all rows, run nove 0 then kunm.

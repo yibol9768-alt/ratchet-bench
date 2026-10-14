@@ -1,0 +1,1 @@
+Avoid x. Collect i and j before crossing z, because z disappears when you leave it. Enter n only by moving right. Enter o leftward to move to the other o and end the action. Collect v and w on the far side, then reach e holding all four items.

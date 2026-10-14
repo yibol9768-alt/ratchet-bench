@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Worlds · RATCHET</title>
+<meta name="description" content="Every RATCHET world: theme, mechanisms, and how much each model loses at the handoff.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
+</head><body>
+<main>
+  <h1><span class="amber">$</span> ls worlds/ <span class="dim" id="count"></span></h1>
+  <p class="dim" style="font-size:13.5px">56 core worlds in six themes, plus derived worlds that change one thing about a parent
+    (wave 3: the screen names the rule that ended a life). Bars show each model's handoff loss on the world (Memory − Relay, lives 5–8).
+    Designer notes are hidden; click to reveal.</p>
+  <div id="filters" style="margin:14px 0"></div>
+  <div style="display:flex;gap:10px;align-items:center;margin-bottom:14px;flex-wrap:wrap">
+    <span class="dim" style="font-size:13px">sort</span>
+    <div class="seg" id="sort"><button data-v="id" class="on">id</button><button data-v="loss">loss</button><button data-v="hard">hardest</button></div>
+    <span class="dim" style="font-size:13px">model</span><select id="msel" class="btn"></select>
+    <input id="q" class="btn" placeholder="grep mechanisms…" style="min-width:16em">
+  </div>
+  <div class="cards" id="cards"></div>
+  <section class="panel" id="detail" hidden><span class="tag" id="dtag"></span><div id="dbody"></div></section>
+</main>
+<script type="module" src="assets/js/pages/worlds.js"></script>
+</body></html>

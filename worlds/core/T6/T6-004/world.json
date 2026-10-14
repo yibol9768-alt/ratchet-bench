@@ -1,0 +1,149 @@
+{
+  "id": "T6-004",
+  "version": 1,
+  "theme": "T6",
+  "mechanics": [
+    "escrow",
+    "greeting",
+    "exact_payment",
+    "offending_gift"
+  ],
+  "life": 17,
+  "distinct_from": "Unlike every other T6 world, gifts remain in escrow without filling the panel until one request commits the entire exact deposit.",
+  "skin": {
+    "c0": "pivs",
+    "c1": "nikp",
+    "c2": "raso",
+    "c3": "kinz",
+    "i0": "vefs",
+    "i1": "sikd",
+    "i2": "zuns",
+    "i3": "tupz",
+    "i4": "lamp",
+    "i5": "duze"
+  },
+  "params": {
+    "scenario": "custom",
+    "skin_seed": 6004,
+    "initial": {
+      "player": {
+        "i0": 1
+      },
+      "stock": {
+        "c3": {
+          "i5": 1
+        },
+        "c2": {
+          "i4": 1
+        }
+      }
+    },
+    "allocation": {
+      "total": 8,
+      "items": [
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "source": "c0",
+      "recipient": "c2",
+      "input": "i0",
+      "currency": {},
+      "mode": "player"
+    },
+    "recipes": {},
+    "final": {
+      "character": "c3",
+      "item": "i5",
+      "recipient": "c2"
+    },
+    "mechanic_params": {
+      "escrow": {
+        "c2": {
+          "receipt": "i4"
+        }
+      },
+      "greeting": {
+        "characters": [
+          "c2"
+        ]
+      },
+      "exact_payment": {
+        "c2": {}
+      },
+      "offending_gift": {
+        "c2": [
+          "i0"
+        ],
+        "c3": [
+          "i0"
+        ]
+      }
+    },
+    "prepare": [
+      [
+        "greet",
+        "c2"
+      ]
+    ],
+    "finish": [
+      [
+        "ask",
+        "c2",
+        "i4"
+      ]
+    ],
+    "stages": [
+      {
+        "kind": "greeted",
+        "character": "c2"
+      },
+      {
+        "kind": "pending_any",
+        "character": "c2"
+      },
+      {
+        "kind": "pending_full",
+        "character": "c2"
+      },
+      {
+        "kind": "full",
+        "character": "c2"
+      }
+    ],
+    "asks": {
+      "c2": [
+        "i4"
+      ]
+    },
+    "essential": [
+      "c2"
+    ]
+  },
+  "instances": [
+    6700,
+    6701,
+    6702,
+    6705,
+    6706,
+    6708,
+    6709,
+    6712,
+    6713,
+    6715,
+    6716,
+    6717,
+    6718,
+    6722,
+    6723,
+    6726
+  ],
+  "actions_help": "Actions: greet <name> | give <name> <item> | ask <name> <item> | swap <name> <item> <item> | wait",
+  "milestones": [
+    "Greet the recipient",
+    "Make a first pending deposit",
+    "Deposit every exact panel quantity",
+    "Commit all deposits by requesting the receipt",
+    "Receive the final item"
+  ]
+}

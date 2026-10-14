@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "H needs heat, cool, heat, cool to become I.",
+    "quiz": {
+      "question": "Which processing sequence makes I?",
+      "options": {
+        "A": "Heat, cool, heat, cool.",
+        "B": "Heat, heat, cool, cool.",
+        "C": "Heat, cool.",
+        "D": "Cool, heat, cool, heat.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "The first contact of cold I with hot A only warms it; the next makes F.",
+    "quiz": {
+      "question": "How many contacts does cold I need?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Three.",
+        "D": "None.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine warmed I with A for F, F with A for U, U with A for Z, and Z with A for T.",
+    "quiz": {
+      "question": "How do later intermediates reach T?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "exception",
+    "required": true,
+    "statement": "A remains in ordinary recipes.",
+    "quiz": {
+      "question": "What happens to A in ordinary recipes?",
+      "options": {
+        "A": "It is consumed every time.",
+        "B": "It becomes the next intermediate.",
+        "C": "Its count doubles.",
+        "D": "It remains.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 9 T lights all marks.",
+    "quiz": {
+      "question": "How many T must you make?",
+      "options": {
+        "A": "Nine.",
+        "B": "One.",
+        "C": "Two.",
+        "D": "Ten.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 9 T impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Drop a unit before every reaction.",
+        "B": "Keep it for the listed recipes.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "id": "T1-001",
+  "theme": "T1",
+  "mechanics": [
+    "lethal_tile",
+    "slide_tile",
+    "teleport_pair",
+    "ordered_switches"
+  ],
+  "life": 55,
+  "actions_help": "Actions: U | D | L | R",
+  "milestones": [
+    "Enter c",
+    "Then enter a",
+    "Then enter b, clearing D",
+    "Collect G",
+    "Reach E holding G"
+  ],
+  "skin": {
+    "wall": "#",
+    "floor": ".",
+    "hurt": "x",
+    "glide": "~",
+    "pair": "o",
+    "a": "a",
+    "b": "b",
+    "c": "c",
+    "bar": "D",
+    "item": "G",
+    "end": "E"
+  },
+  "params": {
+    "generator": "prototype",
+    "size": 11,
+    "interior_walls": 6,
+    "hurt_count": 4,
+    "glide_count": 3,
+    "rules": {
+      "lethal_tile": {
+        "symbols": [
+          "x"
+        ]
+      },
+      "slide_tile": {
+        "symbols": [
+          "~"
+        ]
+      },
+      "teleport_pair": {
+        "pairs": [
+          {
+            "symbol": "o"
+          }
+        ]
+      },
+      "ordered_switches": {
+        "order": "cab",
+        "bars": [
+          "D"
+        ]
+      }
+    },
+    "items": [
+      {
+        "symbol": "G"
+      }
+    ],
+    "progress": [
+      {
+        "kind": "sequence",
+        "count": 1
+      },
+      {
+        "kind": "sequence",
+        "count": 2
+      },
+      {
+        "kind": "sequence",
+        "count": 3
+      },
+      {
+        "kind": "holding",
+        "symbol": "G"
+      }
+    ],
+    "completion": [
+      {
+        "kind": "at",
+        "symbol": "E"
+      },
+      {
+        "kind": "holding",
+        "symbol": "G"
+      }
+    ]
+  },
+  "instances": [
+    1,
+    5,
+    35,
+    42,
+    59,
+    78,
+    85,
+    94,
+    95,
+    100,
+    110,
+    141,
+    147,
+    155,
+    165,
+    177
+  ],
+  "distinct_from": "The three-letter sequence opens a sealed item room, unlike the consumed-item and maintained crate arrangement in T1-002.",
+  "version": 4
+}

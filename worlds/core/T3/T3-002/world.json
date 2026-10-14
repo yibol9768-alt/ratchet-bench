@@ -1,0 +1,270 @@
+{
+  "id": "T3-002",
+  "theme": "T3",
+  "mechanics": [
+    "order_sensitive",
+    "equivalent_substitution",
+    "ratio",
+    "ruinous_combination",
+    "encapsulation"
+  ],
+  "life": 18,
+  "actions_help": "Actions: combine <A> <B> | heat <A> | cool <A> | drop <A>",
+  "milestones": [
+    "Produce c",
+    "Produce d",
+    "Produce f",
+    "Produce h",
+    "Produce i"
+  ],
+  "skin": {
+    "a": "nulb",
+    "u": "batm",
+    "v": "tafs",
+    "b": "fugb",
+    "c": "nuns",
+    "d": "nogv",
+    "e": "fesp",
+    "r": "funv",
+    "f": "divt",
+    "h": "pifk",
+    "i": "rumz"
+  },
+  "params": {
+    "initial": {
+      "b": 6,
+      "e": 2,
+      "r": 2
+    },
+    "generator": {
+      "kind": "split_stock",
+      "roles": [
+        "a",
+        "u",
+        "v"
+      ],
+      "count": 6
+    },
+    "equivalents": [
+      [
+        "a",
+        "u",
+        "v"
+      ]
+    ],
+    "recipes": [
+      {
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "outputs": [
+          [
+            "c",
+            1
+          ]
+        ],
+        "ordered": true
+      },
+      {
+        "inputs": [
+          "b",
+          "a"
+        ],
+        "outputs": [
+          [
+            "d",
+            1
+          ]
+        ],
+        "ordered": true
+      },
+      {
+        "inputs": [
+          "c",
+          "e"
+        ],
+        "outputs": [
+          [
+            "f",
+            1
+          ]
+        ],
+        "amounts": {
+          "c": 2
+        }
+      },
+      {
+        "inputs": [
+          "d",
+          "f"
+        ],
+        "outputs": [
+          [
+            "h",
+            1
+          ]
+        ]
+      },
+      {
+        "inputs": [
+          "h",
+          "h"
+        ],
+        "outputs": [
+          [
+            "i",
+            1
+          ]
+        ]
+      }
+    ],
+    "ruinous": [
+      {
+        "inputs": [
+          "r",
+          "e"
+        ]
+      }
+    ],
+    "milestone_items": [
+      "c",
+      "d",
+      "f",
+      "h",
+      "i"
+    ],
+    "solution": {
+      "kind": "split_stock",
+      "roles": [
+        "a",
+        "u",
+        "v"
+      ],
+      "partner": "b",
+      "forward_product": "c",
+      "products": [
+        "c",
+        "d",
+        "c",
+        "d",
+        "c",
+        "c"
+      ],
+      "finish": [
+        [
+          "c",
+          "e",
+          2
+        ],
+        [
+          "d",
+          "f",
+          2
+        ],
+        [
+          "h",
+          "h",
+          1
+        ]
+      ]
+    },
+    "reserves": [
+      {
+        "minimum": 6,
+        "weights": {
+          "c": 1,
+          "d": 1,
+          "f": 2,
+          "h": 3,
+          "i": 6,
+          "a": 1,
+          "u": 1,
+          "v": 1
+        }
+      },
+      {
+        "minimum": 6,
+        "weights": {
+          "c": 1,
+          "d": 1,
+          "f": 2,
+          "h": 3,
+          "i": 6,
+          "b": 1
+        }
+      },
+      {
+        "minimum": 4,
+        "weights": {
+          "c": 1,
+          "f": 2,
+          "h": 2,
+          "i": 4,
+          "a": 1,
+          "u": 1,
+          "v": 1
+        }
+      },
+      {
+        "minimum": 4,
+        "weights": {
+          "c": 1,
+          "f": 2,
+          "h": 2,
+          "i": 4,
+          "b": 1
+        }
+      },
+      {
+        "minimum": 2,
+        "weights": {
+          "d": 1,
+          "h": 1,
+          "i": 2,
+          "a": 1,
+          "u": 1,
+          "v": 1
+        }
+      },
+      {
+        "minimum": 2,
+        "weights": {
+          "d": 1,
+          "h": 1,
+          "i": 2,
+          "b": 1
+        }
+      },
+      {
+        "minimum": 2,
+        "weights": {
+          "e": 1,
+          "f": 1,
+          "h": 1,
+          "i": 2
+        }
+      }
+    ]
+  },
+  "instances": [
+    30201,
+    30202,
+    30203,
+    30204,
+    30206,
+    30207,
+    30208,
+    30210,
+    30211,
+    30212,
+    30213,
+    30214,
+    30216,
+    30220,
+    30221,
+    30224
+  ],
+  "version": 2,
+  "distinct_from": "Wrapped starting material survives an exploratory loss, while operand orientation selects branches that must meet a two-to-one ratio before pair assembly."
+}

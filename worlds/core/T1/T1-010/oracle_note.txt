@@ -1,0 +1,1 @@
+You can carry one item. Collect i before entering f; f ends life without i. Enter a with i to place it there before collecting v. Enter o leftward to move to the other o and end the action. Enter b with v to place it there, then reach e after both deliveries.

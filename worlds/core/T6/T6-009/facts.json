@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Swap lals for panel items at rugk and teft, alternating visits starting with rugk.",
+    "quiz": {
+      "question": "How must supplier visits proceed?",
+      "options": {
+        "A": "Alternate starting with rugk.",
+        "B": "Complete all visits to rugk first.",
+        "C": "Start with teft.",
+        "D": "Use either supplier without a visit order.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "teft requires a panel item receipt from rugk before trading.",
+    "quiz": {
+      "question": "What permits the second supplier to trade?",
+      "options": {
+        "A": "A greeting alone.",
+        "B": "An item receipt from rugk.",
+        "C": "Initial possession without receipt.",
+        "D": "A gift to the final holder.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "Give each purchased item to rokd until its panel counts are filled.",
+    "quiz": {
+      "question": "Where do the purchases go?",
+      "options": {
+        "A": "Back to their suppliers.",
+        "B": "To the final holder.",
+        "C": "As gifts filling rokd's panel.",
+        "D": "They must all be kept.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Fill the panel before greeting dobk and asking it for rifp on the next move.",
+    "quiz": {
+      "question": "When should the final request happen?",
+      "options": {
+        "A": "Before the panel is full.",
+        "B": "Several moves after the greeting.",
+        "C": "Before any supplier visits.",
+        "D": "Immediately after greeting the final holder with the panel full.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Breaking the supplier alternation twice or asking dobk unsuccessfully twice ends relations and the life.",
+    "quiz": {
+      "question": "What should never be repeated?",
+      "options": {
+        "A": "A supplier visit without alternating or a failed final request.",
+        "B": "Alternating supplier visits.",
+        "C": "Gifts to distinct panel columns.",
+        "D": "The indicated final request.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

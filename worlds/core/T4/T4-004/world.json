@@ -1,0 +1,74 @@
+{
+  "id": "T4-004",
+  "theme": "T4",
+  "version": 1,
+  "mechanics": [
+    "mode_switch",
+    "ordered_output",
+    "unique_emit",
+    "destructive_command"
+  ],
+  "life": 24,
+  "actions_help": "Actions: nove <0|1> | kess <r> | kunm | puki <r|*>; r: listed row",
+  "milestones": [
+    "Enter mode one",
+    "First record operation",
+    "Half the record operations",
+    "All required record operations",
+    "Finalize the resulting store or output"
+  ],
+  "skin": {
+    "mode": "nove",
+    "emit": "kess",
+    "finish": "kunm",
+    "cut": "puki",
+    "records": [
+      "daks",
+      "futb",
+      "sald",
+      "vagg",
+      "birr",
+      "bekz",
+      "bepe",
+      "legb",
+      "sunm",
+      "fang",
+      "turz",
+      "sukr"
+    ]
+  },
+  "params": {
+    "task": "order",
+    "commands": [
+      "mode",
+      "emit",
+      "finish",
+      "cut"
+    ],
+    "modes": [
+      0,
+      1
+    ],
+    "edit_mode": 1,
+    "finish_mode": 0
+  },
+  "instances": [
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711,
+    712,
+    713,
+    714,
+    715,
+    716
+  ],
+  "distinct_from": "The task constructs a strictly ascending output permutation without changing records, unlike routing, pruning, or revising their store."
+}

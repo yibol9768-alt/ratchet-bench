@@ -1,0 +1,1 @@
+Heat H twice to make S, then combine it with V on the next move. Combine S with V for A, A with V for J, J with V for E, and E with V for Q. V remains. Make eight Q. Never drop items; new S expires after two moves.

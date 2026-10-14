@@ -1,0 +1,1 @@
+Run sazu 1. Each row shows current X and snapshot Y. Where X differs from Y, run sire with the row and @ to restore X from Y. An epoch other than @ ends life in mode 1. When every X equals Y, run sazu 0 then kork.

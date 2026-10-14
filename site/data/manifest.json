@@ -1,0 +1,50 @@
+{
+ "data/featured.json": {
+  "bytes": 7758,
+  "sha256": "4910b89df9dc7be2"
+ },
+ "data/leaderboard.json": {
+  "bytes": 10050,
+  "sha256": "fd21e1e59cf11252"
+ },
+ "data/meta.json": {
+  "bytes": 506,
+  "sha256": "9f08fefdeae98a1f"
+ },
+ "data/models.json": {
+  "bytes": 3041,
+  "sha256": "68d811f856abd13f"
+ },
+ "data/replays/deepseek-v4.1-flash.json": {
+  "bytes": 455745,
+  "sha256": "9140bc8930117d66"
+ },
+ "data/replays/gpt-5.6-luna.json": {
+  "bytes": 536454,
+  "sha256": "3df34407d933caa3"
+ },
+ "data/replays/gpt-5.6-terra.json": {
+  "bytes": 528365,
+  "sha256": "331e231729c4a7bf"
+ },
+ "data/replays/gpt-6-astra.json": {
+  "bytes": 516236,
+  "sha256": "efe38d8280de6e6c"
+ },
+ "data/replays/gpt-6-luna.json": {
+  "bytes": 521743,
+  "sha256": "c0d7d2966a98a558"
+ },
+ "data/replays/gpt-6.1-sol.json": {
+  "bytes": 521154,
+  "sha256": "97db361fafb933f7"
+ },
+ "data/worlds.json": {
+  "bytes": 87513,
+  "sha256": "8f0018cfaae95333"
+ },
+ "py/ratchet.zip": {
+  "bytes": 196208,
+  "sha256": "bfb5840ae84ea4b7"
+ }
+}

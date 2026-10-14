@@ -1,0 +1,72 @@
+{
+  "id": "T4-003",
+  "theme": "T4",
+  "version": 1,
+  "mechanics": [
+    "initialization",
+    "group_transfer",
+    "route_binding",
+    "commit"
+  ],
+  "life": 13,
+  "actions_help": "Actions: sipv | gitb <r> <0|1|2> | mezl; r: listed row",
+  "milestones": [
+    "Initialize session",
+    "First record operation",
+    "Half the record operations",
+    "All required record operations",
+    "Finalize the resulting store or output"
+  ],
+  "skin": {
+    "init": "sipv",
+    "move": "gitb",
+    "commit": "mezl",
+    "records": [
+      "rabs",
+      "derv",
+      "fugl",
+      "rung",
+      "potb",
+      "begk",
+      "zizt",
+      "kidn",
+      "bing",
+      "duff",
+      "bakg",
+      "suzu"
+    ]
+  },
+  "params": {
+    "task": "route",
+    "commands": [
+      "init",
+      "move",
+      "commit"
+    ],
+    "modes": [
+      0,
+      1
+    ],
+    "edit_mode": 1,
+    "finish_mode": 0
+  },
+  "instances": [
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611,
+    612,
+    613,
+    614,
+    615,
+    616
+  ],
+  "distinct_from": "Routing changes group membership using each row's destination field and commits a batch; no existing T4 task routes records among groups."
+}

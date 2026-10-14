@@ -1,0 +1,1 @@
+Run mobp 1. Select only rows whose X equals @'s first number. For each, run liln with ten times @'s second number, then the row name. Your very next command must be nerz on that same row, even across replies. After all selected rows, run mobp 0 then fomv. Never use vant; it ends life.

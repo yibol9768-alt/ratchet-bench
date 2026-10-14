@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Heating then cooling U produces E.",
+    "quiz": {
+      "question": "What sequence produces E?",
+      "options": {
+        "A": "Heat it, then cool it.",
+        "B": "Cool it, then heat it.",
+        "C": "Heat it twice.",
+        "D": "Cool it twice.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "danger",
+    "required": true,
+    "statement": "Combining M before E removes both.",
+    "quiz": {
+      "question": "Which orientation should be used?",
+      "options": {
+        "A": "M before E.",
+        "B": "E before M.",
+        "C": "Either orientation retains both.",
+        "D": "Alternate the orientations.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine E with M for A, A with M for O, O with M for L, and L with M for S.",
+    "quiz": {
+      "question": "How do later intermediates reach S?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "exception",
+    "required": true,
+    "statement": "M remains in ordinary recipes.",
+    "quiz": {
+      "question": "What happens to M in ordinary recipes?",
+      "options": {
+        "A": "It is consumed every time.",
+        "B": "It becomes the next intermediate.",
+        "C": "Its count doubles.",
+        "D": "It remains.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 8 S lights all marks.",
+    "quiz": {
+      "question": "How many S must you make?",
+      "options": {
+        "A": "Eight.",
+        "B": "One.",
+        "C": "Two.",
+        "D": "Ten.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 8 S impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Drop a unit before every reaction.",
+        "B": "Keep it for the listed recipes.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

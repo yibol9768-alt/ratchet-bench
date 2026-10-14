@@ -1,0 +1,121 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "bupv initializes the session.",
+    "quiz": {
+      "question": "What runs first?",
+      "options": {
+        "A": "zeva",
+        "B": "gobu",
+        "C": "bupv",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "goal",
+    "required": true,
+    "statement": "Merge all six equal-X pairs from [ into ] and leave one summed survivor for each X.",
+    "quiz": {
+      "question": "Which records remain?",
+      "options": {
+        "A": "Only [ rows",
+        "B": "One summed ] survivor per X",
+        "C": "Both original records",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "zeva takes the [ source before the ] survivor.",
+    "quiz": {
+      "question": "Which row comes first?",
+      "options": {
+        "A": "The [ row",
+        "B": "The ] row",
+        "C": "Either row",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Merging adds the source Y to the survivor Y.",
+    "quiz": {
+      "question": "What is the survivor Y after merging?",
+      "options": {
+        "A": "The original source Y.",
+        "B": "The original survivor Y.",
+        "C": "The sum of both original Y values.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "mechanism",
+    "required": false,
+    "statement": "Merging consumes the [ source row.",
+    "quiz": {
+      "question": "What happens to the [ source?",
+      "options": {
+        "A": "It is consumed.",
+        "B": "It stays unchanged.",
+        "C": "It becomes the ] survivor.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "After initialization, merging unequal X values ends life.",
+    "quiz": {
+      "question": "Which pair ends life?",
+      "options": {
+        "A": "Unequal Y",
+        "B": "Unequal X",
+        "C": "Equal X",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "goal",
+    "required": true,
+    "statement": "After all pairs are merged, gobu completes the store.",
+    "quiz": {
+      "question": "What follows all six merges?",
+      "options": {
+        "A": "gobu",
+        "B": "bupv",
+        "C": "zeva",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

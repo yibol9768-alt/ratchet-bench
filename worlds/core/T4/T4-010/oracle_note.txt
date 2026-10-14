@@ -1,0 +1,1 @@
+Run fivg 1. Each row's Y names its partner. For every [ row, run gofn with that row then its ] partner to exchange X while Y stays unchanged. A mismatched or repeated pair ends life in mode 1. After all pairs, run fivg 0 then kira.

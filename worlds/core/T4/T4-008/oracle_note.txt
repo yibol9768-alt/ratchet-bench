@@ -1,0 +1,1 @@
+Run tobi 1. For each equal-Z pair, select the row with X above Y using bozb. Run marn with ten times its excess over Y to move that excess to its partner. Overdrawing X or exceeding the partner's Y ends life. When all X equal Y, run tobi 0 then fend.

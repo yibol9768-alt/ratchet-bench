@@ -1,0 +1,1 @@
+Keep remn at 1; pressing zugt or zelb with it at 0 stops everything. The fomn and bebl states off/dim/bright/blink mean domf and falf 0/1/2/3. Before each operation, match both dials and press kinl. Alternate zugt and zelb, starting with zugt. Wait once after each. Four operations light all marks.

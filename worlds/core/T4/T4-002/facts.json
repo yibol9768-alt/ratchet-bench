@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "goal",
+    "required": true,
+    "statement": "Select only rows whose X equals @'s first number and set their Y to @'s second number.",
+    "quiz": {
+      "question": "Which rows change?",
+      "options": {
+        "A": "Every row matching the second number",
+        "B": "Every row",
+        "C": "Every row matching the first number",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "mobp 1 enables liln and nerz.",
+    "quiz": {
+      "question": "What enables the row commands?",
+      "options": {
+        "A": "fomv",
+        "B": "mobp 1",
+        "C": "mobp 0",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "Run liln with ten times @'s second number as the first argument and the selected row name as the second argument.",
+    "quiz": {
+      "question": "What arguments does liln take?",
+      "options": {
+        "A": "Ten times Y, then the row",
+        "B": "The row, then Y",
+        "C": "Y, then the row",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "After liln, the very next command must be nerz on that same row, including across replies.",
+    "quiz": {
+      "question": "If liln is the last command of one reply, what must begin the next reply?",
+      "options": {
+        "A": "Before liln",
+        "B": "After staging all rows",
+        "C": "Run nerz on the same row before any other command.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "After all matching rows are applied, mobp 0 followed by fomv completes the store.",
+    "quiz": {
+      "question": "What finishes the store?",
+      "options": {
+        "A": "vant *",
+        "B": "mobp 0 then fomv",
+        "C": "mobp 1 then fomv",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "vant with any row or * ends life once another recognized command has established the session handle.",
+    "quiz": {
+      "question": "When does vant end life?",
+      "options": {
+        "A": "After another recognized command",
+        "B": "Always, including as the first command",
+        "C": "Only after fomv",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

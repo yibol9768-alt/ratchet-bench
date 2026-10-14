@@ -1,0 +1,1 @@
+Avoid x. Enter s to swap which passage is open: A at level 1 and B at level 0. Push q into clear space to pass A. Enter n rightward and r leftward. Collect i, v and w, then carry all three to e.

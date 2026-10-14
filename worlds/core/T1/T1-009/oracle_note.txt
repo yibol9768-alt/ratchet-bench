@@ -1,0 +1,1 @@
+Entering the same z twice ends life. Enter i to collect it. Cross g when phase is 0; each action flips phase. Push q onto p and leave it there to keep j open. Enter n leftward. Collect v beyond j and carry it to e.

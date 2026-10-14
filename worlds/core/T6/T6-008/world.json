@@ -1,0 +1,170 @@
+{
+  "id": "T6-008",
+  "version": 1,
+  "theme": "T6",
+  "mechanics": [
+    "rest_interval",
+    "paired_items",
+    "code_phrase",
+    "greeting"
+  ],
+  "life": 32,
+  "distinct_from": "Unlike every other T6 world, a supplier needs an intervening move elsewhere between visits, so every paired-input purchase must be separated by delivery to the introduced recipient.",
+  "skin": {
+    "c0": "golg",
+    "c1": "sekf",
+    "c2": "zamf",
+    "c3": "votz",
+    "i0": "pomk",
+    "i1": "nize",
+    "i2": "petr",
+    "i3": "zust",
+    "i4": "poff",
+    "i5": "rigr"
+  },
+  "params": {
+    "scenario": "custom",
+    "skin_seed": 6008,
+    "initial": {
+      "player": {},
+      "stock": {
+        "c3": {
+          "i5": 1
+        },
+        "c1": {
+          "i4": 1
+        }
+      }
+    },
+    "allocation": {
+      "total": 8,
+      "items": [
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "source": "c0",
+      "recipient": "c2",
+      "input": "i0",
+      "currency": {
+        "i0": 2
+      }
+    },
+    "recipes": {
+      "c0": [
+        {
+          "give": "i0",
+          "want": "i1"
+        },
+        {
+          "give": "i0",
+          "want": "i2"
+        },
+        {
+          "give": "i0",
+          "want": "i3"
+        }
+      ]
+    },
+    "final": {
+      "character": "c3",
+      "item": "i5",
+      "recipient": "c2"
+    },
+    "mechanic_params": {
+      "rest_interval": {
+        "c0": {
+          "gap": 2
+        }
+      },
+      "paired_items": {
+        "c0": {
+          "items": [
+            "i0"
+          ],
+          "size": 2
+        }
+      },
+      "code_phrase": {
+        "c2": {
+          "source": "c1",
+          "item": "i4"
+        }
+      },
+      "greeting": {
+        "characters": [
+          "c1"
+        ]
+      }
+    },
+    "prepare": [
+      [
+        "greet",
+        "c1"
+      ],
+      [
+        "ask",
+        "c1",
+        "i4"
+      ],
+      [
+        "give",
+        "c2",
+        "i4"
+      ]
+    ],
+    "finish": [],
+    "stages": [
+      {
+        "kind": "greeted",
+        "character": "c1"
+      },
+      {
+        "kind": "introduced",
+        "character": "c2"
+      },
+      {
+        "kind": "traded",
+        "character": "c0"
+      },
+      {
+        "kind": "full",
+        "character": "c2"
+      }
+    ],
+    "asks": {
+      "c1": [
+        "i4"
+      ]
+    },
+    "essential": [
+      "c0"
+    ]
+  },
+  "instances": [
+    7100,
+    7101,
+    7102,
+    7104,
+    7105,
+    7106,
+    7107,
+    7109,
+    7110,
+    7111,
+    7112,
+    7113,
+    7115,
+    7117,
+    7119,
+    7121
+  ],
+  "actions_help": "Actions: greet <name> | give <name> <item> | ask <name> <item> | swap <name> <item> <item> | wait",
+  "milestones": [
+    "Greet the phrase source",
+    "Pass the introduction item to the recipient",
+    "Complete a paired-input purchase",
+    "Complete all panel deliveries",
+    "Receive the final item"
+  ]
+}

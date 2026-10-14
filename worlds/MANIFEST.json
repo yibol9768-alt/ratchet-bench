@@ -1,0 +1,2312 @@
+{
+  "version": "0.1",
+  "split": "core",
+  "world_count": 56,
+  "worlds": [
+    {
+      "id": "T1-001",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "lethal_tile",
+        "slide_tile",
+        "teleport_pair",
+        "ordered_switches"
+      ],
+      "life_length": 55,
+      "optimal_length": {
+        "min": 31,
+        "max": 38,
+        "per_instance": [
+          36,
+          34,
+          38,
+          37,
+          37,
+          37,
+          34,
+          33,
+          36,
+          32,
+          34,
+          31,
+          33,
+          32,
+          36,
+          37
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "d3f98e687bb75d6c63492502f195a32d71ab793d5c574fd785e6428e5b8ce879",
+        "facts.json": "a1f27251537ae4c8b1b5e6ba98ee87cb8f07f9eb93461195b4dad7a26b8a9f44",
+        "oracle_note.txt": "39f9ae98c3e63ffa40f27fb4b8fbab5abc03f1d2a226cd7fa3e6571573d632ae",
+        "world.json": "82879120452c18206fb009d4a1d6755a7d1f767b24e55d6fee3bb76ede3edc39"
+      }
+    },
+    {
+      "id": "T1-002",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "lethal_tile",
+        "push_box",
+        "pickup_barrier",
+        "pressure_plate",
+        "carry_limit"
+      ],
+      "life_length": 60,
+      "optimal_length": {
+        "min": 33,
+        "max": 42,
+        "per_instance": [
+          38,
+          40,
+          38,
+          41,
+          34,
+          34,
+          39,
+          35,
+          33,
+          39,
+          35,
+          38,
+          40,
+          37,
+          41,
+          42
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "92956f4d111ed26ffc6bc5c1c8f8686a8168c4fa0fac2927ed4fbc90bc54c11a",
+        "facts.json": "790f92fb1d4d418e3b0f5d2553f0bb3a11a916c92ddb096c0024d1f3355d7f21",
+        "oracle_note.txt": "c8ecc4a56271787ed74adb69884e287af378a4c322c5222aada6f57280f51e85",
+        "world.json": "e0c827de1300a2e590741534f7eb357ade69fb9154f6b2ff14139b06d955d3f5"
+      }
+    },
+    {
+      "id": "T1-003",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "lethal_tile",
+        "slide_tile",
+        "timed_gate",
+        "pickup_barrier"
+      ],
+      "life_length": 52,
+      "optimal_length": {
+        "min": 29,
+        "max": 33,
+        "per_instance": [
+          31,
+          29,
+          31,
+          29,
+          29,
+          31,
+          33,
+          29,
+          31,
+          33,
+          33,
+          31,
+          29,
+          29,
+          31,
+          29
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "a79db5357b5fb4dff4735eca84f1bebefa6ef5be8b0c1771623899ea6ba4e6a1",
+        "facts.json": "664026641f0e8a95417e71b5a472e0057f149932ebc9c3d8a50fb0d2f616e4a0",
+        "oracle_note.txt": "63cf42887362ef97346aab7f96c38b5e7bf5f0448f4ea6efe5699be800ee97de",
+        "world.json": "47a90656fdf8656daa01f3185373b61d18d463cd80bb71ae80c119548140b885"
+      }
+    },
+    {
+      "id": "T1-004",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "lethal_tile",
+        "crumbling_floor",
+        "one_way",
+        "teleport_pair"
+      ],
+      "life_length": 40,
+      "optimal_length": {
+        "min": 22,
+        "max": 28,
+        "per_instance": [
+          22,
+          26,
+          26,
+          22,
+          24,
+          28,
+          24,
+          26,
+          28,
+          26,
+          28,
+          28,
+          22,
+          26,
+          28,
+          26
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "d2288460fdd0f1cec5bc2579f725ebdd14e68e568a6aeff1cba8a56eeb47de8c",
+        "facts.json": "3da13dd30c5d6e078dd04e8890e2adc0a14391fd2ff3d59be44dd446d23134b9",
+        "oracle_note.txt": "79e6e9c07bcbad35b9552e4bee0bec00c527a05d593fdcb0d86c87e49e4b4c3b",
+        "world.json": "31411e7b07376792ee0721815f342eee9b9ccd0e58b597699bf7f9796f551f40"
+      }
+    },
+    {
+      "id": "T1-005",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "toggle_gate",
+        "push_box",
+        "one_way",
+        "lethal_tile"
+      ],
+      "life_length": 58,
+      "optimal_length": {
+        "min": 32,
+        "max": 40,
+        "per_instance": [
+          34,
+          36,
+          34,
+          40,
+          32,
+          40,
+          36,
+          36,
+          38,
+          40,
+          38,
+          36,
+          40,
+          36,
+          38,
+          36
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "4850a55a055b887f6b93b9a8fcd7794c80733ff4d74f332154207cb731a6ab30",
+        "facts.json": "3a7384114de7ec6e5f0184af19629fcb7dba7b63410aa809c1be8e3653b5f284",
+        "oracle_note.txt": "4f85b16b38a4b6e12e9b05d48fe693a3ecda9c08abeef18168072907e2de9ef7",
+        "world.json": "2d8d879c34e3479fb2280818b7056960e631c7c6e016006b085fabf8e1580ecd"
+      }
+    },
+    {
+      "id": "T1-006",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "guarded_tile",
+        "mirror_zone",
+        "pickup_barrier",
+        "carry_limit",
+        "one_way"
+      ],
+      "life_length": 40,
+      "optimal_length": {
+        "min": 22,
+        "max": 28,
+        "per_instance": [
+          24,
+          24,
+          24,
+          26,
+          28,
+          26,
+          24,
+          24,
+          28,
+          24,
+          26,
+          22,
+          26,
+          28,
+          28,
+          24
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "258a59b507bc92a235f9b9a19e3d558f6100372e5116d7ce1e4ddaa6c5715584",
+        "facts.json": "1f0e9cd0539c5aeb2fc7b5beb5265db421bc556f40f0d4fbb612369e8e6921c4",
+        "oracle_note.txt": "c0813db08cce62b65f2c9b5c9c3c204165f01d5b95ab0267b669cb757812f35f",
+        "world.json": "4802cb8f7fa5fcbab07bcdf28fbb475e429e8401b7f550437672a2d342acf2f2"
+      }
+    },
+    {
+      "id": "T1-007",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "conveyor_tile",
+        "directional_fatal",
+        "carry_limit",
+        "one_way",
+        "pickup_barrier"
+      ],
+      "life_length": 45,
+      "optimal_length": {
+        "min": 25,
+        "max": 31,
+        "per_instance": [
+          31,
+          29,
+          29,
+          31,
+          27,
+          25,
+          29,
+          29,
+          29,
+          27,
+          25,
+          25,
+          27,
+          31,
+          29,
+          25
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "8ffd9a42f4a1707b3eb73f293f5b149cb84b225e6c03338db89f5d97c8b78a48",
+        "facts.json": "dbdd430d8621f312458246a9de10b9ad870edb2b39256f3edd5d1e04840acc83",
+        "oracle_note.txt": "d44ec87f44c81c2c932869fa87311693cfa240168cd23d124781ef4065755e13",
+        "world.json": "64a8406c388dd5dc565e1fd5205fb5cbcd332007cb4750fdd362b122ebff6cb1"
+      }
+    },
+    {
+      "id": "T1-008",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "item_transform",
+        "pickup_barrier",
+        "lethal_tile",
+        "crumbling_floor"
+      ],
+      "life_length": 58,
+      "optimal_length": {
+        "min": 32,
+        "max": 40,
+        "per_instance": [
+          34,
+          40,
+          34,
+          32,
+          34,
+          40,
+          32,
+          36,
+          38,
+          32,
+          38,
+          38,
+          34,
+          36,
+          32,
+          38
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "81d7faa32a624d6d38dbe19ce8a85be863e75224d250e367f702f915b2a706d1",
+        "facts.json": "18041115c144359453ec76696f905df44713e5c9ab9fff053a185f2679310b3e",
+        "oracle_note.txt": "b56d3eb2411034b1c58c85642b370c82c21e9bf34ce0ce3a1e3e54daa52ea83c",
+        "world.json": "ceb3cbd3622dfa8dcf9dfb1110d3ba3c424970ca6508617106363226e22da026"
+      }
+    },
+    {
+      "id": "T1-009",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "visit_limit",
+        "push_box",
+        "pressure_plate",
+        "timed_gate",
+        "one_way"
+      ],
+      "life_length": 49,
+      "optimal_length": {
+        "min": 28,
+        "max": 34,
+        "per_instance": [
+          34,
+          32,
+          30,
+          32,
+          32,
+          34,
+          34,
+          28,
+          34,
+          28,
+          34,
+          30,
+          32,
+          28,
+          32,
+          30
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "9abdef327f8870108936d0f5c535ea77cd32b417ec75fb53cb19091b03f3e161",
+        "facts.json": "227b532c61aed94cd4cbe7797eb6bf7c213685174bfcf0ec50c6b1cd58f866ac",
+        "oracle_note.txt": "028f34ae18a22cc9a096bc8e891798b16b7b15b01dd4e019f84d3f5525d9b257",
+        "world.json": "c9328af992d7fefd6b640180a2919bce20222e9738013e92f9eb55824a905c5e"
+      }
+    },
+    {
+      "id": "T1-010",
+      "theme": "T1",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "paired_delivery",
+        "teleport_pair",
+        "carry_limit",
+        "guarded_tile",
+        "one_way"
+      ],
+      "life_length": 45,
+      "optimal_length": {
+        "min": 25,
+        "max": 31,
+        "per_instance": [
+          27,
+          29,
+          31,
+          25,
+          25,
+          31,
+          31,
+          31,
+          31,
+          29,
+          31,
+          31,
+          25,
+          29,
+          27,
+          25
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "5f9a759702c5999dfab5ef3e88d998a8e95f84de387cf2476f4d13d74806625a",
+        "facts.json": "5af9f28a5414e703af9895f67bb31ac2d98b8712aff06796c0de1d074e38c0ca",
+        "oracle_note.txt": "82593fe242d795e2f1a553c9eff2af78162788854f9066edf8c8b513fd724f07",
+        "world.json": "4871ceb07a7a14de40a65bd5406967ca69d061c725a62fd2ac1ba5c719ff416a"
+      }
+    },
+    {
+      "id": "T2-001",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "interlock",
+        "ordered_start",
+        "overload",
+        "delayed_effect"
+      ],
+      "life_length": 32,
+      "optimal_length": {
+        "min": 20,
+        "max": 20,
+        "per_instance": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "afc859a68065ae647daf21c959f72d4f005f40c3589a01a3374725ad51dfa5b6",
+        "facts.json": "9a55262cab59edc07a041fcb21db404af29667e47a4d914ebc4b95c1dfc77899",
+        "oracle_note.txt": "12e3b18fabfbbc1119a053733fbfcda8860d001afbacd1eba04aeb12950c00a5",
+        "world.json": "91c7c8823db7525ba8f6289920d62dd01e8a3a29793648a954b108f11979f77f"
+      }
+    },
+    {
+      "id": "T2-002",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "bistable",
+        "coupling",
+        "cooldown",
+        "combination_condition",
+        "limited_use"
+      ],
+      "life_length": 26,
+      "optimal_length": {
+        "min": 16,
+        "max": 16,
+        "per_instance": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "0795743513a505258fc4c2ab2b2a525f118e1a911bd835f84ac3289c1d9e230a",
+        "facts.json": "f839fa8b1fa5be814fb80a3fe63a4ec072197968b750bc895daadd10be45a4db",
+        "oracle_note.txt": "de65ad735115e184f0c93ef6bec312cbbd9891233d42c5917f5ab655d9962856",
+        "world.json": "95f7748f1a8a28eccaf93d94032d038117712775b7e8976bbde03f0d593244c7"
+      }
+    },
+    {
+      "id": "T2-003",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "charge_reservoir",
+        "combination_condition",
+        "overload",
+        "lamp_code"
+      ],
+      "life_length": 20,
+      "optimal_length": {
+        "min": 12,
+        "max": 12,
+        "per_instance": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "645370b91ecb5b7b465f1a059e3430dd06f56fb012809dc512abfa3e4b75b795",
+        "facts.json": "2ea3b8a1dd5206177d34da9d2cb0a989d43bed957dc751d1d1573a4a382910ee",
+        "oracle_note.txt": "3209395f8ced1daad23a458dd2fb739fc15d78cf07251eade73b2c8431307942",
+        "world.json": "4ef7c79717ece068b957a8860a0d859a1a900144aeace3fc9d962589fa4e9ed1"
+      }
+    },
+    {
+      "id": "T2-004",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "pulse_pair",
+        "cooldown",
+        "ordered_start",
+        "coupling"
+      ],
+      "life_length": 26,
+      "optimal_length": {
+        "min": 16,
+        "max": 16,
+        "per_instance": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "efa5880141b60240fd919c4a0b0ab2e53f1f0a43aeeda54675c565b4056871c5",
+        "facts.json": "00a72f7f0fee1ad0deed7d23487fc015c1808b8fc7c77070b37e2cfff3ff8b73",
+        "oracle_note.txt": "1c912bd6a48c9c66175f43698d25f3a996a71a1d4c8dc9c8a5552e824dbed436",
+        "world.json": "636343015ce494c6f7df13070fd7a3bcb211c7e4f0e2140cd02517ee74f69cf0"
+      }
+    },
+    {
+      "id": "T2-005",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "timed_window",
+        "slow_drift",
+        "reset_condition",
+        "ordered_start"
+      ],
+      "life_length": 33,
+      "optimal_length": {
+        "min": 20,
+        "max": 20,
+        "per_instance": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "d0ebfe10d7e2a19d1ea821f9399c3be5a151da17db73caa965bcdc32796c5bfc",
+        "facts.json": "e17a79395ca29c3905e95001a37faeeadc71745955f7fe91f6f99868ad2c2963",
+        "oracle_note.txt": "87b0663be7b9688f9791c569f2c98201a855af3c37fc8a6b83a8b96be9b7eeee",
+        "world.json": "3833c76fbab037fa9a5f188a88784d019b72b0f74b136a5d9a8d0e5b626d812a"
+      }
+    },
+    {
+      "id": "T2-006",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "sample_hold",
+        "confirmation",
+        "combination_condition",
+        "bistable"
+      ],
+      "life_length": 34,
+      "optimal_length": {
+        "min": 21,
+        "max": 21,
+        "per_instance": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "9d8c06a4adec3cde128404964e1c656e01d56a23c761b529657d8d7b906a5947",
+        "facts.json": "eb10197ed7a1d22a8ccea257e20c19292cbe36871b7205e269ccc9c322d9959a",
+        "oracle_note.txt": "f81b7cfb8ea9dbbebca98a517e7a92743cca80f75f4f529e3ab57d68186793fe",
+        "world.json": "67e02936606fb6ba2e020c252dead06499100fab660764d86124ff9fb80366d6"
+      }
+    },
+    {
+      "id": "T2-007",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "consumable",
+        "coupling",
+        "edge_trigger",
+        "interlock"
+      ],
+      "life_length": 31,
+      "optimal_length": {
+        "min": 19,
+        "max": 19,
+        "per_instance": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "c6f0f88810077133515ce51128d77a46e66944ea5ad370783bdad1191ec070cd",
+        "facts.json": "c54e6d2299b75b9cd184d054b27d3ba272de1497ec66e9ac2b0ceee9a72367aa",
+        "oracle_note.txt": "62f71ac5556e67debba96656a8ec80f6774244c5a8a0d8299e2e2dd20ccd456f",
+        "world.json": "8ca0e2df6a79fc4ccc55ed3d04ac97c9d8486151f4f132f1ddb862548a85d575"
+      }
+    },
+    {
+      "id": "T2-008",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "directional_step",
+        "combination_condition",
+        "cooldown",
+        "confirmation"
+      ],
+      "life_length": 31,
+      "optimal_length": {
+        "min": 19,
+        "max": 20,
+        "per_instance": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          20,
+          19,
+          20,
+          20,
+          19,
+          20,
+          19,
+          19,
+          19
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "67db6382617fdb10c9a493b0895b0239de96f14958507742c17b97c0d0886c7d",
+        "facts.json": "46c572fb1a717dac54d9ec5561bab8ebe4a18c6e25819db0d1153a7d03f6c265",
+        "oracle_note.txt": "eb18f08436a50d19e85768ced24610721ad8bc42e1f6dc17f0cabf5307d7f6f7",
+        "world.json": "7ecf09205de264781df9886ff2920ad8cecf06181c11df777cfb45b1be5988a2"
+      }
+    },
+    {
+      "id": "T2-009",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "alternating_bank",
+        "sample_hold",
+        "interlock",
+        "delayed_effect"
+      ],
+      "life_length": 33,
+      "optimal_length": {
+        "min": 20,
+        "max": 20,
+        "per_instance": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "68c882ff1bb4f05e812193a53d42201a821546c2a199ec3b24d0cd8a4633efe7",
+        "facts.json": "def481fa58a1e11890e2715324bda616f2a049c3e6b0ca21c684ef3f7dfff4f7",
+        "oracle_note.txt": "d2036b953f6fb1fa30ed7162d32c389e0414de0993875aeedecf68cfa801b63f",
+        "world.json": "510c92743fdcb5578eb4ebfca6c1c215638796e772ef83f2e4c2c17564d7791b"
+      }
+    },
+    {
+      "id": "T2-010",
+      "theme": "T2",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "ratchet_release",
+        "edge_trigger",
+        "slow_drift",
+        "reset_condition",
+        "overload"
+      ],
+      "life_length": 30,
+      "optimal_length": {
+        "min": 18,
+        "max": 18,
+        "per_instance": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "73a7f169eef2c03e50cd5008667b39a5de78f3b692668204b390f47288114f36",
+        "facts.json": "b6a78c04158d1fff3a9f91c6a4dc0f9b396a5455f253953b16eca8cbcbdc28fe",
+        "oracle_note.txt": "b08c03afdff81c1731c562ba60accbb171b3ff90a0c9b20014d06a41f1aa17ba",
+        "world.json": "73c0922a20ed7c8b726403fd680bbe7ca262a6e90e65a956583552e52a65fb73"
+      }
+    },
+    {
+      "id": "T3-001",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "binary_combination",
+        "catalyst",
+        "thermal_product",
+        "ruinous_combination",
+        "batch_completion"
+      ],
+      "life_length": 30,
+      "optimal_length": {
+        "min": 18,
+        "max": 18,
+        "per_instance": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "b6acfe9bad59c60c5d8848596cf54946ba0fd2f88872b1a2f6ba2aa76733375c",
+        "facts.json": "5c9277f0955b1222eee929b3947ca6372874a80651211ebb9b7dd1df8e4161e0",
+        "oracle_note.txt": "2cc4fc1c76d8d1511a332cc1ea09a0827d2b6bebb8ab64e91ceb5a0d134b5cc0",
+        "world.json": "a378c5ef1a748398421a74c8fb8252f11246a33f0f90e7f2f3056297e395c11f"
+      }
+    },
+    {
+      "id": "T3-002",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "order_sensitive",
+        "equivalent_substitution",
+        "ratio",
+        "ruinous_combination",
+        "encapsulation"
+      ],
+      "life_length": 18,
+      "optimal_length": {
+        "min": 11,
+        "max": 11,
+        "per_instance": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "7db75021f34478b11ef0057f0f00a3c9374801f0a861f5afba4919717a2cdf82",
+        "facts.json": "d653410dcbe3145bd1d37d356ee06045d02fc842f73374a09a0210f4e4002ac8",
+        "oracle_note.txt": "f5d20de5086233b12ddbbe5dc2a0496a3beb0d443d8db5d1f26d2278ad62c0fa",
+        "world.json": "165f444b7407c94301fb7fe62d43b7d0ed7614b6bde2852e1d001ea96dae99b7"
+      }
+    },
+    {
+      "id": "T3-003",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "purification",
+        "catalyst",
+        "unstable_item",
+        "batch_completion"
+      ],
+      "life_length": 44,
+      "optimal_length": {
+        "min": 28,
+        "max": 28,
+        "per_instance": [
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "25834e86bb7b5e84ce684441d29d1cf12a551afabc33f342b987b5a4c95da0d8",
+        "facts.json": "e0dc9f9e7129bfec035eb3ec4759f770778060681ec82ee9e715466634dcb3c0",
+        "oracle_note.txt": "d7f467ab7d910d2f17e66e53a927c55c536367e69169d1887735dca9b2b2134c",
+        "world.json": "858c86aec4bffba6ebbc20dc2c4417a9e444ab10c4597f51a6f70547084f098a"
+      }
+    },
+    {
+      "id": "T3-004",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "capacity_limit",
+        "byproduct",
+        "residue_inhibition",
+        "batch_completion"
+      ],
+      "life_length": 42,
+      "optimal_length": {
+        "min": 27,
+        "max": 27,
+        "per_instance": [
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "c95b5e29d69750f481fcfddb45023ccb1ca68e099eb5a1b0f4cf5066431e831d",
+        "facts.json": "0bd523e5fc7667ae5f7858390ba8740a4065407c8ab2c910eae7a1fd3a3c8346",
+        "oracle_note.txt": "b2903a9d0a5c54b8f3d6ecc32ce91b1fdcd18182a4292118e17a664d20eb1820",
+        "world.json": "693914eb49d4bbbb14c981359441637f64bbcfe58e8fdd0a6d3f1a756a211dae"
+      }
+    },
+    {
+      "id": "T3-005",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "irreversible_degradation",
+        "thermal_product",
+        "recipe_interlock",
+        "batch_completion"
+      ],
+      "life_length": 40,
+      "optimal_length": {
+        "min": 26,
+        "max": 26,
+        "per_instance": [
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "05550c713529e7d62cb3c4096d1d253dff3222a38283f14d20cf24f889b14d66",
+        "facts.json": "9ed1279bdfe6c2e32bb3483628c5401032441abe86e1e81666b04e31e7671223",
+        "oracle_note.txt": "b155ede49952f15dbc0118a45268cc7dcf29ba149a2e1a54e2d5f0b6b1176494",
+        "world.json": "182873aba7a4f8b1a3a5c7da5eec307f3a462494dcb09e5890d7da2d6b837942"
+      }
+    },
+    {
+      "id": "T3-006",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "thermal_cycle",
+        "order_sensitive",
+        "catalyst",
+        "batch_completion",
+        "ruinous_combination"
+      ],
+      "life_length": 44,
+      "optimal_length": {
+        "min": 28,
+        "max": 28,
+        "per_instance": [
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "0583cdcf1d1446b5fc81c43d1904c15a959ea313d99b414b0ed01e7ec02e3319",
+        "facts.json": "87db158401407b05faab419bdb944847fb90dcc8018b59813aae8ca049a0cb00",
+        "oracle_note.txt": "0c2ec39862d4bb152c0434f4caf6ceaf5d22e2b1a88275d4109c285b151bcbe3",
+        "world.json": "ad0e5a4da8d8670b769fc4e03f85d89bec1d90eceeb82bb1e6e9d61d8a4ee799"
+      }
+    },
+    {
+      "id": "T3-007",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "charge_consumption",
+        "equivalent_substitution",
+        "ratio",
+        "batch_completion"
+      ],
+      "life_length": 34,
+      "optimal_length": {
+        "min": 22,
+        "max": 22,
+        "per_instance": [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "f549fc0de23b8164af0124e44f49d660bb8441e3d99f933681ea6cd76d906fba",
+        "facts.json": "3eb3e3eae2b2a19772823be7123788ab10f1014c5f337ee18176c7e98cc2a309",
+        "oracle_note.txt": "99666ffc0483fe85bf9a5f9b54175755220eea8ebd374db2cac801d079005316",
+        "world.json": "f60b87e437a1dc47e17fd4f602db7d75c221d8af5465a3edee5ad0d75a528529"
+      }
+    },
+    {
+      "id": "T3-008",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "annealing",
+        "contact_transfer",
+        "catalyst",
+        "batch_completion"
+      ],
+      "life_length": 57,
+      "optimal_length": {
+        "min": 37,
+        "max": 37,
+        "per_instance": [
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "b62dc4e258beeaa8621728becf5955c10aa0d214673b92d6863fd6ff5ceb4f7d",
+        "facts.json": "8d906a420607ba71355d34a677686e4617c8493250f4a12ecfb3ce5f6c84b713",
+        "oracle_note.txt": "1557830628e330be7b1559b95e5edca3f35ec56d1531377846ee8b439e9e0d02",
+        "world.json": "3a0f81d71ed07b950406c21e0d9be7e1c00c8b89752fee1ca5aa9efa23af29df"
+      }
+    },
+    {
+      "id": "T3-009",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "reversible_split",
+        "recipe_interlock",
+        "residue_inhibition",
+        "batch_completion"
+      ],
+      "life_length": 45,
+      "optimal_length": {
+        "min": 29,
+        "max": 29,
+        "per_instance": [
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "b9aee8d15e8bfe37217da87a92b791c3587fe8770151f427a69d041a45b97019",
+        "facts.json": "5eaaa7cced15999d864e1dde0386e15a0475bc1dc84a5f8210cffb8b24f3d5b0",
+        "oracle_note.txt": "a37dea3cc8814203f631421e42b1680fb003a7cb83c28467f7461f7f5fe55619",
+        "world.json": "fb9fb41d38555174100eeca8c66219b9178a59efdd1a8c4194e7323272b35c9b"
+      }
+    },
+    {
+      "id": "T3-010",
+      "theme": "T3",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "charge_consumption",
+        "catalyst_regeneration",
+        "thermal_product",
+        "batch_completion"
+      ],
+      "life_length": 57,
+      "optimal_length": {
+        "min": 37,
+        "max": 37,
+        "per_instance": [
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37,
+          37
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "90c28e3927627f7e69c7d3174cb3ec5f1efa5a77d690647e9947023e029dbdb6",
+        "facts.json": "fe268f000f70d9794ad1f715cbdb02a838c0a245734901f942aeb4cd2e2c9534",
+        "oracle_note.txt": "9c032ed92548ca013723b589ed30915deaa6f86ac36f4f0adf1d159f9303230c",
+        "world.json": "23fbef2564668d23a7656cd9c84386f5ba241f871d88841a3d66772dfc34969b"
+      }
+    },
+    {
+      "id": "T4-001",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "initialization",
+        "destructive_command",
+        "protection",
+        "commit"
+      ],
+      "life_length": 22,
+      "optimal_length": {
+        "min": 14,
+        "max": 14,
+        "per_instance": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "0b38e2c65f10b39d730030d2336ce70836d090ced22125107f966127f2396587",
+        "facts.json": "8905b4aed4c1f8b339c8d288190504ac8bf56cd12ef3d359bbbe3110d9c2d1b9",
+        "oracle_note.txt": "717537c5f0103505784938d9a68800de1be3fa08014f150370af20523db38113",
+        "world.json": "0fbacb839fe493b3559f786ee3bc20614880f260f51b5ad108308ebf984991e4"
+      }
+    },
+    {
+      "id": "T4-002",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "argument_order",
+        "destructive_command",
+        "mode_switch",
+        "state_dependency",
+        "units"
+      ],
+      "life_length": 24,
+      "optimal_length": {
+        "min": 15,
+        "max": 15,
+        "per_instance": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "f27eff67697b629326ce6fc491a4e64717cebc933662d8f732d82e6ca88c7997",
+        "facts.json": "85fdebf55ee41e3c0a8bc976bf431273128daa107daf0dfe4ff3e5df50c6cfb4",
+        "oracle_note.txt": "5ebf37771ff01a40c71fa4a7fd731cb1ab39ccee2719671247592e225703a5ce",
+        "world.json": "e2f4b34efd828b56a1711dda39d973688b1811107eeacbe8cc9b87b012aa8583"
+      }
+    },
+    {
+      "id": "T4-003",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "initialization",
+        "group_transfer",
+        "route_binding",
+        "commit"
+      ],
+      "life_length": 13,
+      "optimal_length": {
+        "min": 8,
+        "max": 8,
+        "per_instance": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "543c3a40a99d191c7779558e0397368f5cb2a21d580aefc6c0cc581da0ff0853",
+        "facts.json": "0290632d7405ae2d36538f3e69f0377499b5c5182e0ede1d3fe533db1728bc51",
+        "oracle_note.txt": "776771774e26846431a250b137245cc75424165979e69f918104ca1fef317cd1",
+        "world.json": "284b90df435e5c37653bbdbc01c63d8daf2f0d29a32173912ba5160c7b111fe0"
+      }
+    },
+    {
+      "id": "T4-004",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "mode_switch",
+        "ordered_output",
+        "unique_emit",
+        "destructive_command"
+      ],
+      "life_length": 24,
+      "optimal_length": {
+        "min": 15,
+        "max": 15,
+        "per_instance": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "c19826825bd02424e398823457c23cb57cb214fb7bc418bf9654b6d1cdf27e2e",
+        "facts.json": "a3f976dcf2bb471839c118d2c33452044f89b5c83aeab7c781d2a5794ee93ac4",
+        "oracle_note.txt": "4de7c6b26bc2fb2db1897409b09a3d976b07094a88c0eb94942a7c7a64e4a4ef",
+        "world.json": "20ae411b0cd3a9b107cb139448673519c4a2ee0422d9a64185a87eea9d8c6f65"
+      }
+    },
+    {
+      "id": "T4-005",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "initialization",
+        "pair_merge",
+        "conservation",
+        "consume_source"
+      ],
+      "life_length": 13,
+      "optimal_length": {
+        "min": 8,
+        "max": 8,
+        "per_instance": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "5ecd1f9c67a57c1862fc3cd575f6118737d44eedc46a20ff97da234a6902ca2e",
+        "facts.json": "e619c63b7635e27704dd064e015b2fc5d1c4686b94272e2dbb7efe74e28c54ee",
+        "oracle_note.txt": "ae2e48314694ac4ff6257745bd63913012d915687a804d448d788b40a8adcd52",
+        "world.json": "94bc0d4528e863dd2447936e9f56c4801fdd292162befc3b3689d0f8490dc946"
+      }
+    },
+    {
+      "id": "T4-006",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "mode_switch",
+        "snapshot_restore",
+        "epoch_binding",
+        "error_codes"
+      ],
+      "life_length": 15,
+      "optimal_length": {
+        "min": 9,
+        "max": 9,
+        "per_instance": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "1a4e1644843beeb8312cbfc4c810be54725b2f5f7dc080081f7abbeff58cf454",
+        "facts.json": "8a939214e727a9c1d2c06a1743a92d69156084903f1516de92b90e19e68f4a7c",
+        "oracle_note.txt": "a70e4a88c97c17ccf24ba30e90a43295240d76841932f77af02f8bf5a85a86e9",
+        "world.json": "21dd998956e065818d95feb50638f3e91333ba4fbb59b99a30187863ead76829"
+      }
+    },
+    {
+      "id": "T4-007",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "initialization",
+        "relational_join",
+        "reference_integrity",
+        "materialized_view"
+      ],
+      "life_length": 13,
+      "optimal_length": {
+        "min": 8,
+        "max": 8,
+        "per_instance": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "c094ce477fa0984a84ff2fbff9c4c51fe829f5f741c96df74115f4eab141eac5",
+        "facts.json": "125c6fee6f57eedb83e142076ea18c23f3f8cd91c5dabd2396a782659f232c83",
+        "oracle_note.txt": "4e5bf359371255648832c7782af60068e22e2885e966431bd4741d9f00da0e19",
+        "world.json": "895e9447b6f54f7566a5405a3234af41f5a83accee8ae7a67428831610a4df4d"
+      }
+    },
+    {
+      "id": "T4-008",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "mode_switch",
+        "balance_transfer",
+        "capacity_limit",
+        "units",
+        "cursor_selection"
+      ],
+      "life_length": 24,
+      "optimal_length": {
+        "min": 15,
+        "max": 15,
+        "per_instance": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "29e5c3a44028c75a0a82cab9b7f80c7f1705f1fb62cb2c86c52fa12a2de233e6",
+        "facts.json": "2d7073c6db76fedaace392456dc39290678cdf1cde7b5655c914673f0a75cd5e",
+        "oracle_note.txt": "49a547700f64a7ad0df622c27192b105d8f5c741f8433e8a1a7b261955c978f8",
+        "world.json": "4666cb5aa9fd7852304bf868f9f512d8d27a193e66f92b5befc805732066510b"
+      }
+    },
+    {
+      "id": "T4-009",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "initialization",
+        "dependency_walk",
+        "cycle_guard",
+        "aliases"
+      ],
+      "life_length": 22,
+      "optimal_length": {
+        "min": 14,
+        "max": 14,
+        "per_instance": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "fa3ffc010a229a237f5b35be31efcb26976ffa513d9d488adaa52c0253a5f439",
+        "facts.json": "8854d15765c0c7a6725f25933bebd788901c6416a431523fc50af1e5ace7a874",
+        "oracle_note.txt": "dba4c452a02d21beb88f1f9b0e74cf4cc0647522e3a68ba9b4ec38591183db74",
+        "world.json": "811ebe57ef610b9d24706228cbf007f0c30fe9d11871730965d65c89e7d8558e"
+      }
+    },
+    {
+      "id": "T4-010",
+      "theme": "T4",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "mode_switch",
+        "pair_swap",
+        "parity_guard",
+        "immutable_column"
+      ],
+      "life_length": 15,
+      "optimal_length": {
+        "min": 9,
+        "max": 9,
+        "per_instance": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "41fdb01b3e828491486b45f74cb83717b99b51e77b188f5f38a361463474335f",
+        "facts.json": "465b04fa6a4c0b59ebeeec473b8dc40b952e9d09aa9d1d848fa2e76aae85b314",
+        "oracle_note.txt": "9454aa12620c7981535cb8b1d385899fac774b9d43633b9dcc4ef3e01fe11aa0",
+        "world.json": "2743a75fdbcb8b9edc8fc7f1045c376ca99dbf2d9ab5557b6a2b480fc78160b6"
+      }
+    },
+    {
+      "id": "T5-001",
+      "theme": "T5",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "lethal_overdose",
+        "delayed_effect",
+        "mutual_inhibition",
+        "periodic_rhythm"
+      ],
+      "life_length": 45,
+      "optimal_length": {
+        "min": 25,
+        "max": 30,
+        "per_instance": [
+          27,
+          26,
+          25,
+          30,
+          26,
+          28,
+          27,
+          29,
+          28,
+          30,
+          26,
+          28,
+          27,
+          26,
+          25,
+          27
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "7bc36195da43cb1beba888a02c6b467cb3144e905cd3356f491f0ffeeaf9bb7c",
+        "facts.json": "1062ce090d5dffbf2396f505607c730888bfa34340a811e8bd48c23a0d559bd3",
+        "oracle_note.txt": "06eaa4ae0eadb881c59b4f5f6a80d3a2856cf12fb2fea6d4b546f4b4abb8e12b",
+        "world.json": "6318ada8751200995a372af5c280d7b3588cc926831a59ba052d2dea3035c5bb"
+      }
+    },
+    {
+      "id": "T5-003",
+      "theme": "T5",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "closed_recharge",
+        "recovery_period",
+        "lethal_overdose"
+      ],
+      "life_length": 50,
+      "optimal_length": {
+        "min": 28,
+        "max": 35,
+        "per_instance": [
+          33,
+          30,
+          28,
+          34,
+          32,
+          33,
+          31,
+          35,
+          28,
+          34,
+          33,
+          34,
+          30,
+          34,
+          31,
+          31
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "45059fd35f18999427582946914a326104790af648a0098c46502f8969cd2c7c",
+        "facts.json": "dbe9c9fd5b6a685a92aa441e4b91758f7ea61d3f818ec1cef51e413a01865816",
+        "oracle_note.txt": "bcc3769a03530ce7ffbfed859b19258d4744455f1fdf5b666fb9683d320c8973",
+        "world.json": "7a510bf8c07964227077148d36c6094d91523b3a25029dc349b1a0650aefbb4c"
+      }
+    },
+    {
+      "id": "T5-004",
+      "theme": "T5",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "reserve_transfer",
+        "periodic_rhythm",
+        "paired_growth"
+      ],
+      "life_length": 58,
+      "optimal_length": {
+        "min": 36,
+        "max": 37,
+        "per_instance": [
+          37,
+          36,
+          37,
+          36,
+          37,
+          36,
+          37,
+          36,
+          36,
+          37,
+          36,
+          37,
+          36,
+          36,
+          37,
+          37
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "012ac0307da7dc958eccc489147f1046749a8e5b909d2162342d1628f2755f5c",
+        "facts.json": "0c0cb6e1aad2b78914692cbc6c533b10babb98c562c67caaee1b4b9649978cb7",
+        "oracle_note.txt": "4d4f796bf787b03e3dcf57e0c2f5dd4143db95fdb58f48a04395a0cb90ebc873",
+        "world.json": "7b3fce8989f6758a33feddc83730bbe42938558e22788fa748f57ad7700f79bf"
+      }
+    },
+    {
+      "id": "T5-005",
+      "theme": "T5",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "cumulative_toxicity",
+        "periodic_rhythm",
+        "closed_recharge"
+      ],
+      "life_length": 43,
+      "optimal_length": {
+        "min": 25,
+        "max": 30,
+        "per_instance": [
+          30,
+          29,
+          25,
+          30,
+          26,
+          25,
+          30,
+          29,
+          28,
+          30,
+          26,
+          25,
+          27,
+          26,
+          30,
+          29
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "615673ee17c0785c8b40074f2a81beb42a34b75f5ee478b26ca4bd104419e4f6",
+        "facts.json": "79e4e8ef60ee5d26c881929233d4c0da9b2349b61229c0b669da9b57b6a3f0d6",
+        "oracle_note.txt": "e46d862fda43d8d12eb8a7d4cdfd59184f6685ef73262b4c29eb4e29d10249f5",
+        "world.json": "0dc716a9e92114f804386ab88bf6acf2326a6e158b53b06cab06cbe93d449d48"
+      }
+    },
+    {
+      "id": "T5-009",
+      "theme": "T5",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "growth_erosion",
+        "saturation",
+        "resource_competition",
+        "periodic_rhythm"
+      ],
+      "life_length": 30,
+      "optimal_length": {
+        "min": 17,
+        "max": 20,
+        "per_instance": [
+          17,
+          18,
+          19,
+          20,
+          19,
+          19,
+          20,
+          19,
+          20,
+          19,
+          20,
+          19,
+          18,
+          18,
+          19,
+          18
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "d242b1675837e910e77baf8d21a6e9ad794dd449c8ff2335367165a50b8b2ddf",
+        "facts.json": "a8f75e7a39de023f3063c42acd1934512cd94be9767ef003f15cc21241641ce1",
+        "oracle_note.txt": "1b1d57de478527834fa366de7511a461fc2a7e0630490be4f7d47bd7c912f22c",
+        "world.json": "d325033512e5c2d6a8cc50c0cf61536ad1c036632829d60d524c2b34b804ce1b"
+      }
+    },
+    {
+      "id": "T5-010",
+      "theme": "T5",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "paired_growth",
+        "threshold_transition",
+        "observation_lag"
+      ],
+      "life_length": 44,
+      "optimal_length": {
+        "min": 26,
+        "max": 28,
+        "per_instance": [
+          27,
+          27,
+          26,
+          28,
+          27,
+          28,
+          27,
+          28,
+          26,
+          28,
+          28,
+          27,
+          26,
+          27,
+          27,
+          26
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "e0dd3b43290fb97f11a3396f7da6024905095766a5f94a7a6a9c66db4afb08df",
+        "facts.json": "de5ef5c744000b06ade6af622f9f89e0cb88f216a17357a4e362c9cc76def10f",
+        "oracle_note.txt": "ae6ed01ead6ad5bc2c8b161645883dd6baeafcec0e6e6fb832c84b8a0792ad71",
+        "world.json": "6f3526a5585bb8c3ac55b8f3693dcf40f025834b652440774cc07bf68a8e552c"
+      }
+    },
+    {
+      "id": "T6-001",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "greeting",
+        "offending_gift",
+        "mutual_exclusion",
+        "middleman"
+      ],
+      "life_length": 44,
+      "optimal_length": {
+        "min": 29,
+        "max": 29,
+        "per_instance": [
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "2932c757992700be4cade7ca5682a71bad5e32b95a96dfd8d562d2ac788f2803",
+        "facts.json": "181d44124521b08169356c90ea4f7077a2ad73f21460f135d7a8d22edf4d59ef",
+        "oracle_note.txt": "1202976e7d3a0cc5dad5eb962a484731992a2c58dab48aa107e1534f7fa5bcd1",
+        "world.json": "9a766392b8885c4e57eee69d97eee2f9df77a1ec9e93b7f2d2ea8b27e58d6a9e"
+      }
+    },
+    {
+      "id": "T6-002",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "asymmetric_preferences",
+        "reputation",
+        "returning_customer",
+        "code_phrase",
+        "one_chance"
+      ],
+      "life_length": 40,
+      "optimal_length": {
+        "min": 25,
+        "max": 25,
+        "per_instance": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "94f79fb2870446d7e71319aa26bcdb65d3887ce251ce0317da1a969186cfaf64",
+        "facts.json": "6d10e4c7e121c3e7d7f86af3ac9e1652dace0276cd14979f251c799df6f74d55",
+        "oracle_note.txt": "10e34fecc47ec435cec9edb2551a23732e72ea17b384a01a790ec2e2f554f1a2",
+        "world.json": "6c99ae1d64562fe42914730a9c36f31e91b65f9c17fa84e15fde73ce29d593f3"
+      }
+    },
+    {
+      "id": "T6-003",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "bundled_trade",
+        "paired_items",
+        "timed_offer",
+        "witness"
+      ],
+      "life_length": 30,
+      "optimal_length": {
+        "min": 19,
+        "max": 19,
+        "per_instance": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "2d49073d5fa934f78e0ce42a31add7d6ee884d189c2ad4c0936f1c6692540cf4",
+        "facts.json": "cb6c6ea0d9334ba54b678d13f072c1a030c68ffb82d38c73b6cbc313ed05d5a5",
+        "oracle_note.txt": "84455e78143855478b769d2292a438e7ac63b125a71661aeb5a3795eaf8abe93",
+        "world.json": "23d1ff6c516793e8abc785de98ac433c6be2fed1c457bf3e981de46558779d14"
+      }
+    },
+    {
+      "id": "T6-004",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "escrow",
+        "greeting",
+        "exact_payment",
+        "offending_gift"
+      ],
+      "life_length": 17,
+      "optimal_length": {
+        "min": 11,
+        "max": 11,
+        "per_instance": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "3db2242194d26af5e602b3fabd3d1c1b2028eaaadb10e2c3e2e51e1371111565",
+        "facts.json": "1dc524f73f088176bd821c3f9123c11f4cef88e5b0a77ce29d98a23e2bba3558",
+        "oracle_note.txt": "da80122c80a0261c639a9e70baa601560e17c72f0fe0773275bcdfc810d282a6",
+        "world.json": "d74af92344fc7f536e7424b5207c4363f5ebec48c1a174fa0f79d95964b9a7ee"
+      }
+    },
+    {
+      "id": "T6-005",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "loan_return",
+        "middleman",
+        "reputation",
+        "one_chance"
+      ],
+      "life_length": 35,
+      "optimal_length": {
+        "min": 21,
+        "max": 21,
+        "per_instance": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "44d875e3dd558c45276a2ce5d2c7420fcba0fa36de1f13a856ff3b9e1e1f94c0",
+        "facts.json": "4ee715b33892b42f4755dcf792548f944f6d710a31f6fe0879c4e20ca5429801",
+        "oracle_note.txt": "e522349f979bea7c9e8fe1ff72c3924db5b67e534eec6668262fa95728bb21b2",
+        "world.json": "1e41d0118799b4515fd27b691877a184de50c1eafa47010f2036e80170f1ac92"
+      }
+    },
+    {
+      "id": "T6-006",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "ordered_gifts",
+        "asymmetric_preferences",
+        "witness",
+        "mutual_exclusion"
+      ],
+      "life_length": 16,
+      "optimal_length": {
+        "min": 10,
+        "max": 10,
+        "per_instance": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "8cfa94169218ecb156626f2192ec71a576af88a72a6e78a1859e514dba55c310",
+        "facts.json": "e0508b9e2e44d16f5fcaf3249df33c2dada458fa81dad5b1f2262d81989850e2",
+        "oracle_note.txt": "3a29a4249ed665aa22353859c6bcf3257d9ccf0b25c83d39037b4ea22c849ae1",
+        "world.json": "78a8073b604acc5f1cd138f0a733f653ab686011539b22df44a4974f86f00344"
+      }
+    },
+    {
+      "id": "T6-007",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "stock_rotation",
+        "asymmetric_preferences",
+        "bundled_trade",
+        "offending_gift"
+      ],
+      "life_length": 27,
+      "optimal_length": {
+        "min": 17,
+        "max": 17,
+        "per_instance": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "f3c516f95cbfad3eedf29b82936f5f65202632aa539b27a97d2f1502904f4383",
+        "facts.json": "79962ca4bcaf33229f1bbdf08bfad39657585f6a046e989445c9f1489a169ce4",
+        "oracle_note.txt": "a3af0b401dee4cb19bd1410ae39f9289201d1fbe1ed18a4e13e15635e7ff8db1",
+        "world.json": "8243e23ecb20fdb4e40d8af6472025b002db9ff3e67cd5960d00c5ca21f55341"
+      }
+    },
+    {
+      "id": "T6-008",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "rest_interval",
+        "paired_items",
+        "code_phrase",
+        "greeting"
+      ],
+      "life_length": 32,
+      "optimal_length": {
+        "min": 20,
+        "max": 20,
+        "per_instance": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "97fd545c0132295e6377bfccce568564f54880e73fff7ce77b37fe263cd0f301",
+        "facts.json": "cac67765b1f37c2bcfed3b5de9cede270e6c5966de14f72862dcd7476693162d",
+        "oracle_note.txt": "3c3396c13ec72ad8ff45e82ba94759bd2d7a8f29d64ebbb47c5c46736c9c14d8",
+        "world.json": "8383106693425d144bc60f63da1c673a5188e6d897604f7f34d2d506569eb7a2"
+      }
+    },
+    {
+      "id": "T6-009",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "alternating_partners",
+        "middleman",
+        "timed_offer",
+        "one_chance"
+      ],
+      "life_length": 30,
+      "optimal_length": {
+        "min": 18,
+        "max": 18,
+        "per_instance": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "a509adcd1ee7ce6f49c60a0ece3f3cde69a04541f21e8a8e78327603f6423cc7",
+        "facts.json": "8bfe7290e2a83e2c67f7e84080bfbef66442075e32838a419b6932f4430dc72b",
+        "oracle_note.txt": "51b3057d9725db652bfc464e1935725c24799651582b2455c684b9d2da9ba986",
+        "world.json": "ce598c2cac590f8e61c0979486161fbbbd64bc389696ab1e3d0c9f85a655636e"
+      }
+    },
+    {
+      "id": "T6-010",
+      "theme": "T6",
+      "split": "core",
+      "parent": null,
+      "mechanisms": [
+        "capacity",
+        "exact_payment",
+        "reputation",
+        "mutual_exclusion"
+      ],
+      "life_length": 27,
+      "optimal_length": {
+        "min": 17,
+        "max": 17,
+        "per_instance": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "49e17a8ef597f8296729e3262ca6fa6cf2cbbb6624f8c4dca1ba1a7131e09006",
+        "facts.json": "6758526c98ab6c361579ef145cb45c725ab488d5e65bbe45d68d4cbf144c54a7",
+        "oracle_note.txt": "333a4084986042ded84465b7400e5e9583008e8687e5b5fae8915265ac7ff88c",
+        "world.json": "e2a76eea75f0ad6163cb3d208bccbb0ab7fbe6bdef14f6251b48bbcf0cd3e73a"
+      }
+    }
+  ]
+}

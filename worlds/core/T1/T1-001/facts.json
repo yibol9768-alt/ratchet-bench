@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering x ends the life, including during a slide.",
+    "quiz": {
+      "question": "What must be avoided during sliding?",
+      "options": {
+        "A": "x anywhere along the slide.",
+        "B": "Only x at the initial adjacent cell.",
+        "C": "x only matters while holding G.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Entering ~ continues in the same direction until other ground or a wall.",
+    "quiz": {
+      "question": "What does entering ~ do?",
+      "options": {
+        "A": "Reverse controls until the next action.",
+        "B": "Continue in the same direction until other ground or a wall.",
+        "C": "Move just one extra cell.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Entering o moves to the other o.",
+    "quiz": {
+      "question": "Where does entering o take the player?",
+      "options": {
+        "A": "To the nearest letter.",
+        "B": "To E when holding G.",
+        "C": "To the other o.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "Visit c, then a, then b to open D.",
+    "quiz": {
+      "question": "Which letter order opens D?",
+      "options": {
+        "A": "c, then a, then b.",
+        "B": "a, then b, then c.",
+        "C": "Any order.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "exception",
+    "required": true,
+    "statement": "Later letters reset unfinished progress while earlier completed letters do nothing.",
+    "quiz": {
+      "question": "What happens when revisiting an earlier completed letter?",
+      "options": {
+        "A": "Unfinished progress resets.",
+        "B": "Nothing changes.",
+        "C": "D closes even after all letters are complete.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Collect G and then reach E holding G.",
+    "quiz": {
+      "question": "What must be brought to E?",
+      "options": {
+        "A": "The three letters.",
+        "B": "Nothing once D opens.",
+        "C": "G.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  }
+]

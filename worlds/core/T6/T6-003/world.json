@@ -1,0 +1,158 @@
+{
+  "id": "T6-003",
+  "version": 2,
+  "theme": "T6",
+  "mechanics": [
+    "bundled_trade",
+    "paired_items",
+    "timed_offer",
+    "witness"
+  ],
+  "life": 30,
+  "distinct_from": "Unlike every other T6 world, each paired-input purchase consumes a second item atomically and needs a greeted witness, while the final quote starts only on greeting.",
+  "skin": {
+    "c0": "kisz",
+    "c1": "keml",
+    "c2": "nate",
+    "c3": "demn",
+    "i0": "vunf",
+    "i1": "dett",
+    "i2": "kafk",
+    "i3": "nata",
+    "i4": "lapt",
+    "i5": "zagt"
+  },
+  "params": {
+    "scenario": "custom",
+    "skin_seed": 6003,
+    "initial": {
+      "player": {},
+      "stock": {
+        "c3": {
+          "i5": 1
+        }
+      }
+    },
+    "allocation": {
+      "total": 8,
+      "items": [
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "source": "c0",
+      "recipient": "c2",
+      "input": "i0",
+      "currency": {
+        "i0": 2,
+        "i4": 1
+      }
+    },
+    "recipes": {
+      "c0": [
+        {
+          "give": "i0",
+          "want": "i1"
+        },
+        {
+          "give": "i0",
+          "want": "i2"
+        },
+        {
+          "give": "i0",
+          "want": "i3"
+        }
+      ]
+    },
+    "final": {
+      "character": "c3",
+      "item": "i5",
+      "recipient": "c2"
+    },
+    "mechanic_params": {
+      "bundled_trade": {
+        "c0": {
+          "extras": {
+            "i4": 1
+          }
+        }
+      },
+      "paired_items": {
+        "c0": {
+          "items": [
+            "i0"
+          ],
+          "size": 2
+        }
+      },
+      "witness": {
+        "c0": {
+          "character": "c1"
+        }
+      },
+      "timed_offer": {
+        "c3": {
+          "since_greeting": true,
+          "window": 2,
+          "close_on_expiry": true
+        }
+      }
+    },
+    "prepare": [
+      [
+        "greet",
+        "c1"
+      ]
+    ],
+    "finish": [
+      [
+        "greet",
+        "c3"
+      ]
+    ],
+    "stages": [
+      {
+        "kind": "greeted",
+        "character": "c1"
+      },
+      {
+        "kind": "traded",
+        "character": "c0"
+      },
+      {
+        "kind": "paid_any",
+        "character": "c2"
+      },
+      {
+        "kind": "full",
+        "character": "c2"
+      }
+    ]
+  },
+  "instances": [
+    6600,
+    6601,
+    6602,
+    6603,
+    6605,
+    6606,
+    6607,
+    6608,
+    6610,
+    6611,
+    6613,
+    6615,
+    6617,
+    6618,
+    6620,
+    6621
+  ],
+  "actions_help": "Actions: greet <name> | give <name> <item> | ask <name> <item> | swap <name> <item> <item> | wait",
+  "milestones": [
+    "Greet the supplier's witness",
+    "Complete a bundled purchase",
+    "Deliver a first panel gift",
+    "Complete all panel deliveries",
+    "Receive the final quoted item"
+  ]
+}

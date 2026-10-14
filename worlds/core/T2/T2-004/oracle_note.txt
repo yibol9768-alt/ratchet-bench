@@ -1,0 +1,1 @@
+The konr and gabn states off/dim/bright/blink mean bavg and zeli 0/1/2/3. Before each bezf, set bavg then zeli from those lamps and press fols. Each matching bezf uses that fols press. Leave two moves between bezf presses or everything stops. Four matching bezf presses light all marks.

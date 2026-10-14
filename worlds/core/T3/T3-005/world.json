@@ -1,0 +1,213 @@
+{
+  "id": "T3-005",
+  "theme": "T3",
+  "version": 1,
+  "distinct_from": "Irreversible thermal conversion feeds a global absence gate: all of one intermediate must be used before the next stage can proceed.",
+  "mechanics": [
+    "irreversible_degradation",
+    "thermal_product",
+    "recipe_interlock",
+    "batch_completion"
+  ],
+  "life": 40,
+  "actions_help": "Actions: combine <A> <B> | heat <A> | cool <A> | drop <A>",
+  "skin": {
+    "a": "C",
+    "b": "W",
+    "c": "R",
+    "d": "N",
+    "e": "T",
+    "f": "A",
+    "k": "P",
+    "x": "O"
+  },
+  "params": {
+    "initial": {
+      "a": 2,
+      "k": 50
+    },
+    "milestone_items": [
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "milestone_counts": [
+      1,
+      1,
+      1,
+      4,
+      8
+    ],
+    "reserves": [
+      {
+        "minimum": 8,
+        "weights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1,
+          "e": 1,
+          "f": 1
+        }
+      }
+    ],
+    "degradation": {
+      "a": {
+        "heat": "b"
+      },
+      "b": {
+        "cool": "x"
+      }
+    },
+    "generator": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "count": 8,
+      "costs": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "work": 26,
+      "temperature": "hot"
+    },
+    "processing_budget": {
+      "costs": {
+        "a": 4,
+        "b": 4,
+        "c": 3,
+        "d": 2,
+        "e": 1,
+        "f": 0
+      },
+      "target": 8,
+      "partners": [
+        "k"
+      ],
+      "resource": "units"
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "b",
+          "k"
+        ],
+        "outputs": [
+          [
+            "c",
+            1
+          ]
+        ],
+        "temperatures": {
+          "b": "hot"
+        }
+      },
+      {
+        "inputs": [
+          "c",
+          "k"
+        ],
+        "outputs": [
+          [
+            "d",
+            1
+          ]
+        ],
+        "absent": [
+          "b"
+        ]
+      },
+      {
+        "inputs": [
+          "d",
+          "k"
+        ],
+        "outputs": [
+          [
+            "e",
+            1
+          ]
+        ]
+      },
+      {
+        "inputs": [
+          "e",
+          "k"
+        ],
+        "outputs": [
+          [
+            "f",
+            1
+          ]
+        ]
+      }
+    ],
+    "solution": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "target": 8,
+      "route": [
+        {
+          "verbs": [
+            "heat"
+          ]
+        },
+        {
+          "partner": "k",
+          "hot": true
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        }
+      ]
+    }
+  },
+  "milestones": [
+    "Produce W",
+    "Produce R",
+    "Produce N",
+    "Produce four T",
+    "Produce 8 A"
+  ],
+  "instances": [
+    33500,
+    33501,
+    33502,
+    33503,
+    33504,
+    33505,
+    33507,
+    33509,
+    33510,
+    33512,
+    33515,
+    33516,
+    33517,
+    33518,
+    33519,
+    33520
+  ]
+}

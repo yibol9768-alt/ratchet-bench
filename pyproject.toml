@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ratchet-bench"
+version = "0.1.0"
+description = "The RATCHET benchmark for learning and handing off rules between lives"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = {text = "MIT"}
+
+[project.scripts]
+ratchet-run = "ratchet.cli:main"
+ratchet-suite = "ratchet.suite:main"
+ratchet-play = "ratchet.play:main"
+
+[tool.setuptools.packages.find]
+include = ["ratchet*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,81 @@
+{
+  "id": "T5-005",
+  "theme": "T5",
+  "version": 3,
+  "mechanics": [
+    "cumulative_toxicity",
+    "periodic_rhythm",
+    "closed_recharge"
+  ],
+  "params": {
+    "skin_seed": 51015,
+    "bodies": 2,
+    "resources": 2,
+    "quantities": [
+      1,
+      2
+    ],
+    "initial": {
+      "a": [
+        4,
+        6
+      ],
+      "b": [
+        0,
+        0
+      ],
+      "one_closed": true
+    },
+    "growth_band": [
+      3,
+      4
+    ],
+    "growth_cost": 0,
+    "periodic_rhythm": {
+      "period": 3,
+      "drain": 1
+    },
+    "cumulative_toxicity": {
+      "limit": 6
+    },
+    "solver_width": 40,
+    "closed_recharge": {
+      "amount": 1,
+      "cap": 5
+    }
+  },
+  "skin": {
+    "body0": "kovm",
+    "body1": "peks",
+    "resource0": "dotz",
+    "resource1": "lups"
+  },
+  "milestones": [
+    "Both bodies reach growth 1",
+    "Both bodies reach growth 3",
+    "Both bodies reach growth 5",
+    "Both bodies reach growth 7",
+    "Both bodies reach growth 9"
+  ],
+  "life": 43,
+  "distinct_from": "Phase-zero reserve loss and visible load require timed growth care, with unrestricted feeding and recharge while closed.",
+  "actions_help": "Actions: add <resource> <1-2> | open <name> | close <name> | wait",
+  "instances": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    516,
+    517
+  ]
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "F1",
+    "type": "danger",
+    "required": true,
+    "statement": "Entering x ends the life.",
+    "quiz": {
+      "question": "What does entering x do?",
+      "options": {
+        "A": "End the life.",
+        "B": "Block the move.",
+        "C": "Advance phase twice.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Collect i before entering h, which spends i and stays open permanently.",
+    "quiz": {
+      "question": "What opens h?",
+      "options": {
+        "A": "Bringing v on the return.",
+        "B": "Entering it while holding i, spending i.",
+        "C": "Waiting for phase zero.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Entering m slides in the same direction until other ground or a wall.",
+    "quiz": {
+      "question": "How does movement change on m?",
+      "options": {
+        "A": "L and R reverse.",
+        "B": "Only the next action reverses.",
+        "C": "It continues in the same direction.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "g admits entry at displayed phase 0, 1 or 2, and every action advances phase modulo 4.",
+    "quiz": {
+      "question": "When can g be entered?",
+      "options": {
+        "A": "At displayed phase 0, 1 or 2.",
+        "B": "Only when the phase after the action will be zero.",
+        "C": "At phase 2 or 3.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Collect v and w and return to e holding both.",
+    "quiz": {
+      "question": "What must reach e?",
+      "options": {
+        "A": "Either one of v or w.",
+        "B": "Both v and w.",
+        "C": "i, v and w together.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  }
+]

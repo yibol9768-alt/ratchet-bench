@@ -1,0 +1,1 @@
+Keep vemu at 1. The kolu states off/dim/bright/blink mean fobo 0/1/2/3. Before each press, match fobo to kolu. Press tots, mogi, ligb, then tokr to light all marks. After each, wait three moves without changing fobo. Press tebe after ligb and before tokr or everything stops.

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Play · RATCHET</title>
+<meta name="description" content="Play a RATCHET world in your browser: the same screens and rules the models saw. Hand over through a 300-character note.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
+</head><body>
+<main>
+  <h1><span class="amber">$</span> ratchet play <span id="wtitle" class="cyan"></span></h1>
+  <p class="dim" style="font-size:13.5px">You see exactly what the models saw: a text screen and a list of actions. Nobody tells you what the lamps mean,
+    what earns a mark, or what ends your life. Eight lives; each starts from a different situation, so only the rules carry over.</p>
+  <div class="play">
+    <aside>
+      <div class="seg" id="mode" style="margin-bottom:10px"><button data-v="relay" class="on">relay</button><button data-v="memory">memory</button></div>
+      <div class="wlist" id="wlist"></div>
+      <p class="faint" style="font-size:12px;margin-top:6px">number = lives the strongest model needed alone (9 = never)</p>
+    </aside>
+    <section>
+      <div class="term">
+        <div class="bar"><i></i><i></i><i></i><span class="t" id="tbar">booting…</span></div>
+        <pre id="screen" class="screen-scroll"><span class="loading" id="boot">loading</span></pre>
+        <div class="cmdline"><span>›</span><input id="cmd" placeholder="type an action, e.g. press dimn   (tab completes, ↑ history)" autocomplete="off" spellcheck="false" disabled></div>
+      </div>
+      <div class="actions" id="chips"></div>
+    </section>
+    <aside>
+      <section class="panel" style="margin-top:0"><span class="tag">life <span id="lifeno">1</span>/8</span>
+        <div id="notein" class="note" hidden></div>
+        <div id="writer" hidden>
+          <p style="margin:0 0 6px">Your life is over. Write a note for the next player <span class="dim">(they meet a different situation and see only this)</span>:</p>
+          <textarea class="note-in" id="notetxt" maxlength="600" placeholder="what you learned about the rules…"></textarea>
+          <div class="counter" id="count">0 / 300</div>
+          <button class="btn primary" id="pass" style="margin-top:8px">pass the note ▸</button>
+        </div>
+        <button class="btn primary" id="next" hidden style="margin-top:8px">next life ▸</button>
+        <div class="lifelog" id="log" style="margin-top:10px"></div>
+      </section>
+      <section class="panel"><span class="tag">this world</span>
+        <div id="winfo" class="dim" style="font-size:13px"></div>
+        <p style="margin:10px 0 0"><button class="btn" id="reveal">reveal the designer's note</button></p>
+        <div class="note spoiler" id="oracle" hidden style="margin-top:8px"></div>
+        <p style="margin:10px 0 0;display:flex;gap:6px;flex-wrap:wrap"><button class="btn" id="restart">restart</button><button class="btn" id="export">export record</button><button class="btn" id="share">share link</button></p>
+      </section>
+    </aside>
+  </div>
+</main>
+<script type="module" src="assets/js/pages/play.js"></script>
+</body></html>

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "F1",
+    "type": "goal",
+    "required": true,
+    "statement": "Both b values must reach 9.",
+    "quiz": {
+      "question": "When is care finished?",
+      "options": {
+        "A": "When both b values reach 9.",
+        "B": "When either b reaches 9.",
+        "C": "When both a values reach 9.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Adding varg moves its quantity of a from gifk to sudo, and lizg reverses the transfer.",
+    "quiz": {
+      "question": "How is sudo a lowered?",
+      "options": {
+        "A": "Add varg.",
+        "B": "Add lizg to transfer that quantity to gifk.",
+        "C": "Wait for natural drain.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Bring the lower-b body to a=3 and wait for phase 0 to gain 1 b.",
+    "quiz": {
+      "question": "Which body should be prepared for the next growth beat?",
+      "options": {
+        "A": "The higher-b body, at a=6.",
+        "B": "Both bodies at a=9.",
+        "C": "The lower-b body, at a=3.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "Growth cannot lead the other b by more than 1.",
+    "quiz": {
+      "question": "Why must care alternate?",
+      "options": {
+        "A": "A body cannot grow more than 1 b ahead of the other.",
+        "B": "Each resource is usable only once.",
+        "C": "Phase 1 removes all b.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Keep a between 1 and 9.",
+    "quiz": {
+      "question": "Which a values must be avoided?",
+      "options": {
+        "A": "Only values above 9.",
+        "B": "Values below 1 or above 9.",
+        "C": "Only values below 1.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  }
+]

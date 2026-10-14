@@ -1,0 +1,1 @@
+The kitm and kosg states off/dim/bright/blink mean rapl and fogn 0/1/2/3. Match both dials before each budo. Press dimn to restart the timer, wait once, then press budo. If three moves pass after dimn without a matching budo, everything stops. Four matching budo presses light all marks.

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The konr and gabn states off, dim, bright and blink mean bavg and zeli positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Before every bezf press, set bavg from konr and then zeli from gabn.",
+    "quiz": {
+      "question": "In what order should the dials be set before bezf?",
+      "options": {
+        "A": "zeli first, then bavg.",
+        "B": "bavg from konr, then zeli from gabn.",
+        "C": "Set only bavg.",
+        "D": "Set both once at the start.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Press fols before each bezf operation.",
+    "quiz": {
+      "question": "When is fols needed?",
+      "options": {
+        "A": "Only once at startup.",
+        "B": "After all four operations.",
+        "C": "Before every bezf operation.",
+        "D": "Only when both lamps are off.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "An accepted bezf consumes the preceding fols press.",
+    "quiz": {
+      "question": "Can one fols press supply two accepted bezf operations?",
+      "options": {
+        "A": "Yes, always.",
+        "B": "Yes, if the dials do not change.",
+        "C": "Yes, if the lamps are bright.",
+        "D": "No; each accepted operation consumes it.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Pressing bezf with fewer than 2 intervening moves stops everything.",
+    "quiz": {
+      "question": "What must separate two bezf presses?",
+      "options": {
+        "A": "At least 2 moves.",
+        "B": "No moves.",
+        "C": "One move.",
+        "D": "The dials may be left unchanged instead.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching bezf operations light all marks.",
+    "quiz": {
+      "question": "How many matching bezf operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]
