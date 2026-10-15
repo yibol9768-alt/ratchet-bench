@@ -22,7 +22,7 @@ function draw() {
   qs("#cards").innerHTML = ws.map(w => {
     const ms = Object.entries(w.models).filter(([m]) => M === "all" || m === M);
     return `<div class="card" data-w="${w.id}"><span class="th">${w.theme_name}${w.split === "derived" ? " · derived" : ""}</span><span class="id">${w.id}</span>
-      <div class="mech">${w.mechanics.join(" · ")}${w.parent ? `<br><span class="cyan">↳ wave ${w.wave} · from ${w.parent}: ${w.variant}${Array.isArray(w.explain) ? ` [${w.explain.join(", ")}]` : ""}</span>` : ""}</div>
+      <div class="mech">${w.mechanics.join(" · ")}${w.parent ? `<br><span class="cyan">↳ wave ${w.wave} · from ${w.parent}: ${w.variant}${Array.isArray(w.explain) ? ` [${w.explain.join(", ")}]` : ""}</span>` : ""}${w.excluded ? `<br><span class="bad">excluded from analysis: ${w.excluded}</span>` : ""}</div>
       ${ms.map(([m, v]) => { const L = v.memory - v.relay; return `<div class="lossrow"><span>${short(m)}</span><span class="lb"><b style="width:${Math.max(0, Math.min(100, L / 4 * 100))}%"></b></span><span class="num">${fmt.n(L)}</span></div>`; }).join("") || '<div class="faint" style="font-size:12px">no model runs yet</div>'}
     </div>`;
   }).join("");

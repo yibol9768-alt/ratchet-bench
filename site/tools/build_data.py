@@ -120,7 +120,7 @@ def seq(m, w, v):
         return r[:3] if r else None
     return load(f"runs/logs/gpt/{m}/{w}-{v}.txt") or (load(f"runs/logs/sol/{w}-{v}.txt") if "sol" in m else None)
 # derived worlds (waves 3-4) keep their logs in runs/logs/wave3/, one file-name prefix per model
-WAVE_PREFIX = {"gpt-6.1-sol": "", "gpt-6-astra": "astra-", DS: "ds-", "gpt-6-luna": "luna6-"}
+WAVE_PREFIX = {"gpt-6.1-sol": "", "gpt-6-astra": "astra-", DS: "ds-", "gpt-6-luna": "luna6-", "gpt-5.6-terra": "terra-"}
 def seq_derived(m, w, v):
     if m not in WAVE_PREFIX: return None
     r = load(f"runs/logs/wave3/{WAVE_PREFIX[m]}{w}-{v}.txt"); return r[:3] if r else None
@@ -146,9 +146,12 @@ print("worlds", len(worlds), "core", sum(x["split"] == "core" for x in worlds))
 
 # ---- explanation experiments (waves 3-4): parent -> derived handoff loss per model ------------------------------------------
 byid = {x["id"]: x for x in worlds}
+# derived worlds that failed a pre-registered model check (docs/WAVE4-SPEC.md §3.2) stay playable but are left out of the summary
+EXCLUDED = {"T6-022": "solved without a note in 3 of 10 DeepSeek lives (limit 2)"}
+for x in worlds: x["excluded"] = EXCLUDED.get(x["id"])
 explain = []
 for x in worlds:
-    if not (x["variant"] or "").startswith("explain"): continue
+    if not (x["variant"] or "").startswith("explain") or x["excluded"]: continue
     p = byid.get(x["parent"])
     for m, v in x["models"].items():
         pv = p and p["models"].get(m)
