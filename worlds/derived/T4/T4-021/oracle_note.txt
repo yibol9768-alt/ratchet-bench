@@ -1,0 +1,1 @@
+Run nevb 1. Each row shows current X and snapshot Y. Where X differs from Y, run dalu with the row and @ to restore X from Y. An epoch other than @ ends life in mode 1. When every X equals Y, run nevb 0 then kalb.

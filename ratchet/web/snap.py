@@ -1,8 +1,7 @@
 """Rasterize the observation-only browser renderer with a persistent Chromium page.
 
-Use the browser QA Python when Playwright is not installed in your interpreter:
-  python -m ratchet.web.snap   # with Playwright installed: \
-      worlds/T2/T2-003 --instance 0 --steps 3 --out docs/web-screens/model-view/T2
+With Playwright and Chromium installed:
+  python -m ratchet.web.snap worlds/core/T2/T2-003 --instance 0 --steps 3 --out screenshots
 
 No model API or engine internals are used by Snapper. The CLI uses world.solve
 only to choose the requested demonstration actions.
@@ -12,8 +11,6 @@ from pathlib import Path
 import time
 
 RENDERER = Path(__file__).parent / "static" / "render" / "renderer.js"
-import os, sys
-QA_PYTHON = os.environ.get("RATCHET_QA_PYTHON", sys.executable)  # a Python with Playwright installed
 
 
 class Snapper:
@@ -27,8 +24,7 @@ class Snapper:
             from playwright.sync_api import sync_playwright
         except ImportError as exc:
             raise RuntimeError(
-                "Snapper requires Playwright and Chromium. Use " + QA_PYTHON +
-                " -m ratchet.web.snap (plain python3 has no Playwright)."
+                "Snapper requires the image extra and a locally installed Playwright Chromium browser."
             ) from exc
         self._pw = sync_playwright().start()
         self._browser = None

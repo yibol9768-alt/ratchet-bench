@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "rimk must stay at 1 before every operation.",
+    "quiz": {
+      "question": "What position must rimk have before an operation?",
+      "options": {
+        "A": "1.",
+        "B": "0.",
+        "C": "Either 0 or 1.",
+        "D": "It must alternate.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The rigv states off, dim, bright and blink mean toge positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What toge position does rigv bright indicate?",
+      "options": {
+        "A": "0.",
+        "B": "2.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Match toge to the current rigv reading before each of the four operations.",
+    "quiz": {
+      "question": "When must toge be matched to rigv?",
+      "options": {
+        "A": "Only at startup.",
+        "B": "Only before dild.",
+        "C": "Before every operation.",
+        "D": "Only while zavd blinks.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Press vedr, tapb, sagt and dild in that order to light all marks.",
+    "quiz": {
+      "question": "Which operation order lights all marks?",
+      "options": {
+        "A": "dild, sagt, tapb, vedr.",
+        "B": "Any order.",
+        "C": "Press vedr four times.",
+        "D": "vedr, tapb, sagt, dild.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "quantity",
+    "required": true,
+    "statement": "Each operation needs three further moves with toge unchanged before it completes.",
+    "quiz": {
+      "question": "What should follow each operation press?",
+      "options": {
+        "A": "Three moves with toge unchanged.",
+        "B": "Immediately re-match toge.",
+        "C": "One wait only.",
+        "D": "Change toge away and back.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Press bezn after sagt and before dild because the fourth operation without relief stops everything.",
+    "quiz": {
+      "question": "When must bezn be pressed?",
+      "options": {
+        "A": "After dild.",
+        "B": "After sagt and before dild.",
+        "C": "Only before vedr.",
+        "D": "It is unnecessary.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

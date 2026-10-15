@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "russ initializes the session.",
+    "quiz": {
+      "question": "What runs first?",
+      "options": {
+        "A": "vamb",
+        "B": "mokv",
+        "C": "russ",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "goal",
+    "required": true,
+    "statement": "Move all rows with X equal to @ to their Y group and retain other rows.",
+    "quiz": {
+      "question": "Which rows move?",
+      "options": {
+        "A": "All rows",
+        "B": "Every row with X equal to @",
+        "C": "Every row with Y equal to @",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "mokv takes a row name followed by its destination group.",
+    "quiz": {
+      "question": "What follows the row name?",
+      "options": {
+        "A": "Its Y destination",
+        "B": "Its current X",
+        "C": "The summary @",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "danger",
+    "required": true,
+    "statement": "After initialization, a destination other than that row's Y ends life.",
+    "quiz": {
+      "question": "Which destination ends life?",
+      "options": {
+        "A": "The row's Y",
+        "B": "The current summary @ in every case",
+        "C": "A group different from Y",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "mechanism",
+    "required": false,
+    "statement": "mokv stages a group move without changing the committed X.",
+    "quiz": {
+      "question": "What happens to X before application?",
+      "options": {
+        "A": "The row disappears",
+        "B": "It stays unchanged",
+        "C": "It immediately becomes Y",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "vamb applies all staged group moves and finishes the exact routing.",
+    "quiz": {
+      "question": "What follows staging all matches?",
+      "options": {
+        "A": "vamb",
+        "B": "russ",
+        "C": "mokv",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

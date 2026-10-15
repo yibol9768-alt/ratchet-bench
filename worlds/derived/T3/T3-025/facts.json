@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Heating veds irreversibly makes gedz.",
+    "quiz": {
+      "question": "How is gedz made?",
+      "options": {
+        "A": "Heat veds.",
+        "B": "Cool veds.",
+        "C": "Combine veds with bitl.",
+        "D": "Drop veds.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "gedz must be hot to make niza, and all gedz must be used before niza can make vogu.",
+    "quiz": {
+      "question": "When can you make vogu?",
+      "options": {
+        "A": "While any gedz remains.",
+        "B": "After using all hot gedz to make niza.",
+        "C": "After cooling all gedz.",
+        "D": "Before making niza.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine gedz with bitl for niza, niza with bitl for vogu, vogu with bitl for gadm, and gadm with bitl for sidd.",
+    "quiz": {
+      "question": "How do later intermediates reach sidd?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 8 sidd lights all marks.",
+    "quiz": {
+      "question": "How many sidd must you make?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Ten.",
+        "D": "Eight.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 8 sidd impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Keep it for the listed recipes.",
+        "B": "Drop a unit before every reaction.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

@@ -1,0 +1,1 @@
+Set beml to 1. For goff and tagr, off, dim, bright and blink mean 0, 1, 2 and 3. Set loml one step at a time through 0,1,2,3,0 until it matches goff; jumps end life. Set tils from tagr, press lafg and then rabd. Repeat four times using new lamps. Leave two actions between tonos or life ends.

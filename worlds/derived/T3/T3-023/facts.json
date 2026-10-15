@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "quantity",
+    "required": true,
+    "statement": "P and I remain in recipes but must have a charge, which is consumed.",
+    "quiz": {
+      "question": "Which partner should be selected?",
+      "options": {
+        "A": "One with a positive charge.",
+        "B": "One with zero charges.",
+        "C": "Either, even if both have no charge.",
+        "D": "Only a cold one.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "quantity",
+    "required": true,
+    "statement": "Two Y react with one charged partner to produce two V.",
+    "quiz": {
+      "question": "How many Y are consumed per final reaction?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Three.",
+        "D": "Eight.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine X, G, U or R with a charged partner to obtain G, U, R or Y, respectively.",
+    "quiz": {
+      "question": "How do later intermediates reach V?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 8 V lights all marks.",
+    "quiz": {
+      "question": "How many V must you make?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Ten.",
+        "D": "Eight.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 8 V impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Keep it for the listed recipes.",
+        "B": "Drop a unit before every reaction.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Combining any two P or I partners consumes them without products and ends the life if too little processing supply remains.",
+    "quiz": {
+      "question": "What happens when two P or I partners are combined?",
+      "options": {
+        "A": "Their charges are added to one retained partner.",
+        "B": "Nothing happens.",
+        "C": "Both are consumed, possibly ending the life.",
+        "D": "Two final products appear.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  }
+]

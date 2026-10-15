@@ -1,0 +1,152 @@
+{
+  "id": "T6-022",
+  "version": 1,
+  "theme": "T6",
+  "mechanics": [
+    "ordered_gifts",
+    "asymmetric_preferences",
+    "witness",
+    "mutual_exclusion"
+  ],
+  "life": 16,
+  "distinct_from": "Derived from T6-006: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+  "skin": {
+    "c0": "bitz",
+    "c1": "bekf",
+    "c2": "zobl",
+    "c3": "folb",
+    "i0": "rusn",
+    "i1": "lepd",
+    "i2": "moni",
+    "i3": "duzd",
+    "i4": "rebm",
+    "i5": "fimi"
+  },
+  "params": {
+    "scenario": "custom",
+    "skin_seed": 6006,
+    "initial": {
+      "player": {},
+      "stock": {
+        "c0": {
+          "i5": 1
+        },
+        "c3": {
+          "i4": 2
+        }
+      }
+    },
+    "allocation": {
+      "total": 8,
+      "items": [
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "source": "c0",
+      "recipient": "c2",
+      "input": "i0",
+      "currency": {},
+      "mode": "player"
+    },
+    "recipes": {},
+    "final": {
+      "character": "c0",
+      "item": "i5",
+      "recipient": "c2"
+    },
+    "mechanic_params": {
+      "ordered_gifts": {
+        "c2": {
+          "items": [
+            "i1",
+            "i2",
+            "i3"
+          ]
+        }
+      },
+      "asymmetric_preferences": {
+        "c2": {
+          "gifts": [
+            "i1",
+            "i2",
+            "i3"
+          ]
+        }
+      },
+      "witness": {
+        "c2": {
+          "character": "c1"
+        }
+      },
+      "mutual_exclusion": {
+        "c3": [
+          "c2"
+        ]
+      }
+    },
+    "prepare": [
+      [
+        "greet",
+        "c1"
+      ]
+    ],
+    "finish": [],
+    "stages": [
+      {
+        "kind": "greeted",
+        "character": "c1"
+      },
+      {
+        "kind": "paid_any",
+        "character": "c2"
+      },
+      {
+        "kind": "paid_half",
+        "character": "c2"
+      },
+      {
+        "kind": "full",
+        "character": "c2"
+      }
+    ],
+    "asks": {
+      "c3": [
+        "i4"
+      ]
+    },
+    "essential": [
+      "c2"
+    ],
+    "explain": true
+  },
+  "instances": [
+    6900,
+    6901,
+    6902,
+    6903,
+    6904,
+    6905,
+    6906,
+    6908,
+    6910,
+    6912,
+    6913,
+    6914,
+    6915,
+    6917,
+    6920,
+    6922
+  ],
+  "actions_help": "Actions: greet <name> | give <name> <item> | ask <name> <item> | swap <name> <item> <item> | wait",
+  "milestones": [
+    "Greet the recipient's witness",
+    "Deliver a first ordered gift",
+    "Deliver half the panel total",
+    "Complete all columns in order",
+    "Receive the final item"
+  ],
+  "parent": "T6-006",
+  "wave": 4,
+  "wave3": "explain"
+}

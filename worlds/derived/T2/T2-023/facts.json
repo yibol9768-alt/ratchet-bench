@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "danger",
+    "required": true,
+    "statement": "Pressing nuzi or tafa while sufm is 0 stops everything.",
+    "quiz": {
+      "question": "What must be checked before pressing either bank?",
+      "options": {
+        "A": "sufm must be 1.",
+        "B": "sufm must be 0.",
+        "C": "Both dials must be 0.",
+        "D": "Both lamps must be bright.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The mibo and vigd states off, dim, bright and blink mean tebb and kolg positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "0.",
+        "B": "2.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Match both dials to their lamps and press vezo before each operation.",
+    "quiz": {
+      "question": "How is each bank operation prepared?",
+      "options": {
+        "A": "Reuse the startup sample.",
+        "B": "Press vezo before adjusting the dials.",
+        "C": "Match both dials and press vezo.",
+        "D": "Only adjust tebb.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "Alternate nuzi and tafa operations, starting with nuzi.",
+    "quiz": {
+      "question": "Which bank follows the first nuzi operation?",
+      "options": {
+        "A": "nuzi again.",
+        "B": "Either bank.",
+        "C": "Only vezo.",
+        "D": "tafa.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "quantity",
+    "required": true,
+    "statement": "Wait once after each operation without changing either dial.",
+    "quiz": {
+      "question": "What should follow each bank press?",
+      "options": {
+        "A": "One wait.",
+        "B": "Immediately change both dials.",
+        "C": "Press the same bank again.",
+        "D": "Three waits.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four alternating prepared operations light all marks.",
+    "quiz": {
+      "question": "How many prepared alternating operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Two.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

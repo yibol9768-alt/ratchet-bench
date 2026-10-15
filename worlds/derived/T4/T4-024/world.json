@@ -1,0 +1,76 @@
+{
+  "id": "T4-024",
+  "theme": "T4",
+  "version": 1,
+  "mechanics": [
+    "initialization",
+    "relational_join",
+    "reference_integrity",
+    "materialized_view"
+  ],
+  "life": 13,
+  "actions_help": "Actions: verr | bofg <a> <b> | gaml; r: listed row; a: [ row; b: ] row",
+  "milestones": [
+    "Initialize session",
+    "First record operation",
+    "Half the record operations",
+    "All required record operations",
+    "Finalize the resulting store or output"
+  ],
+  "skin": {
+    "init": "verr",
+    "bind": "bofg",
+    "finish": "gaml",
+    "records": [
+      "kidv",
+      "fene",
+      "nomd",
+      "binl",
+      "kari",
+      "sole",
+      "marn",
+      "bibv",
+      "kakv",
+      "zapo",
+      "vulz",
+      "bant"
+    ]
+  },
+  "params": {
+    "task": "join",
+    "commands": [
+      "init",
+      "bind",
+      "finish"
+    ],
+    "modes": [
+      0,
+      1
+    ],
+    "edit_mode": 1,
+    "finish_mode": 0,
+    "explain": true
+  },
+  "instances": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016
+  ],
+  "distinct_from": "Derived from T4-007: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+  "parent": "T4-007",
+  "wave": 4,
+  "wave3": "explain"
+}

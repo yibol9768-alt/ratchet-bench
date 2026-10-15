@@ -1,0 +1,99 @@
+{
+  "id": "T4-022",
+  "theme": "T4",
+  "mechanics": [
+    "argument_order",
+    "destructive_command",
+    "mode_switch",
+    "state_dependency",
+    "units"
+  ],
+  "life": 24,
+  "actions_help": "Actions: segb <0|1> | fedt <a> <r> | pobg <r> | tazs | fomd <r|*>; a: integer 0..90; r: listed row name",
+  "milestones": [
+    "Enter editing mode",
+    "Stage one value",
+    "Certify one selected row",
+    "Certify all selected rows",
+    "Return to mode zero and finish the exact set"
+  ],
+  "skin": {
+    "mode": "segb",
+    "write": "fedt",
+    "seal": "pobg",
+    "finish": "tazs",
+    "cut": "fomd",
+    "records": [
+      "gope",
+      "keni",
+      "beta",
+      "gufi",
+      "nimf",
+      "resb",
+      "ludz",
+      "migr",
+      "bask",
+      "mezv",
+      "susi",
+      "pidl"
+    ]
+  },
+  "params": {
+    "task": "revise",
+    "commands": [
+      "mode",
+      "write",
+      "seal",
+      "finish",
+      "cut"
+    ],
+    "selected_count": 6,
+    "tag_count": 3,
+    "code_radix": 10,
+    "unit_scale": 10,
+    "max_input": 90,
+    "max_value": 9,
+    "modes": [
+      0,
+      1
+    ],
+    "initial_mode": 0,
+    "edit_mode": 1,
+    "finish_mode": 0,
+    "mode_commands": [
+      "write",
+      "seal"
+    ],
+    "literal_pair": true,
+    "connect_on": [
+      "mode",
+      "write",
+      "seal",
+      "finish"
+    ],
+    "explain": true
+  },
+  "instances": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516
+  ],
+  "version": 3,
+  "distinct_from": "Derived from T4-002: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+  "parent": "T4-002",
+  "wave": 4,
+  "wave3": "explain"
+}

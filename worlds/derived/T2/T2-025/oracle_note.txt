@@ -1,0 +1,1 @@
+dusk off/dim/bright/blink means kibb 0/1/2/3. Before each ring, match kibb to dusk and press mung once. Each mung adds one charge; each matching ring spends one. A third unspent charge stops everything. Four matching ring presses light all marks. Fewer than two moves between ring attempts end life.

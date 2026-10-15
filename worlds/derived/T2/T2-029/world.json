@@ -1,0 +1,217 @@
+{
+  "id": "T2-029",
+  "theme": "T2",
+  "version": 1,
+  "distinct_from": "Derived from T2-002: A fifth lavp press overloads the stored amount and ends life.",
+  "mechanics": [
+    "bistable",
+    "coupling",
+    "cooldown",
+    "combination_condition",
+    "limited_use",
+    "overload"
+  ],
+  "life": 26,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "fedu matches tald.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "mode": "lavp",
+    "a": "maga",
+    "b": "muna",
+    "run": "zaru",
+    "enable": "perl",
+    "aux": "gurv",
+    "la": "tonv",
+    "lb": "poko",
+    "want": "letp",
+    "lm": "zulr",
+    "lp": "zevt",
+    "lc": "bifm"
+  },
+  "params": {
+    "controls": {
+      "mode": {
+        "kind": "press"
+      },
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "b": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "run": {
+        "kind": "press"
+      },
+      "enable": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "aux": {
+        "kind": "binary",
+        "initial": 0
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a",
+        "b"
+      ],
+      "first_mark": [
+        [
+          "control",
+          "a",
+          "target"
+        ]
+      ],
+      "style": "combination",
+      "channel_targets": {
+        "mode": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "exclude_link": {
+        "b": {
+          "source": "a",
+          "offset": 1
+        }
+      }
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lb": {
+        "kind": "target",
+        "control": "b"
+      },
+      "want": {
+        "kind": "target_channel",
+        "channel": "mode"
+      },
+      "lm": {
+        "kind": "channel",
+        "channel": "mode"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "lc": {
+        "kind": "cooldown"
+      }
+    },
+    "mechanisms": {
+      "bistable": {
+        "trigger": [
+          "press",
+          "mode"
+        ],
+        "channel": "mode"
+      },
+      "coupling": {
+        "trigger": [
+          "set",
+          "a"
+        ],
+        "source": "a",
+        "target": "b",
+        "offset": 1,
+        "modulus": 4
+      },
+      "cooldown": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "steps": 3
+      },
+      "combination_condition": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "conditions": [
+          [
+            "control",
+            "a",
+            "target"
+          ],
+          [
+            "control",
+            "b",
+            "target"
+          ],
+          [
+            "channel",
+            "mode",
+            "target"
+          ]
+        ]
+      },
+      "limited_use": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "count": 4
+      },
+      "overload": {
+        "triggers": [
+          [
+            "press",
+            "mode"
+          ]
+        ],
+        "scalar": "load",
+        "amount": 1,
+        "limit": 4
+      }
+    }
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "parent": "T2-002",
+  "wave3": "harder",
+  "added_mechanism": "overload"
+}

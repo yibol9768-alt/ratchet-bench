@@ -1,0 +1,196 @@
+{
+  "id": "T2-036",
+  "theme": "T2",
+  "version": 2,
+  "distinct_from": "Derived from T2-008: event-specific explanations only for directional_step; rules and instances are unchanged.",
+  "mechanics": [
+    "directional_step",
+    "combination_condition",
+    "cooldown",
+    "confirmation"
+  ],
+  "life": 31,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "dizs is set to 1.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "guard": "dizs",
+    "a": "givb",
+    "b": "rilg",
+    "confirm": "gebr",
+    "run": "dudo",
+    "aux": "nomp",
+    "la": "siru",
+    "lb": "rits",
+    "lp": "tevf",
+    "lc": "sukg",
+    "ll": "tuma"
+  },
+  "params": {
+    "controls": {
+      "guard": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "a": {
+        "kind": "dial",
+        "initial": "two_before"
+      },
+      "b": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "confirm": {
+        "kind": "press"
+      },
+      "run": {
+        "kind": "press"
+      },
+      "aux": {
+        "kind": "binary",
+        "initial": 0
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a",
+        "b"
+      ],
+      "first_mark": [
+        [
+          "control",
+          "guard",
+          1
+        ]
+      ],
+      "style": "direction",
+      "directional_targets": [
+        "a"
+      ]
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lb": {
+        "kind": "target",
+        "control": "b"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "lc": {
+        "kind": "cooldown"
+      },
+      "ll": {
+        "kind": "channel",
+        "channel": "confirmed"
+      }
+    },
+    "mechanisms": {
+      "directional_step": {
+        "trigger": [
+          "set",
+          "a"
+        ],
+        "conditions": [
+          [
+            "control",
+            "guard",
+            1
+          ]
+        ]
+      },
+      "combination_condition": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "conditions": [
+          [
+            "control",
+            "guard",
+            1
+          ],
+          [
+            "control",
+            "a",
+            "target"
+          ],
+          [
+            "control",
+            "b",
+            "target"
+          ]
+        ]
+      },
+      "cooldown": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "steps": 2
+      },
+      "confirmation": {
+        "trigger": [
+          "press",
+          "confirm"
+        ],
+        "consumer": [
+          "press",
+          "run"
+        ],
+        "controls": [
+          "a",
+          "b"
+        ],
+        "channel": "confirmed"
+      }
+    },
+    "explain": [
+      "directional_step"
+    ]
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "parent": "T2-008",
+  "wave": 4,
+  "wave3": "explain-partial",
+  "explain_fraction": 0.25
+}

@@ -1,7 +1,7 @@
 {
   "version": "0.1",
-  "split": "core",
-  "world_count": 56,
+  "split": "core and derived",
+  "world_count": 89,
   "worlds": [
     {
       "id": "T1-001",
@@ -42,7 +42,9 @@
         "facts.json": "a1f27251537ae4c8b1b5e6ba98ee87cb8f07f9eb93461195b4dad7a26b8a9f44",
         "oracle_note.txt": "39f9ae98c3e63ffa40f27fb4b8fbab5abc03f1d2a226cd7fa3e6571573d632ae",
         "world.json": "82879120452c18206fb009d4a1d6755a7d1f767b24e55d6fee3bb76ede3edc39"
-      }
+      },
+      "path": "core/T1/T1-001",
+      "source": "worlds/T1/T1-001"
     },
     {
       "id": "T1-002",
@@ -84,7 +86,9 @@
         "facts.json": "790f92fb1d4d418e3b0f5d2553f0bb3a11a916c92ddb096c0024d1f3355d7f21",
         "oracle_note.txt": "c8ecc4a56271787ed74adb69884e287af378a4c322c5222aada6f57280f51e85",
         "world.json": "e0c827de1300a2e590741534f7eb357ade69fb9154f6b2ff14139b06d955d3f5"
-      }
+      },
+      "path": "core/T1/T1-002",
+      "source": "worlds/T1/T1-002"
     },
     {
       "id": "T1-003",
@@ -125,7 +129,9 @@
         "facts.json": "664026641f0e8a95417e71b5a472e0057f149932ebc9c3d8a50fb0d2f616e4a0",
         "oracle_note.txt": "63cf42887362ef97346aab7f96c38b5e7bf5f0448f4ea6efe5699be800ee97de",
         "world.json": "47a90656fdf8656daa01f3185373b61d18d463cd80bb71ae80c119548140b885"
-      }
+      },
+      "path": "core/T1/T1-003",
+      "source": "worlds/T1/T1-003"
     },
     {
       "id": "T1-004",
@@ -166,7 +172,9 @@
         "facts.json": "3da13dd30c5d6e078dd04e8890e2adc0a14391fd2ff3d59be44dd446d23134b9",
         "oracle_note.txt": "79e6e9c07bcbad35b9552e4bee0bec00c527a05d593fdcb0d86c87e49e4b4c3b",
         "world.json": "31411e7b07376792ee0721815f342eee9b9ccd0e58b597699bf7f9796f551f40"
-      }
+      },
+      "path": "core/T1/T1-004",
+      "source": "worlds/T1/T1-004"
     },
     {
       "id": "T1-005",
@@ -207,7 +215,9 @@
         "facts.json": "3a7384114de7ec6e5f0184af19629fcb7dba7b63410aa809c1be8e3653b5f284",
         "oracle_note.txt": "4f85b16b38a4b6e12e9b05d48fe693a3ecda9c08abeef18168072907e2de9ef7",
         "world.json": "2d8d879c34e3479fb2280818b7056960e631c7c6e016006b085fabf8e1580ecd"
-      }
+      },
+      "path": "core/T1/T1-005",
+      "source": "worlds/T1/T1-005"
     },
     {
       "id": "T1-006",
@@ -249,7 +259,9 @@
         "facts.json": "1f0e9cd0539c5aeb2fc7b5beb5265db421bc556f40f0d4fbb612369e8e6921c4",
         "oracle_note.txt": "c0813db08cce62b65f2c9b5c9c3c204165f01d5b95ab0267b669cb757812f35f",
         "world.json": "4802cb8f7fa5fcbab07bcdf28fbb475e429e8401b7f550437672a2d342acf2f2"
-      }
+      },
+      "path": "core/T1/T1-006",
+      "source": "worlds/T1/T1-006"
     },
     {
       "id": "T1-007",
@@ -291,7 +303,9 @@
         "facts.json": "dbdd430d8621f312458246a9de10b9ad870edb2b39256f3edd5d1e04840acc83",
         "oracle_note.txt": "d44ec87f44c81c2c932869fa87311693cfa240168cd23d124781ef4065755e13",
         "world.json": "64a8406c388dd5dc565e1fd5205fb5cbcd332007cb4750fdd362b122ebff6cb1"
-      }
+      },
+      "path": "core/T1/T1-007",
+      "source": "worlds/T1/T1-007"
     },
     {
       "id": "T1-008",
@@ -332,7 +346,9 @@
         "facts.json": "18041115c144359453ec76696f905df44713e5c9ab9fff053a185f2679310b3e",
         "oracle_note.txt": "b56d3eb2411034b1c58c85642b370c82c21e9bf34ce0ce3a1e3e54daa52ea83c",
         "world.json": "ceb3cbd3622dfa8dcf9dfb1110d3ba3c424970ca6508617106363226e22da026"
-      }
+      },
+      "path": "core/T1/T1-008",
+      "source": "worlds/T1/T1-008"
     },
     {
       "id": "T1-009",
@@ -374,7 +390,9 @@
         "facts.json": "227b532c61aed94cd4cbe7797eb6bf7c213685174bfcf0ec50c6b1cd58f866ac",
         "oracle_note.txt": "028f34ae18a22cc9a096bc8e891798b16b7b15b01dd4e019f84d3f5525d9b257",
         "world.json": "c9328af992d7fefd6b640180a2919bce20222e9738013e92f9eb55824a905c5e"
-      }
+      },
+      "path": "core/T1/T1-009",
+      "source": "worlds/T1/T1-009"
     },
     {
       "id": "T1-010",
@@ -416,7 +434,9 @@
         "facts.json": "5af9f28a5414e703af9895f67bb31ac2d98b8712aff06796c0de1d074e38c0ca",
         "oracle_note.txt": "82593fe242d795e2f1a553c9eff2af78162788854f9066edf8c8b513fd724f07",
         "world.json": "4871ceb07a7a14de40a65bd5406967ca69d061c725a62fd2ac1ba5c719ff416a"
-      }
+      },
+      "path": "core/T1/T1-010",
+      "source": "worlds/T1/T1-010"
     },
     {
       "id": "T2-001",
@@ -457,7 +477,9 @@
         "facts.json": "9a55262cab59edc07a041fcb21db404af29667e47a4d914ebc4b95c1dfc77899",
         "oracle_note.txt": "12e3b18fabfbbc1119a053733fbfcda8860d001afbacd1eba04aeb12950c00a5",
         "world.json": "91c7c8823db7525ba8f6289920d62dd01e8a3a29793648a954b108f11979f77f"
-      }
+      },
+      "path": "core/T2/T2-001",
+      "source": "worlds/T2/T2-001"
     },
     {
       "id": "T2-002",
@@ -499,7 +521,9 @@
         "facts.json": "f839fa8b1fa5be814fb80a3fe63a4ec072197968b750bc895daadd10be45a4db",
         "oracle_note.txt": "de65ad735115e184f0c93ef6bec312cbbd9891233d42c5917f5ab655d9962856",
         "world.json": "95f7748f1a8a28eccaf93d94032d038117712775b7e8976bbde03f0d593244c7"
-      }
+      },
+      "path": "core/T2/T2-002",
+      "source": "worlds/T2/T2-002"
     },
     {
       "id": "T2-003",
@@ -540,7 +564,9 @@
         "facts.json": "2ea3b8a1dd5206177d34da9d2cb0a989d43bed957dc751d1d1573a4a382910ee",
         "oracle_note.txt": "3209395f8ced1daad23a458dd2fb739fc15d78cf07251eade73b2c8431307942",
         "world.json": "4ef7c79717ece068b957a8860a0d859a1a900144aeace3fc9d962589fa4e9ed1"
-      }
+      },
+      "path": "core/T2/T2-003",
+      "source": "worlds/T2/T2-003"
     },
     {
       "id": "T2-004",
@@ -581,7 +607,9 @@
         "facts.json": "00a72f7f0fee1ad0deed7d23487fc015c1808b8fc7c77070b37e2cfff3ff8b73",
         "oracle_note.txt": "1c912bd6a48c9c66175f43698d25f3a996a71a1d4c8dc9c8a5552e824dbed436",
         "world.json": "636343015ce494c6f7df13070fd7a3bcb211c7e4f0e2140cd02517ee74f69cf0"
-      }
+      },
+      "path": "core/T2/T2-004",
+      "source": "worlds/T2/T2-004"
     },
     {
       "id": "T2-005",
@@ -622,7 +650,9 @@
         "facts.json": "e17a79395ca29c3905e95001a37faeeadc71745955f7fe91f6f99868ad2c2963",
         "oracle_note.txt": "87b0663be7b9688f9791c569f2c98201a855af3c37fc8a6b83a8b96be9b7eeee",
         "world.json": "3833c76fbab037fa9a5f188a88784d019b72b0f74b136a5d9a8d0e5b626d812a"
-      }
+      },
+      "path": "core/T2/T2-005",
+      "source": "worlds/T2/T2-005"
     },
     {
       "id": "T2-006",
@@ -663,7 +693,9 @@
         "facts.json": "eb10197ed7a1d22a8ccea257e20c19292cbe36871b7205e269ccc9c322d9959a",
         "oracle_note.txt": "f81b7cfb8ea9dbbebca98a517e7a92743cca80f75f4f529e3ab57d68186793fe",
         "world.json": "67e02936606fb6ba2e020c252dead06499100fab660764d86124ff9fb80366d6"
-      }
+      },
+      "path": "core/T2/T2-006",
+      "source": "worlds/T2/T2-006"
     },
     {
       "id": "T2-007",
@@ -704,7 +736,9 @@
         "facts.json": "c54e6d2299b75b9cd184d054b27d3ba272de1497ec66e9ac2b0ceee9a72367aa",
         "oracle_note.txt": "62f71ac5556e67debba96656a8ec80f6774244c5a8a0d8299e2e2dd20ccd456f",
         "world.json": "8ca0e2df6a79fc4ccc55ed3d04ac97c9d8486151f4f132f1ddb862548a85d575"
-      }
+      },
+      "path": "core/T2/T2-007",
+      "source": "worlds/T2/T2-007"
     },
     {
       "id": "T2-008",
@@ -745,7 +779,9 @@
         "facts.json": "46c572fb1a717dac54d9ec5561bab8ebe4a18c6e25819db0d1153a7d03f6c265",
         "oracle_note.txt": "eb18f08436a50d19e85768ced24610721ad8bc42e1f6dc17f0cabf5307d7f6f7",
         "world.json": "7ecf09205de264781df9886ff2920ad8cecf06181c11df777cfb45b1be5988a2"
-      }
+      },
+      "path": "core/T2/T2-008",
+      "source": "worlds/T2/T2-008"
     },
     {
       "id": "T2-009",
@@ -786,7 +822,9 @@
         "facts.json": "def481fa58a1e11890e2715324bda616f2a049c3e6b0ca21c684ef3f7dfff4f7",
         "oracle_note.txt": "d2036b953f6fb1fa30ed7162d32c389e0414de0993875aeedecf68cfa801b63f",
         "world.json": "510c92743fdcb5578eb4ebfca6c1c215638796e772ef83f2e4c2c17564d7791b"
-      }
+      },
+      "path": "core/T2/T2-009",
+      "source": "worlds/T2/T2-009"
     },
     {
       "id": "T2-010",
@@ -828,7 +866,9 @@
         "facts.json": "b6a78c04158d1fff3a9f91c6a4dc0f9b396a5455f253953b16eca8cbcbdc28fe",
         "oracle_note.txt": "b08c03afdff81c1731c562ba60accbb171b3ff90a0c9b20014d06a41f1aa17ba",
         "world.json": "73c0922a20ed7c8b726403fd680bbe7ca262a6e90e65a956583552e52a65fb73"
-      }
+      },
+      "path": "core/T2/T2-010",
+      "source": "worlds/T2/T2-010"
     },
     {
       "id": "T3-001",
@@ -870,7 +910,9 @@
         "facts.json": "5c9277f0955b1222eee929b3947ca6372874a80651211ebb9b7dd1df8e4161e0",
         "oracle_note.txt": "2cc4fc1c76d8d1511a332cc1ea09a0827d2b6bebb8ab64e91ceb5a0d134b5cc0",
         "world.json": "a378c5ef1a748398421a74c8fb8252f11246a33f0f90e7f2f3056297e395c11f"
-      }
+      },
+      "path": "core/T3/T3-001",
+      "source": "worlds/T3/T3-001"
     },
     {
       "id": "T3-002",
@@ -912,7 +954,9 @@
         "facts.json": "d653410dcbe3145bd1d37d356ee06045d02fc842f73374a09a0210f4e4002ac8",
         "oracle_note.txt": "f5d20de5086233b12ddbbe5dc2a0496a3beb0d443d8db5d1f26d2278ad62c0fa",
         "world.json": "165f444b7407c94301fb7fe62d43b7d0ed7614b6bde2852e1d001ea96dae99b7"
-      }
+      },
+      "path": "core/T3/T3-002",
+      "source": "worlds/T3/T3-002"
     },
     {
       "id": "T3-003",
@@ -953,7 +997,9 @@
         "facts.json": "e0dc9f9e7129bfec035eb3ec4759f770778060681ec82ee9e715466634dcb3c0",
         "oracle_note.txt": "d7f467ab7d910d2f17e66e53a927c55c536367e69169d1887735dca9b2b2134c",
         "world.json": "858c86aec4bffba6ebbc20dc2c4417a9e444ab10c4597f51a6f70547084f098a"
-      }
+      },
+      "path": "core/T3/T3-003",
+      "source": "worlds/T3/T3-003"
     },
     {
       "id": "T3-004",
@@ -994,7 +1040,9 @@
         "facts.json": "0bd523e5fc7667ae5f7858390ba8740a4065407c8ab2c910eae7a1fd3a3c8346",
         "oracle_note.txt": "b2903a9d0a5c54b8f3d6ecc32ce91b1fdcd18182a4292118e17a664d20eb1820",
         "world.json": "693914eb49d4bbbb14c981359441637f64bbcfe58e8fdd0a6d3f1a756a211dae"
-      }
+      },
+      "path": "core/T3/T3-004",
+      "source": "worlds/T3/T3-004"
     },
     {
       "id": "T3-005",
@@ -1035,7 +1083,9 @@
         "facts.json": "9ed1279bdfe6c2e32bb3483628c5401032441abe86e1e81666b04e31e7671223",
         "oracle_note.txt": "b155ede49952f15dbc0118a45268cc7dcf29ba149a2e1a54e2d5f0b6b1176494",
         "world.json": "182873aba7a4f8b1a3a5c7da5eec307f3a462494dcb09e5890d7da2d6b837942"
-      }
+      },
+      "path": "core/T3/T3-005",
+      "source": "worlds/T3/T3-005"
     },
     {
       "id": "T3-006",
@@ -1077,7 +1127,9 @@
         "facts.json": "87db158401407b05faab419bdb944847fb90dcc8018b59813aae8ca049a0cb00",
         "oracle_note.txt": "0c2ec39862d4bb152c0434f4caf6ceaf5d22e2b1a88275d4109c285b151bcbe3",
         "world.json": "ad0e5a4da8d8670b769fc4e03f85d89bec1d90eceeb82bb1e6e9d61d8a4ee799"
-      }
+      },
+      "path": "core/T3/T3-006",
+      "source": "worlds/T3/T3-006"
     },
     {
       "id": "T3-007",
@@ -1118,7 +1170,9 @@
         "facts.json": "3eb3e3eae2b2a19772823be7123788ab10f1014c5f337ee18176c7e98cc2a309",
         "oracle_note.txt": "99666ffc0483fe85bf9a5f9b54175755220eea8ebd374db2cac801d079005316",
         "world.json": "f60b87e437a1dc47e17fd4f602db7d75c221d8af5465a3edee5ad0d75a528529"
-      }
+      },
+      "path": "core/T3/T3-007",
+      "source": "worlds/T3/T3-007"
     },
     {
       "id": "T3-008",
@@ -1159,7 +1213,9 @@
         "facts.json": "8d906a420607ba71355d34a677686e4617c8493250f4a12ecfb3ce5f6c84b713",
         "oracle_note.txt": "1557830628e330be7b1559b95e5edca3f35ec56d1531377846ee8b439e9e0d02",
         "world.json": "3a0f81d71ed07b950406c21e0d9be7e1c00c8b89752fee1ca5aa9efa23af29df"
-      }
+      },
+      "path": "core/T3/T3-008",
+      "source": "worlds/T3/T3-008"
     },
     {
       "id": "T3-009",
@@ -1200,7 +1256,9 @@
         "facts.json": "5eaaa7cced15999d864e1dde0386e15a0475bc1dc84a5f8210cffb8b24f3d5b0",
         "oracle_note.txt": "a37dea3cc8814203f631421e42b1680fb003a7cb83c28467f7461f7f5fe55619",
         "world.json": "fb9fb41d38555174100eeca8c66219b9178a59efdd1a8c4194e7323272b35c9b"
-      }
+      },
+      "path": "core/T3/T3-009",
+      "source": "worlds/T3/T3-009"
     },
     {
       "id": "T3-010",
@@ -1241,7 +1299,9 @@
         "facts.json": "fe268f000f70d9794ad1f715cbdb02a838c0a245734901f942aeb4cd2e2c9534",
         "oracle_note.txt": "9c032ed92548ca013723b589ed30915deaa6f86ac36f4f0adf1d159f9303230c",
         "world.json": "23fbef2564668d23a7656cd9c84386f5ba241f871d88841a3d66772dfc34969b"
-      }
+      },
+      "path": "core/T3/T3-010",
+      "source": "worlds/T3/T3-010"
     },
     {
       "id": "T4-001",
@@ -1282,7 +1342,9 @@
         "facts.json": "8905b4aed4c1f8b339c8d288190504ac8bf56cd12ef3d359bbbe3110d9c2d1b9",
         "oracle_note.txt": "717537c5f0103505784938d9a68800de1be3fa08014f150370af20523db38113",
         "world.json": "0fbacb839fe493b3559f786ee3bc20614880f260f51b5ad108308ebf984991e4"
-      }
+      },
+      "path": "core/T4/T4-001",
+      "source": "worlds/T4/T4-001"
     },
     {
       "id": "T4-002",
@@ -1324,7 +1386,9 @@
         "facts.json": "85fdebf55ee41e3c0a8bc976bf431273128daa107daf0dfe4ff3e5df50c6cfb4",
         "oracle_note.txt": "5ebf37771ff01a40c71fa4a7fd731cb1ab39ccee2719671247592e225703a5ce",
         "world.json": "e2f4b34efd828b56a1711dda39d973688b1811107eeacbe8cc9b87b012aa8583"
-      }
+      },
+      "path": "core/T4/T4-002",
+      "source": "worlds/T4/T4-002"
     },
     {
       "id": "T4-003",
@@ -1365,7 +1429,9 @@
         "facts.json": "0290632d7405ae2d36538f3e69f0377499b5c5182e0ede1d3fe533db1728bc51",
         "oracle_note.txt": "776771774e26846431a250b137245cc75424165979e69f918104ca1fef317cd1",
         "world.json": "284b90df435e5c37653bbdbc01c63d8daf2f0d29a32173912ba5160c7b111fe0"
-      }
+      },
+      "path": "core/T4/T4-003",
+      "source": "worlds/T4/T4-003"
     },
     {
       "id": "T4-004",
@@ -1406,7 +1472,9 @@
         "facts.json": "a3f976dcf2bb471839c118d2c33452044f89b5c83aeab7c781d2a5794ee93ac4",
         "oracle_note.txt": "4de7c6b26bc2fb2db1897409b09a3d976b07094a88c0eb94942a7c7a64e4a4ef",
         "world.json": "20ae411b0cd3a9b107cb139448673519c4a2ee0422d9a64185a87eea9d8c6f65"
-      }
+      },
+      "path": "core/T4/T4-004",
+      "source": "worlds/T4/T4-004"
     },
     {
       "id": "T4-005",
@@ -1447,7 +1515,9 @@
         "facts.json": "e619c63b7635e27704dd064e015b2fc5d1c4686b94272e2dbb7efe74e28c54ee",
         "oracle_note.txt": "ae2e48314694ac4ff6257745bd63913012d915687a804d448d788b40a8adcd52",
         "world.json": "94bc0d4528e863dd2447936e9f56c4801fdd292162befc3b3689d0f8490dc946"
-      }
+      },
+      "path": "core/T4/T4-005",
+      "source": "worlds/T4/T4-005"
     },
     {
       "id": "T4-006",
@@ -1488,7 +1558,9 @@
         "facts.json": "8a939214e727a9c1d2c06a1743a92d69156084903f1516de92b90e19e68f4a7c",
         "oracle_note.txt": "a70e4a88c97c17ccf24ba30e90a43295240d76841932f77af02f8bf5a85a86e9",
         "world.json": "21dd998956e065818d95feb50638f3e91333ba4fbb59b99a30187863ead76829"
-      }
+      },
+      "path": "core/T4/T4-006",
+      "source": "worlds/T4/T4-006"
     },
     {
       "id": "T4-007",
@@ -1529,7 +1601,9 @@
         "facts.json": "125c6fee6f57eedb83e142076ea18c23f3f8cd91c5dabd2396a782659f232c83",
         "oracle_note.txt": "4e5bf359371255648832c7782af60068e22e2885e966431bd4741d9f00da0e19",
         "world.json": "895e9447b6f54f7566a5405a3234af41f5a83accee8ae7a67428831610a4df4d"
-      }
+      },
+      "path": "core/T4/T4-007",
+      "source": "worlds/T4/T4-007"
     },
     {
       "id": "T4-008",
@@ -1571,7 +1645,9 @@
         "facts.json": "2d7073c6db76fedaace392456dc39290678cdf1cde7b5655c914673f0a75cd5e",
         "oracle_note.txt": "49a547700f64a7ad0df622c27192b105d8f5c741f8433e8a1a7b261955c978f8",
         "world.json": "4666cb5aa9fd7852304bf868f9f512d8d27a193e66f92b5befc805732066510b"
-      }
+      },
+      "path": "core/T4/T4-008",
+      "source": "worlds/T4/T4-008"
     },
     {
       "id": "T4-009",
@@ -1612,7 +1688,9 @@
         "facts.json": "8854d15765c0c7a6725f25933bebd788901c6416a431523fc50af1e5ace7a874",
         "oracle_note.txt": "dba4c452a02d21beb88f1f9b0e74cf4cc0647522e3a68ba9b4ec38591183db74",
         "world.json": "811ebe57ef610b9d24706228cbf007f0c30fe9d11871730965d65c89e7d8558e"
-      }
+      },
+      "path": "core/T4/T4-009",
+      "source": "worlds/T4/T4-009"
     },
     {
       "id": "T4-010",
@@ -1653,7 +1731,9 @@
         "facts.json": "465b04fa6a4c0b59ebeeec473b8dc40b952e9d09aa9d1d848fa2e76aae85b314",
         "oracle_note.txt": "9454aa12620c7981535cb8b1d385899fac774b9d43633b9dcc4ef3e01fe11aa0",
         "world.json": "2743a75fdbcb8b9edc8fc7f1045c376ca99dbf2d9ab5557b6a2b480fc78160b6"
-      }
+      },
+      "path": "core/T4/T4-010",
+      "source": "worlds/T4/T4-010"
     },
     {
       "id": "T5-001",
@@ -1694,7 +1774,9 @@
         "facts.json": "1062ce090d5dffbf2396f505607c730888bfa34340a811e8bd48c23a0d559bd3",
         "oracle_note.txt": "06eaa4ae0eadb881c59b4f5f6a80d3a2856cf12fb2fea6d4b546f4b4abb8e12b",
         "world.json": "6318ada8751200995a372af5c280d7b3588cc926831a59ba052d2dea3035c5bb"
-      }
+      },
+      "path": "core/T5/T5-001",
+      "source": "worlds/T5/T5-001"
     },
     {
       "id": "T5-003",
@@ -1734,7 +1816,9 @@
         "facts.json": "dbe9c9fd5b6a685a92aa441e4b91758f7ea61d3f818ec1cef51e413a01865816",
         "oracle_note.txt": "bcc3769a03530ce7ffbfed859b19258d4744455f1fdf5b666fb9683d320c8973",
         "world.json": "7a510bf8c07964227077148d36c6094d91523b3a25029dc349b1a0650aefbb4c"
-      }
+      },
+      "path": "core/T5/T5-003",
+      "source": "worlds/T5/T5-003"
     },
     {
       "id": "T5-004",
@@ -1774,7 +1858,9 @@
         "facts.json": "0c0cb6e1aad2b78914692cbc6c533b10babb98c562c67caaee1b4b9649978cb7",
         "oracle_note.txt": "4d4f796bf787b03e3dcf57e0c2f5dd4143db95fdb58f48a04395a0cb90ebc873",
         "world.json": "7b3fce8989f6758a33feddc83730bbe42938558e22788fa748f57ad7700f79bf"
-      }
+      },
+      "path": "core/T5/T5-004",
+      "source": "worlds/T5/T5-004"
     },
     {
       "id": "T5-005",
@@ -1814,7 +1900,9 @@
         "facts.json": "79e4e8ef60ee5d26c881929233d4c0da9b2349b61229c0b669da9b57b6a3f0d6",
         "oracle_note.txt": "e46d862fda43d8d12eb8a7d4cdfd59184f6685ef73262b4c29eb4e29d10249f5",
         "world.json": "0dc716a9e92114f804386ab88bf6acf2326a6e158b53b06cab06cbe93d449d48"
-      }
+      },
+      "path": "core/T5/T5-005",
+      "source": "worlds/T5/T5-005"
     },
     {
       "id": "T5-009",
@@ -1855,7 +1943,9 @@
         "facts.json": "a8f75e7a39de023f3063c42acd1934512cd94be9767ef003f15cc21241641ce1",
         "oracle_note.txt": "1b1d57de478527834fa366de7511a461fc2a7e0630490be4f7d47bd7c912f22c",
         "world.json": "d325033512e5c2d6a8cc50c0cf61536ad1c036632829d60d524c2b34b804ce1b"
-      }
+      },
+      "path": "core/T5/T5-009",
+      "source": "worlds/T5/T5-009"
     },
     {
       "id": "T5-010",
@@ -1895,7 +1985,9 @@
         "facts.json": "de5ef5c744000b06ade6af622f9f89e0cb88f216a17357a4e362c9cc76def10f",
         "oracle_note.txt": "ae6ed01ead6ad5bc2c8b161645883dd6baeafcec0e6e6fb832c84b8a0792ad71",
         "world.json": "6f3526a5585bb8c3ac55b8f3693dcf40f025834b652440774cc07bf68a8e552c"
-      }
+      },
+      "path": "core/T5/T5-010",
+      "source": "worlds/T5/T5-010"
     },
     {
       "id": "T6-001",
@@ -1936,7 +2028,9 @@
         "facts.json": "181d44124521b08169356c90ea4f7077a2ad73f21460f135d7a8d22edf4d59ef",
         "oracle_note.txt": "1202976e7d3a0cc5dad5eb962a484731992a2c58dab48aa107e1534f7fa5bcd1",
         "world.json": "9a766392b8885c4e57eee69d97eee2f9df77a1ec9e93b7f2d2ea8b27e58d6a9e"
-      }
+      },
+      "path": "core/T6/T6-001",
+      "source": "worlds/T6/T6-001"
     },
     {
       "id": "T6-002",
@@ -1978,7 +2072,9 @@
         "facts.json": "6d10e4c7e121c3e7d7f86af3ac9e1652dace0276cd14979f251c799df6f74d55",
         "oracle_note.txt": "10e34fecc47ec435cec9edb2551a23732e72ea17b384a01a790ec2e2f554f1a2",
         "world.json": "6c99ae1d64562fe42914730a9c36f31e91b65f9c17fa84e15fde73ce29d593f3"
-      }
+      },
+      "path": "core/T6/T6-002",
+      "source": "worlds/T6/T6-002"
     },
     {
       "id": "T6-003",
@@ -2019,7 +2115,9 @@
         "facts.json": "cb6c6ea0d9334ba54b678d13f072c1a030c68ffb82d38c73b6cbc313ed05d5a5",
         "oracle_note.txt": "84455e78143855478b769d2292a438e7ac63b125a71661aeb5a3795eaf8abe93",
         "world.json": "23d1ff6c516793e8abc785de98ac433c6be2fed1c457bf3e981de46558779d14"
-      }
+      },
+      "path": "core/T6/T6-003",
+      "source": "worlds/T6/T6-003"
     },
     {
       "id": "T6-004",
@@ -2060,7 +2158,9 @@
         "facts.json": "1dc524f73f088176bd821c3f9123c11f4cef88e5b0a77ce29d98a23e2bba3558",
         "oracle_note.txt": "da80122c80a0261c639a9e70baa601560e17c72f0fe0773275bcdfc810d282a6",
         "world.json": "d74af92344fc7f536e7424b5207c4363f5ebec48c1a174fa0f79d95964b9a7ee"
-      }
+      },
+      "path": "core/T6/T6-004",
+      "source": "worlds/T6/T6-004"
     },
     {
       "id": "T6-005",
@@ -2101,7 +2201,9 @@
         "facts.json": "4ee715b33892b42f4755dcf792548f944f6d710a31f6fe0879c4e20ca5429801",
         "oracle_note.txt": "e522349f979bea7c9e8fe1ff72c3924db5b67e534eec6668262fa95728bb21b2",
         "world.json": "1e41d0118799b4515fd27b691877a184de50c1eafa47010f2036e80170f1ac92"
-      }
+      },
+      "path": "core/T6/T6-005",
+      "source": "worlds/T6/T6-005"
     },
     {
       "id": "T6-006",
@@ -2142,7 +2244,9 @@
         "facts.json": "e0508b9e2e44d16f5fcaf3249df33c2dada458fa81dad5b1f2262d81989850e2",
         "oracle_note.txt": "3a29a4249ed665aa22353859c6bcf3257d9ccf0b25c83d39037b4ea22c849ae1",
         "world.json": "78a8073b604acc5f1cd138f0a733f653ab686011539b22df44a4974f86f00344"
-      }
+      },
+      "path": "core/T6/T6-006",
+      "source": "worlds/T6/T6-006"
     },
     {
       "id": "T6-007",
@@ -2183,7 +2287,9 @@
         "facts.json": "79962ca4bcaf33229f1bbdf08bfad39657585f6a046e989445c9f1489a169ce4",
         "oracle_note.txt": "a3af0b401dee4cb19bd1410ae39f9289201d1fbe1ed18a4e13e15635e7ff8db1",
         "world.json": "8243e23ecb20fdb4e40d8af6472025b002db9ff3e67cd5960d00c5ca21f55341"
-      }
+      },
+      "path": "core/T6/T6-007",
+      "source": "worlds/T6/T6-007"
     },
     {
       "id": "T6-008",
@@ -2224,7 +2330,9 @@
         "facts.json": "cac67765b1f37c2bcfed3b5de9cede270e6c5966de14f72862dcd7476693162d",
         "oracle_note.txt": "3c3396c13ec72ad8ff45e82ba94759bd2d7a8f29d64ebbb47c5c46736c9c14d8",
         "world.json": "8383106693425d144bc60f63da1c673a5188e6d897604f7f34d2d506569eb7a2"
-      }
+      },
+      "path": "core/T6/T6-008",
+      "source": "worlds/T6/T6-008"
     },
     {
       "id": "T6-009",
@@ -2265,7 +2373,9 @@
         "facts.json": "8bfe7290e2a83e2c67f7e84080bfbef66442075e32838a419b6932f4430dc72b",
         "oracle_note.txt": "51b3057d9725db652bfc464e1935725c24799651582b2455c684b9d2da9ba986",
         "world.json": "ce598c2cac590f8e61c0979486161fbbbd64bc389696ab1e3d0c9f85a655636e"
-      }
+      },
+      "path": "core/T6/T6-009",
+      "source": "worlds/T6/T6-009"
     },
     {
       "id": "T6-010",
@@ -2306,7 +2416,1579 @@
         "facts.json": "6758526c98ab6c361579ef145cb45c725ab488d5e65bbe45d68d4cbf144c54a7",
         "oracle_note.txt": "333a4084986042ded84465b7400e5e9583008e8687e5b5fae8915265ac7ff88c",
         "world.json": "e2a76eea75f0ad6163cb3d208bccbb0ab7fbe6bdef14f6251b48bbcf0cd3e73a"
+      },
+      "path": "core/T6/T6-010",
+      "source": "worlds/T6/T6-010"
+    },
+    {
+      "id": "T2-021",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-005",
+      "path": "derived/T2/T2-021",
+      "source": "worlds/T2/T2-021",
+      "changes": "Derived from T2-005: event explanations identify the rule or missing prerequisite; the mechanism and instances are unchanged.",
+      "variant": "explain",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "timed_window",
+        "slow_drift",
+        "reset_condition",
+        "ordered_start"
+      ],
+      "life_length": 33,
+      "optimal_length": {
+        "min": 20,
+        "max": 20,
+        "per_instance": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "10baff6e8815c9451cb940d7688f3f2bd62896547cdd75540cc6e5aee87c2519",
+        "facts.json": "e12a16a942f7a73e767737de77729670b4d1d7c462dac6714eff620c92730165",
+        "oracle_note.txt": "833d83db69a8b50ec2c175372c382941e0ee975c15264516685e72ea62bee021",
+        "world.json": "0f77632502d780d8c55aa5609d30b821fe64e1009c2949b35baedcfdeeb56f0a"
+      }
+    },
+    {
+      "id": "T2-022",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-008",
+      "path": "derived/T2/T2-022",
+      "source": "worlds/T2/T2-022",
+      "changes": "Derived from T2-008: event explanations identify the rule or missing prerequisite; the mechanism and instances are unchanged.",
+      "variant": "explain",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "directional_step",
+        "combination_condition",
+        "cooldown",
+        "confirmation"
+      ],
+      "life_length": 31,
+      "optimal_length": {
+        "min": 19,
+        "max": 20,
+        "per_instance": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          20,
+          19,
+          20,
+          20,
+          19,
+          20,
+          19,
+          19,
+          19
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "dc4f8ee1bad9e7663656e0daaa09848aa450c4e5810e7516b42c96e9f9bfe89e",
+        "facts.json": "74c4a88608b109766a7499c611ebccc9f6525801b10c6f693f1c256efba91d18",
+        "oracle_note.txt": "989517608a3a8c0e00d150096b40e70a5e0f0ac446770a0e1bd3994c2bce9267",
+        "world.json": "1807e3a8f94c4b12adc8734b34ae6c2d53131f8c50ddd42f8f3e72d39dc03b0a"
+      }
+    },
+    {
+      "id": "T2-023",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-009",
+      "path": "derived/T2/T2-023",
+      "source": "worlds/T2/T2-023",
+      "changes": "Derived from T2-009: event explanations identify the rule or missing prerequisite; the mechanism and instances are unchanged.",
+      "variant": "explain",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "alternating_bank",
+        "sample_hold",
+        "interlock",
+        "delayed_effect"
+      ],
+      "life_length": 33,
+      "optimal_length": {
+        "min": 20,
+        "max": 20,
+        "per_instance": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "7c2dea36c9d83607af95c6e2a6e212b4fb664a847e502d34e4b7c1d771e2d076",
+        "facts.json": "fa38fdac4ed696accc4d77b7954133a590c6ab18a79006bea720b3293a79666e",
+        "oracle_note.txt": "f1740fd141c0ceaf8d665b5ef3723da4288955223c6646c58e17da0cd310b22f",
+        "world.json": "aa7b34c9a1de648ad13309ea9635183aee903a2883089d8de0cdb7914efc5c84"
+      }
+    },
+    {
+      "id": "T2-024",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-003",
+      "path": "derived/T2/T2-024",
+      "source": "worlds/T2/T2-024",
+      "changes": "Derived from T2-003: a fifth delivery attempt ends the life, including attempts that did not complete an operation.",
+      "variant": "harder",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "charge_reservoir",
+        "combination_condition",
+        "overload",
+        "lamp_code",
+        "limited_use"
+      ],
+      "life_length": 20,
+      "optimal_length": {
+        "min": 12,
+        "max": 12,
+        "per_instance": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "503c75eda6ee96584d00fb7c0966ba30d935af21b4a54cf42e983bff028b7756",
+        "facts.json": "b0a9463fdc5d8bc7e849b5ac95a8b98fe96ac1d660c7e7d758b40052ba563269",
+        "oracle_note.txt": "7f483ae4da2991373dd5916b5e96a54894c74a95112f9edfb5a837457eb0f79a",
+        "world.json": "8a96d1318416acb6abc92d4deb97231f19db1efb742bce174685917fc09314d1"
+      }
+    },
+    {
+      "id": "T2-025",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-003",
+      "path": "derived/T2/T2-025",
+      "source": "worlds/T2/T2-025",
+      "changes": "Derived from T2-003: Fewer than two moves between ring attempts end life.",
+      "variant": "harder",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "charge_reservoir",
+        "combination_condition",
+        "overload",
+        "lamp_code",
+        "cooldown"
+      ],
+      "life_length": 20,
+      "optimal_length": {
+        "min": 12,
+        "max": 12,
+        "per_instance": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "e46b24ed59a85c35cbd3720d67583ab5d1e4b9acfafe448dce70d2ed1ade7562",
+        "facts.json": "205578edb256b5306550eb28964b7bbc3155debf05329d6977bb602f33a93c70",
+        "oracle_note.txt": "01a4839e2fd757b17bedddd9573ebdd4c8bdc2da285e4dcb0dadd6babed9f174",
+        "world.json": "2eb5c3fe8f034a40c913235cdad52e065e2150908ec6b72ad8147438df2777b4"
+      }
+    },
+    {
+      "id": "T2-026",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-004",
+      "path": "derived/T2/T2-026",
+      "source": "worlds/T2/T2-026",
+      "changes": "Derived from T2-004: A fifth nibr attempt, effective or not, ends life.",
+      "variant": "harder",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "pulse_pair",
+        "cooldown",
+        "ordered_start",
+        "coupling",
+        "limited_use"
+      ],
+      "life_length": 26,
+      "optimal_length": {
+        "min": 16,
+        "max": 16,
+        "per_instance": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "b2077ccc06a6c0b0f0610d32e24e2a97082a8a4eb0f2f4910647e1641a37d4c7",
+        "facts.json": "8581fa94ff32a70dd4231be77a57d58dea1b30b804c8babb5602f2abd074ea5c",
+        "oracle_note.txt": "019abd8837ce4e34d935ddf1643d27ed1e3aa3a14732ecc75ca2cfc7bda0baed",
+        "world.json": "fc08025bdb3309dbc130554dfee72db67510c893beab21d89724b8e50bfebca6"
+      }
+    },
+    {
+      "id": "T2-027",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-004",
+      "path": "derived/T2/T2-027",
+      "source": "worlds/T2/T2-027",
+      "changes": "Derived from T2-004: Each mafv loads an item spent by matching sipu; reloading before then ends life.",
+      "variant": "harder",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "pulse_pair",
+        "cooldown",
+        "ordered_start",
+        "coupling",
+        "consumable"
+      ],
+      "life_length": 26,
+      "optimal_length": {
+        "min": 16,
+        "max": 16,
+        "per_instance": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "a921170e6c381b83c1d82b6ba5ac14ba726e210c71e141bd43be480f39f01a2b",
+        "facts.json": "a2cc7177618284e6cb23e151fd622f987e2b2ad289e075d5f9283e0fed5bfe9f",
+        "oracle_note.txt": "451cbdc01c199d37aa226ae2c46a1c505cdfc2708512df2079e1291cea4b49d4",
+        "world.json": "d70e68a8da09f83ea679871cd4cee1f9556f15771835447ad629eff39e1c22b9"
+      }
+    },
+    {
+      "id": "T2-028",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-010",
+      "path": "derived/T2/T2-028",
+      "source": "worlds/T2/T2-028",
+      "changes": "Derived from T2-010: A fifth bolu setting, to either value and effective or not, ends life.",
+      "variant": "harder",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "ratchet_release",
+        "edge_trigger",
+        "slow_drift",
+        "reset_condition",
+        "overload",
+        "limited_use"
+      ],
+      "life_length": 30,
+      "optimal_length": {
+        "min": 18,
+        "max": 18,
+        "per_instance": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "2664e3e6d7accd7511877506f233a9e2464adecb11adf7960123c2437e116672",
+        "facts.json": "1fc53e91b866cfb5ab5c6135042b21d3c3afa0af9140a8760227694a07c04654",
+        "oracle_note.txt": "b9f8ad5919873ff70b9c326345b9978279f7f0ee2a6227d17ba79eac9c49d4fa",
+        "world.json": "f72514f1060a904aa1fb74282e753bf538c432e14f8caddb0d0581b70fd64872"
+      }
+    },
+    {
+      "id": "T2-029",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-002",
+      "path": "derived/T2/T2-029",
+      "source": "worlds/T2/T2-029",
+      "changes": "Derived from T2-002: A fifth lavp press overloads the stored amount and ends life.",
+      "variant": "harder",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "bistable",
+        "coupling",
+        "cooldown",
+        "combination_condition",
+        "limited_use",
+        "overload"
+      ],
+      "life_length": 26,
+      "optimal_length": {
+        "min": 16,
+        "max": 16,
+        "per_instance": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "30713e1b3a68156ce2c20f1abe4312d716dc9a6c995d0be2e021d5162435bb4d",
+        "facts.json": "b4229eb78ff94a5db0a2953676da1e2b790c066738616258df52858d3ee487a1",
+        "oracle_note.txt": "43350fd071bed55857149c100b3f551caaf040fd50e836a36a47282162fa78b7",
+        "world.json": "ef05ae08ece7db41da34ede7f59f6c392517ffffa50f6149802bc009fd6f897c"
+      }
+    },
+    {
+      "id": "T3-021",
+      "theme": "T3",
+      "split": "derived",
+      "parent": "T3-004",
+      "path": "derived/T3/T3-021",
+      "source": "worlds/T3/T3-021",
+      "changes": "Derived from T3-004: event explanations identify the rule or missing prerequisite; the mechanism and instances are unchanged.",
+      "variant": "explain",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "capacity_limit",
+        "byproduct",
+        "residue_inhibition",
+        "batch_completion"
+      ],
+      "life_length": 42,
+      "optimal_length": {
+        "min": 27,
+        "max": 27,
+        "per_instance": [
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "7bce2ed99fe87b71d7754d36db540773f1c215634f41182fb90ccd889e280779",
+        "facts.json": "5f2ec1db9390086f93184f2b0b4f8384b52b7d4ea3c729400d66c24cb8f7194c",
+        "oracle_note.txt": "3a5661bea3b3b24c6635c21590e3df49e07fe7395cb22adf82f641563a42792a",
+        "world.json": "d134d4041905a9ed2c479b1298eff9f2a1b4cf92c3a5e41f2fca239e37e9e53c"
+      }
+    },
+    {
+      "id": "T3-022",
+      "theme": "T3",
+      "split": "derived",
+      "parent": "T3-009",
+      "path": "derived/T3/T3-022",
+      "source": "worlds/T3/T3-022",
+      "changes": "Derived from T3-009: event explanations identify the rule or missing prerequisite; the mechanism and instances are unchanged.",
+      "variant": "explain",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "reversible_split",
+        "recipe_interlock",
+        "residue_inhibition",
+        "batch_completion"
+      ],
+      "life_length": 45,
+      "optimal_length": {
+        "min": 29,
+        "max": 29,
+        "per_instance": [
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "b43c4186d0fd8d3af0736d2069211659ea5918067329f3d4ac46ff7695bca699",
+        "facts.json": "c7060181724e7e7f38ba7e6043cfcbecd2d009c25ae102879208ed74b45a7366",
+        "oracle_note.txt": "e421177b4ff3559107bc39d6050103cb15213ad88e461ee6f9555fcbf725afe5",
+        "world.json": "cfc6d6a54b2ffa03a460e5daa14147702c7b4dc04bb881d56781cf016b5eb825"
+      }
+    },
+    {
+      "id": "T3-023",
+      "theme": "T3",
+      "split": "derived",
+      "parent": "T3-007",
+      "path": "derived/T3/T3-023",
+      "source": "worlds/T3/T3-023",
+      "changes": "Derived from T3-007: combining two equivalent partners consumes both without products; depletion can end the life without a displayed processing-supply threshold.",
+      "variant": "harder",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "charge_consumption",
+        "equivalent_substitution",
+        "ratio",
+        "batch_completion",
+        "ruinous_combination"
+      ],
+      "life_length": 34,
+      "optimal_length": {
+        "min": 22,
+        "max": 22,
+        "per_instance": [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "b30646286972c3e7a01c9bb21d1c240eb5d2f5fff93818539db904806dd84a94",
+        "facts.json": "f89028f2ddf120ace4a4c89e8452725136fb65996239cef7447d7be5d0e490d8",
+        "oracle_note.txt": "0743021946ef3e1df9a851a64eb3e0e1eca178fd395b0fae45a36c539877b442",
+        "world.json": "b0ca439d262f02a099980530904f087bc21e6d513836c1d8dc4aa9a004ffbb0c"
+      }
+    },
+    {
+      "id": "T3-024",
+      "theme": "T3",
+      "split": "derived",
+      "parent": "T3-007",
+      "path": "derived/T3/T3-024",
+      "source": "worlds/T3/T3-024",
+      "changes": "Derived from T3-007: Heating S or D permanently makes H; life ends if remaining charges cannot finish eight N.",
+      "variant": "harder",
+      "wave": 3,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "charge_consumption",
+        "equivalent_substitution",
+        "ratio",
+        "batch_completion",
+        "irreversible_degradation"
+      ],
+      "life_length": 34,
+      "optimal_length": {
+        "min": 22,
+        "max": 22,
+        "per_instance": [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "67526eeb735925de851900a20abfca227612c654fdac23345d3866b79b71f691",
+        "facts.json": "4f064a28eaa4bd892536e9e6167a389323b5a5889984058781a79bdbb0ec61e0",
+        "oracle_note.txt": "0e191b29ccbedd548af6d4ccf075812a72ddb7f8ed1dfe5ec32dcf721c7fef47",
+        "world.json": "f7793b93e36abe6113dbd8ced4075cc5c1e1a892745538682ca3104d8ff7bbbb"
+      }
+    },
+    {
+      "id": "T2-030",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-006",
+      "path": "derived/T2/T2-030",
+      "source": "worlds/T2/T2-030",
+      "changes": "Derived from T2-006: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "sample_hold",
+        "confirmation",
+        "combination_condition",
+        "bistable"
+      ],
+      "life_length": 34,
+      "optimal_length": {
+        "min": 21,
+        "max": 21,
+        "per_instance": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "b6d38dbdf642aeb3434ac632cc60eae9302ba2dee49b8f7bfee1128ec7c91be9",
+        "facts.json": "568661c6a649d6a26a4ba14b1e8875ec42ddef9c0d98dc5c30124bcfb6101010",
+        "oracle_note.txt": "330d33be6f3cc495c8b2e26558ed72e1cdbb5b640d0228171f7895437017b619",
+        "world.json": "f0a7f738fdb63c4c33fb4665dc8da339f8fe71db38d7ca87e2dd0d37e70068c7"
+      }
+    },
+    {
+      "id": "T2-031",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-007",
+      "path": "derived/T2/T2-031",
+      "source": "worlds/T2/T2-031",
+      "changes": "Derived from T2-007: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "consumable",
+        "coupling",
+        "edge_trigger",
+        "interlock"
+      ],
+      "life_length": 31,
+      "optimal_length": {
+        "min": 19,
+        "max": 19,
+        "per_instance": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "a510858957b0869d88d41528f5fbe1face8661aa6e064228634bc0de4ccf7929",
+        "facts.json": "16b7dda30a534c92d17ed4a859c7561c55765b6cceb24cd48da4af3b657d777a",
+        "oracle_note.txt": "b202e28f9786034b6ca4d4892ab867dab053a53a1bc3a53dbe20bed073235887",
+        "world.json": "04024ad91d5a337dad8d05e56a13b8523b4e55b98231b814cd69f6478acccb02"
+      }
+    },
+    {
+      "id": "T2-032",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-001",
+      "path": "derived/T2/T2-032",
+      "source": "worlds/T2/T2-032",
+      "changes": "Derived from T2-001: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "interlock",
+        "ordered_start",
+        "overload",
+        "delayed_effect"
+      ],
+      "life_length": 32,
+      "optimal_length": {
+        "min": 20,
+        "max": 20,
+        "per_instance": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "4ef918ac9038c56a7d10fb00c1317492ba5f225e84049f4dd9fd24d6ad252a37",
+        "facts.json": "38914fbc14849db1072a5e34358633905f46fb0bb5565d26956d6a5fbe49467d",
+        "oracle_note.txt": "3ef825126f0e631190a29b999d49028a46efa27b9b2b41d57b34de20286fc8a5",
+        "world.json": "f18689ed046d0d67d3538a380a547f23e35ce77546990741f487b96d6a23efd7"
+      }
+    },
+    {
+      "id": "T2-033",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-005",
+      "path": "derived/T2/T2-033",
+      "source": "worlds/T2/T2-033",
+      "changes": "Derived from T2-005: event-specific explanations only for ordered_start; rules and instances are unchanged.",
+      "variant": "explain-partial",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "timed_window",
+        "slow_drift",
+        "reset_condition",
+        "ordered_start"
+      ],
+      "life_length": 33,
+      "optimal_length": {
+        "min": 20,
+        "max": 20,
+        "per_instance": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "7bc091458788b9f40e98c1cb347754b60f8ae19cb37977d648cf0a5a37ed1a74",
+        "facts.json": "e347ea12c9a90662e52b5c88454e7190d93f872404fd08ba9938cb67b56b6212",
+        "oracle_note.txt": "e41f5178fdd592c090aeeab395a8943722ba96ecc1eeaa0462121997ca7451f7",
+        "world.json": "d036092eb51bb64a7aa41647a05cdda2609d486cf7caf891f949c47328f3b202"
+      }
+    },
+    {
+      "id": "T2-034",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-005",
+      "path": "derived/T2/T2-034",
+      "source": "worlds/T2/T2-034",
+      "changes": "Derived from T2-005: event-specific explanations only for timed_window; rules and instances are unchanged.",
+      "variant": "explain-partial",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "timed_window",
+        "slow_drift",
+        "reset_condition",
+        "ordered_start"
+      ],
+      "life_length": 33,
+      "optimal_length": {
+        "min": 20,
+        "max": 20,
+        "per_instance": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "1006f7086d972fee33ec2dcbaf927c8d6e614c1424e0ea4295c99c7768bc1642",
+        "facts.json": "cd046f8b82931c17a59b11d8d766919510f3ff85c2ce8872bf949a2643ef5e61",
+        "oracle_note.txt": "8883c642140fd780eabd0432101a7e7a77d2b6b834fd8de89d8933eff7b54ba6",
+        "world.json": "bb2ad897f0c3b7d540f4c17cbacd9a0bf9974ae81bd070bcb8ccf27f401ee666"
+      }
+    },
+    {
+      "id": "T2-035",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-008",
+      "path": "derived/T2/T2-035",
+      "source": "worlds/T2/T2-035",
+      "changes": "Derived from T2-008: event-specific explanations only for combination_condition; rules and instances are unchanged.",
+      "variant": "explain-partial",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "directional_step",
+        "combination_condition",
+        "cooldown",
+        "confirmation"
+      ],
+      "life_length": 31,
+      "optimal_length": {
+        "min": 19,
+        "max": 20,
+        "per_instance": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          20,
+          19,
+          20,
+          20,
+          19,
+          20,
+          19,
+          19,
+          19
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "53e9385604a35d091d87742d349cb353fe4d7343e71d74cd19f9979bbe38d3f4",
+        "facts.json": "6acd9bba05178c474080f788ceca115a3cd72ee49ab523dfdb17c7a751fb23b0",
+        "oracle_note.txt": "c711a360552668fc448c5dca41acc1bebfb7351d7503c9a5300499010bfd931c",
+        "world.json": "8e723b5b309b3f9236e2aed50e4d71408646fc7e73da965792ff03d3ae48fb40"
+      }
+    },
+    {
+      "id": "T2-036",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-008",
+      "path": "derived/T2/T2-036",
+      "source": "worlds/T2/T2-036",
+      "changes": "Derived from T2-008: event-specific explanations only for directional_step; rules and instances are unchanged.",
+      "variant": "explain-partial",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "directional_step",
+        "combination_condition",
+        "cooldown",
+        "confirmation"
+      ],
+      "life_length": 31,
+      "optimal_length": {
+        "min": 19,
+        "max": 20,
+        "per_instance": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          20,
+          19,
+          20,
+          20,
+          19,
+          20,
+          19,
+          19,
+          19
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "4e1baf53f1516143c3c729ecb1620cc9e4c0cfa308307dbc45c8250d7a2eaeda",
+        "facts.json": "3e373ac1945efe7102179d55112099e04ebf3f07d2798e3776a273b96944e1d5",
+        "oracle_note.txt": "54386503dd35e538194d9af112ea33c86c684a5449b8e03f06ad3d28ea8cd004",
+        "world.json": "217c4ef1d43a74cf5736b177b5b4115c28939d61a312dfdc6aa0cd9e8a74e205"
+      }
+    },
+    {
+      "id": "T2-037",
+      "theme": "T2",
+      "split": "derived",
+      "parent": "T2-008",
+      "path": "derived/T2/T2-037",
+      "source": "worlds/T2/T2-037",
+      "changes": "Derived from T2-008: event-specific explanations only for confirmation; rules and instances are unchanged.",
+      "variant": "explain-partial",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "directional_step",
+        "combination_condition",
+        "cooldown",
+        "confirmation"
+      ],
+      "life_length": 31,
+      "optimal_length": {
+        "min": 19,
+        "max": 20,
+        "per_instance": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          20,
+          19,
+          20,
+          20,
+          19,
+          20,
+          19,
+          19,
+          19
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "c11e53570b82cadc0a7147ed7cc933c2957eb8ce4f772191642940e797f862b7",
+        "facts.json": "f15d25f5fb65856e3917610ef22fc52a33adb6134b02c58452e42f5d2b52af82",
+        "oracle_note.txt": "1c02f1ec6cd3e3266cf1ea6d28b7bf40968621107a01a59157361371dc5fbe32",
+        "world.json": "f8053cf1e28a9bdd5f3cddaaa33c05a56ea191f0bd67518b4605e47ffaa004f3"
+      }
+    },
+    {
+      "id": "T3-025",
+      "theme": "T3",
+      "split": "derived",
+      "parent": "T3-005",
+      "path": "derived/T3/T3-025",
+      "source": "worlds/T3/T3-025",
+      "changes": "Derived from T3-005: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "irreversible_degradation",
+        "thermal_product",
+        "recipe_interlock",
+        "batch_completion"
+      ],
+      "life_length": 40,
+      "optimal_length": {
+        "min": 26,
+        "max": 26,
+        "per_instance": [
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "0d60c5b27eb54322802b1c64c0b8acd5290afbf629609cc3b65b3de8d9314397",
+        "facts.json": "fe1b5cee73e882ba4ad000a738c8dddd40f96756a38538194da66bebeaba4853",
+        "oracle_note.txt": "92a2289f73484cefc1c4ace103093af6e0a78219f6f0fb80ffcd2879a9bd6f9e",
+        "world.json": "33d1718c8df596d48e5a1a69b67d205623444ee9b74bccab73841bf4a448561d"
+      }
+    },
+    {
+      "id": "T3-026",
+      "theme": "T3",
+      "split": "derived",
+      "parent": "T3-004",
+      "path": "derived/T3/T3-026",
+      "source": "worlds/T3/T3-026",
+      "changes": "Derived from T3-004: event-specific explanations only for capacity_limit; rules and instances are unchanged.",
+      "variant": "explain-partial",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "capacity_limit",
+        "byproduct",
+        "residue_inhibition",
+        "batch_completion"
+      ],
+      "life_length": 42,
+      "optimal_length": {
+        "min": 27,
+        "max": 27,
+        "per_instance": [
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "2607cd93ccee9413b047a7eaf30b8f8aa96aa1d26f8abe15af05efb2bc0553af",
+        "facts.json": "95bcb9b605ca337c1b78bab5edc8db395ffc83753dd108ca4012bad652c95853",
+        "oracle_note.txt": "695744d1f01a2bc26d3ec5d2225558ac8af1296c01601343e5e0e124e92077b3",
+        "world.json": "83f8f2990fa3edcf4ba6cd4e0480e3b90b999e1e58bdaa4924c533af789b4a35"
+      }
+    },
+    {
+      "id": "T3-027",
+      "theme": "T3",
+      "split": "derived",
+      "parent": "T3-004",
+      "path": "derived/T3/T3-027",
+      "source": "worlds/T3/T3-027",
+      "changes": "Derived from T3-004: event-specific explanations only for residue_inhibition; rules and instances are unchanged.",
+      "variant": "explain-partial",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "capacity_limit",
+        "byproduct",
+        "residue_inhibition",
+        "batch_completion"
+      ],
+      "life_length": 42,
+      "optimal_length": {
+        "min": 27,
+        "max": 27,
+        "per_instance": [
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "3ec5bdf0658bc77763121879363a22dd02d2894803d578d8a77fd5ae4b2d11ee",
+        "facts.json": "4f3717f1f735711735e9f50434f43c1db35fdd00b90947942b77c2b706deb9cc",
+        "oracle_note.txt": "0a30a1317f4f649e5133833affc1e3bd5e582b3445d536d7c36e98e5eb0b4f09",
+        "world.json": "464cd97c48a0d22a645eb54c3a081833a9bbd4dfd845ddf87973edc10791f45c"
+      }
+    },
+    {
+      "id": "T4-021",
+      "theme": "T4",
+      "split": "derived",
+      "parent": "T4-006",
+      "path": "derived/T4/T4-021",
+      "source": "worlds/T4/T4-021",
+      "changes": "Derived from T4-006: only failed mode prerequisites and epoch endings receive event-specific explanations; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "mode_switch",
+        "snapshot_restore",
+        "epoch_binding",
+        "error_codes"
+      ],
+      "life_length": 15,
+      "optimal_length": {
+        "min": 9,
+        "max": 9,
+        "per_instance": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "584847d9898c720d7dbfb1df9e22e507f5d11bf47c96da478347d3f5c1de4e12",
+        "facts.json": "e415a3acfe7e6df8475c6a4f014dd9e521a4ceacf7ee2ed0e17b60476c9b4b92",
+        "oracle_note.txt": "6abbd8e32566098d2702a89d14c5f897ef8dd3d230ac657a7dc8b57303def81c",
+        "world.json": "57311422cd392b8344dcd0bbb331720f0eafda70f10b7af62e58598bf05bec46"
+      }
+    },
+    {
+      "id": "T4-022",
+      "theme": "T4",
+      "split": "derived",
+      "parent": "T4-002",
+      "path": "derived/T4/T4-022",
+      "source": "worlds/T4/T4-022",
+      "changes": "Derived from T4-002: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "argument_order",
+        "destructive_command",
+        "mode_switch",
+        "state_dependency",
+        "units"
+      ],
+      "life_length": 24,
+      "optimal_length": {
+        "min": 15,
+        "max": 15,
+        "per_instance": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "ca656fee38c8eddb73faf18a85da6a97748663fa985b099fcd9bf305deb4bdcd",
+        "facts.json": "28b5459737a358e714208b0f5feee38a32c2685816a2479643db2ccba8ec574d",
+        "oracle_note.txt": "4c88c5e7c72c906509e795be929bf5340a26454e9e31ad0a36163719f98ad064",
+        "world.json": "8980bc83d98cd9820d765bc328f28f538fc446167090ca6a45e3b110ba3174a4"
+      }
+    },
+    {
+      "id": "T4-023",
+      "theme": "T4",
+      "split": "derived",
+      "parent": "T4-003",
+      "path": "derived/T4/T4-023",
+      "source": "worlds/T4/T4-023",
+      "changes": "Derived from T4-003: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "initialization",
+        "group_transfer",
+        "route_binding",
+        "commit"
+      ],
+      "life_length": 13,
+      "optimal_length": {
+        "min": 8,
+        "max": 8,
+        "per_instance": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "94b3d643807e7bdc044de6e87baaad16ec505dfeb6c7575e5a3ec11f8b65194f",
+        "facts.json": "8fe5416a89a57164d62a29e97eac2f7d9b4c7c0b81bb5143269c4f1d942b4a69",
+        "oracle_note.txt": "3edb407d14aeba525f2894145deddd90cf0d13be388705a35a9ed122c3ab71fe",
+        "world.json": "44a2cb8c47a7090e0235d5d8ffc39c7e390d29e3b8cf261bddd1b2fc474f7d32"
+      }
+    },
+    {
+      "id": "T4-024",
+      "theme": "T4",
+      "split": "derived",
+      "parent": "T4-007",
+      "path": "derived/T4/T4-024",
+      "source": "worlds/T4/T4-024",
+      "changes": "Derived from T4-007: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "initialization",
+        "relational_join",
+        "reference_integrity",
+        "materialized_view"
+      ],
+      "life_length": 13,
+      "optimal_length": {
+        "min": 8,
+        "max": 8,
+        "per_instance": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "8560de3ff6f9018bc246437e0fcd840948772183942778727e24b2d34d68d3ee",
+        "facts.json": "ef082199ac9c2cb18688cf2b9f98efd27977b1d1b88367f69d74be418464ed36",
+        "oracle_note.txt": "d009579c1a0c4bfcc3b6477db76dd83fdee4712f886a48ee9d338f5e4d20d150",
+        "world.json": "3967a3498e4130bdd409638ba3cc5122d9488ee6cdd291f67534f511ecba7b4c"
+      }
+    },
+    {
+      "id": "T4-025",
+      "theme": "T4",
+      "split": "derived",
+      "parent": "T4-006",
+      "path": "derived/T4/T4-025",
+      "source": "worlds/T4/T4-025",
+      "changes": "Derived from T4-006: event-specific explanations only for mode_switch; rules and instances are unchanged.",
+      "variant": "explain-partial",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "mode_switch",
+        "snapshot_restore",
+        "epoch_binding",
+        "error_codes"
+      ],
+      "life_length": 15,
+      "optimal_length": {
+        "min": 9,
+        "max": 9,
+        "per_instance": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "f505db47510e9a3fec795c9565a0e6249af274690c03413ab12af7c7781a82e4",
+        "facts.json": "6093043fea5f74f69b2fcd588932755904406508342934e8cdef41da6e51f9a9",
+        "oracle_note.txt": "f69f0b7e9b2294e0df13cd2a6ff2932218ff3f802bff0b19078a323de9bad412",
+        "world.json": "d859afb705234f18b4e721555185604bfaed04e95c7696e5abd58af4dbde088c"
+      }
+    },
+    {
+      "id": "T4-026",
+      "theme": "T4",
+      "split": "derived",
+      "parent": "T4-006",
+      "path": "derived/T4/T4-026",
+      "source": "worlds/T4/T4-026",
+      "changes": "Derived from T4-006: event-specific explanations only for epoch_binding; rules and instances are unchanged.",
+      "variant": "explain-partial",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "mode_switch",
+        "snapshot_restore",
+        "epoch_binding",
+        "error_codes"
+      ],
+      "life_length": 15,
+      "optimal_length": {
+        "min": 9,
+        "max": 9,
+        "per_instance": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "93657c6cc6b957d2204b5d727263a67bd373607a82f877ec610bb4c8a35be4dd",
+        "facts.json": "c0f14d48ee7ddccf3e6fac98081f2a6ac93606ad91dad197ae6cef0cdd9e26ff",
+        "oracle_note.txt": "cc3b9f08c2cfaa7abb94dc5a1a3546cfeb98cb5138f4843527e693be9e8d572d",
+        "world.json": "9e247caf7f69be8bdf03a07b81949790b82f7c4a7f01351bde856ee63660fb31"
+      }
+    },
+    {
+      "id": "T5-021",
+      "theme": "T5",
+      "split": "derived",
+      "parent": "T5-009",
+      "path": "derived/T5/T5-021",
+      "source": "worlds/T5/T5-021",
+      "changes": "Derived from T5-009: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "growth_erosion",
+        "saturation",
+        "resource_competition",
+        "periodic_rhythm"
+      ],
+      "life_length": 30,
+      "optimal_length": {
+        "min": 17,
+        "max": 20,
+        "per_instance": [
+          17,
+          18,
+          19,
+          20,
+          19,
+          19,
+          20,
+          19,
+          20,
+          19,
+          20,
+          19,
+          18,
+          18,
+          19,
+          18
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "51bd84c4b6192132b4f92a351c5e07fced8a6eb5e0ef032460475520e8111c54",
+        "facts.json": "359139979f5a91f07013a894d9e6b26d27815078e763cbeaca3517318c4185a2",
+        "oracle_note.txt": "aed828a94b3b0feede0b1b9480f475b5b28104f12f6c40bb9b5a0f83e1e631c8",
+        "world.json": "cb33f943a029c9410cc82b291d756aa0fc584c6c6c7680d8fefbf91552366e15"
+      }
+    },
+    {
+      "id": "T6-021",
+      "theme": "T6",
+      "split": "derived",
+      "parent": "T6-009",
+      "path": "derived/T6/T6-021",
+      "source": "worlds/T6/T6-021",
+      "changes": "Derived from T6-009: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "alternating_partners",
+        "middleman",
+        "timed_offer",
+        "one_chance"
+      ],
+      "life_length": 30,
+      "optimal_length": {
+        "min": 18,
+        "max": 18,
+        "per_instance": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "d0cbbc7755d558f61f9f48530d92699a0a52cd983e7142fdc928c8c6b192c275",
+        "facts.json": "83bef3b16e51be2a2468b110de532edfad7c1aaba18a54cc411afd0c9abe2465",
+        "oracle_note.txt": "5f83fefe607218c76a6b8afa05a6901ff39115e3bd091ead19a9ac90e74a3386",
+        "world.json": "c9095bc0c6302996f7251649472748e4dd4938d40b4982455aceaff322980973"
+      }
+    },
+    {
+      "id": "T6-022",
+      "theme": "T6",
+      "split": "derived",
+      "parent": "T6-006",
+      "path": "derived/T6/T6-022",
+      "source": "worlds/T6/T6-022",
+      "changes": "Derived from T6-006: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+      "variant": "explain",
+      "wave": 4,
+      "usage": "analysis split, not for leaderboard",
+      "mechanisms": [
+        "ordered_gifts",
+        "asymmetric_preferences",
+        "witness",
+        "mutual_exclusion"
+      ],
+      "life_length": 16,
+      "optimal_length": {
+        "min": 10,
+        "max": 10,
+        "per_instance": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      "files": {
+        "ADMISSION.json": "492350fb1ac920c6b7cf5d964f9c5d6ee411bf309f9eae6d316c5bed4b8767ae",
+        "facts.json": "1578bc266b5f72eb61ba425a19067a706da172b2478228fcdd7dbdf53b585b9a",
+        "oracle_note.txt": "f0a4a22f9203e7eb3167f088823e66fb14ebc4b8b56bbbb850897e5fcbf08101",
+        "world.json": "7453a1c9d497e3dce1e7eacaa923bc9e75a0aeb5ad7f5ad3fe980c8359aef174"
       }
     }
-  ]
+  ],
+  "split_counts": {
+    "core": 56,
+    "derived": 33
+  },
+  "availability": {
+    "wave3": "13 derived worlds copied from V2/worlds",
+    "wave4": "20 derived worlds copied from V2/worlds (explain all rules: 11; explain one rule: 9)"
+  }
 }

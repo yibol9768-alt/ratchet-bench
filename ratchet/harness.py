@@ -1,7 +1,7 @@
 """Run model lives and relay chains on any world built to docs/AUTHORING-SPEC.md.
 
     python3 -m ratchet.harness --world worlds/T2/T2-001 --base-url URL --model NAME --key-env VAR \
-        --condition solo|oracle|generic|chain [--lives 10] [--generations 8] [--chains 1]
+        --condition solo|oracle|generic|chain [--lives 5] [--generations 8] [--chains 3]
         [--api chat|responses] [--reasoning-effort low|medium|high] [--parallel 4] [--view text|image]
 
 Conditions
@@ -23,6 +23,7 @@ import time
 import urllib.request
 
 from ratchet.core import MARKS, load_world
+from ratchet.release_io import read_json, write_json
 
 NOTE_LIMIT = 300
 MAX_BAD = 3
@@ -44,11 +45,23 @@ class Renderer:
 
     def __init__(self):
         self.jobs = queue.Queue()
+        self.ready = threading.Event()
+        self.startup_error = None
         threading.Thread(target=self._loop, daemon=True).start()
+        self.ready.wait()
+        if self.startup_error is not None:
+            raise self.startup_error
 
     def _loop(self):
-        from ratchet.web.snap import Snapper
-        with Snapper() as snap:
+        try:
+            from ratchet.web.snap import Snapper
+            snap = Snapper()
+        except Exception as exc:
+            self.startup_error = exc
+            self.ready.set()
+            return
+        self.ready.set()
+        with snap:
             while True:
                 args, box = self.jobs.get()
                 try:
@@ -116,13 +129,11 @@ def call(a, messages):
                 "max_output_tokens": a.max_tokens}
         if a.reasoning_effort:
             body["reasoning"] = {"effort": a.reasoning_effort}
-        if os.path.exists("runs/TIER.json"):    # {"tier": "fast", "exclude": [models]}: same model, quicker serving,
-            tier = json.load(open("runs/TIER.json"))        # but it uses up quota faster. Off unless the file exists.
-            if a.model not in tier.get("exclude", []):
-                body["service_tier"] = tier["tier"]
     else:
         url = a.base_url.rstrip("/") + "/chat/completions"
         body = {"model": a.model, "messages": messages, "max_tokens": a.max_tokens}
+        if a.reasoning_effort:
+            body["reasoning_effort"] = a.reasoning_effort
     req = urllib.request.Request(url, data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
     # A request that never produced an answer is retried: the model saw nothing, so this cannot bias a result.
@@ -247,7 +258,7 @@ def run(a):
     n = world.n_instances
 
     def save(label, res):
-        json.dump(res, open(os.path.join(out, label + ".json"), "w"), ensure_ascii=False, indent=1)
+        write_json(os.path.join(out, label + ".json"), res)
         print(f"{world.id} {label} [{a.model}] mark {res['milestone']}/{MARKS} moves {res['moves_used']} "
               f"end={res['end']} note={res['note_out'][:80]!r}", flush=True)
 
@@ -256,14 +267,17 @@ def run(a):
         for g in range(a.generations):
             done = os.path.join(out, f"chain{ch}-gen{g}.json")
             if a.resume and os.path.exists(done):      # continue an interrupted chain from its last saved note
-                old = json.load(open(done))
+                old = read_json(done)
                 note, history = old["note_out"], old.get("history_out", "")
                 row.append(old["milestone"])
+                err = os.path.join(out, f"chain{ch}-gen{g}-ERROR.json")
+                if os.path.exists(err):
+                    os.remove(err)
                 continue
             try:
                 res = play_life(a, world, (ch * 5 + g) % n, note, history)
             except Exception as e:  # transport failure: record and stop this chain, no retry
-                json.dump({"error": repr(e)}, open(os.path.join(out, f"chain{ch}-gen{g}-ERROR.json"), "w"))
+                write_json(os.path.join(out, f"chain{ch}-gen{g}-ERROR.json"), {"error": repr(e)})
                 print(f"{world.id} chain{ch} transport error at gen {g}: {e}", flush=True)
                 break
             err = os.path.join(out, f"chain{ch}-gen{g}-ERROR.json")
@@ -278,13 +292,16 @@ def run(a):
         given = world.oracle_note if a.condition == "oracle" else GENERIC_NOTE if a.condition == "generic" else ""
         done, err = os.path.join(out, f"life{i}.json"), os.path.join(out, f"life{i}-ERROR.json")
         if a.resume and os.path.exists(done):      # keep the lives that finished, redo only the failed ones
-            return json.load(open(done))["milestone"]
+            milestone = read_json(done)["milestone"]
+            if os.path.exists(err):
+                os.remove(err)
+            return milestone
         if os.path.exists(err):
             os.remove(err)
         try:
             res = play_life(a, world, i % n, given)
         except Exception as e:
-            json.dump({"error": repr(e)}, open(os.path.join(out, f"life{i}-ERROR.json"), "w"))
+            write_json(os.path.join(out, f"life{i}-ERROR.json"), {"error": repr(e)})
             print(f"{world.id} life{i} transport error: {e}", flush=True)
             return None
         save(f"life{i}", res)
@@ -295,10 +312,9 @@ def run(a):
             table = list(pool.map(one_chain, range(a.chains)))
         else:
             table = list(pool.map(one_life, range(a.lives)))
-    json.dump({"world": world.id, "model": a.model, "condition": a.condition,
+    write_json(os.path.join(out, "SUMMARY.json"), {"world": world.id, "model": a.model, "condition": a.condition,
                "view": a.view,
-               "reasoning_effort": a.reasoning_effort, "milestones": table},
-              open(os.path.join(out, "SUMMARY.json"), "w"), indent=1)
+               "reasoning_effort": a.reasoning_effort, "milestones": table})
     print(f"{world.id} {a.condition} milestones: {table}", flush=True)
 
 
@@ -310,9 +326,9 @@ if __name__ == "__main__":
     p.add_argument("--api", choices=["chat", "responses"], default="chat")
     p.add_argument("--key-env", default="OPENAI_API_KEY")
     p.add_argument("--condition", choices=["solo", "oracle", "generic", "chain"], required=True)
-    p.add_argument("--lives", type=int, default=10)
+    p.add_argument("--lives", type=int, default=5)
     p.add_argument("--generations", type=int, default=8)
-    p.add_argument("--chains", type=int, default=1)
+    p.add_argument("--chains", type=int, default=3)
     p.add_argument("--parallel", type=int, default=4)
     p.add_argument("--reasoning-effort", choices=["low", "medium", "high"])
     # Reasoning models spend output tokens on thinking first; a small cap leaves no room for the reply.

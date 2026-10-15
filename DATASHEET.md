@@ -21,8 +21,10 @@ buttons and lamps), craft (combining inputs), tool (staged commands that take ef
 inside a band) and trade (dealing with parties that follow social rules).
 
 **How many instances are there?**
-56 core worlds (10 per theme, 6 for care), each with 16 starting situations. Derived worlds change one property of a core
-world for analysis and are kept apart from the leaderboard.
+56 core worlds (10 per theme, 6 for care), each with 16 starting situations. 33 derived worlds change one property of a core
+world for analysis and are kept apart from the leaderboard: wave 3 (13 worlds) names the rule that ended a life, or adds a
+mechanism; wave 4 (20 worlds) names every rule on parents in all five non-grid themes (11), or names only one of a parent's
+rules (9).
 
 **What does each instance consist of?**
 `world.json` (the rules as engine parameters, the life length, the starting situations), `facts.json` (the facts a good

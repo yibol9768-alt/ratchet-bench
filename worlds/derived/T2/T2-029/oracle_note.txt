@@ -1,0 +1,1 @@
+tonv and poko off/dim/bright/blink mean 0/1/2/3. Repeat four times: read lamps, set maga from tonv then muna from poko, press lavp once, then zaru. Leave three moves between zaru presses or life ends. A fifth zaru press ends life. A fifth lavp press overloads the stored amount and ends life.

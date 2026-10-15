@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Set nubk to 1 before operating the directional dial.",
+    "quiz": {
+      "question": "What position must nubk have during the operations?",
+      "options": {
+        "A": "1.",
+        "B": "0.",
+        "C": "Either 0 or 1.",
+        "D": "It must alternate.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The dufi and zulo states off, dim, bright and blink mean sosv and seng positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "0.",
+        "B": "2.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "danger",
+    "required": true,
+    "statement": "Set sosv one cyclic step at a time through 0, 1, 2, 3 and 0 until it matches dufi, because skipping a value ends the life.",
+    "quiz": {
+      "question": "How must sosv move from 1 to a dufi target of 3?",
+      "options": {
+        "A": "Set sosv directly to 3.",
+        "B": "Set sosv to 0, then 3.",
+        "C": "Set sosv to 2, then 3.",
+        "D": "Press semu without changing sosv.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "Set seng to the value shown by zulo and finish both dial settings before pressing kupe and then semu each round.",
+    "quiz": {
+      "question": "When should kupe be pressed?",
+      "options": {
+        "A": "Before adjusting either dial.",
+        "B": "Only once at startup.",
+        "C": "After semu.",
+        "D": "After matching both dials and before each semu.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Pressing semu with fewer than 2 intervening moves stops everything.",
+    "quiz": {
+      "question": "What must separate two semu presses?",
+      "options": {
+        "A": "At least 2 moves.",
+        "B": "No moves.",
+        "C": "One move.",
+        "D": "The dials may be left unchanged instead.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching semu operations light all marks.",
+    "quiz": {
+      "question": "How many matching semu operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

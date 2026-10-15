@@ -11,6 +11,9 @@ requires-python = ">=3.9"
 dependencies = []
 license = {text = "MIT"}
 
+[project.optional-dependencies]
+image = ["playwright>=1.40"]
+
 [project.scripts]
 ratchet-run = "ratchet.cli:main"
 ratchet-suite = "ratchet.suite:main"
@@ -18,6 +21,9 @@ ratchet-play = "ratchet.play:main"
 
 [tool.setuptools.packages.find]
 include = ["ratchet*"]
+
+[tool.setuptools.package-data]
+"ratchet.web" = ["static/*.html", "static/*.css", "static/*.js", "static/render/*.js"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

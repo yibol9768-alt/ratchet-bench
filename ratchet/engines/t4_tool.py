@@ -20,7 +20,26 @@ MECHANICS = frozenset({
 })
 
 
-class Instance(BaseInstance):
+class ExplainFeedback:
+    """Attach a selected cause to last:, keeping the tool's raw output intact."""
+
+    def explains(self, mechanism):
+        return self.explain is True or (isinstance(self.explain, list)
+                                        and mechanism in self.explain)
+
+    def _note(self, mechanism, reason):
+        if self.explains(mechanism):
+            self._reason = reason
+
+    def _error(self, code, mechanism, reason):
+        self._note(mechanism, reason)
+        return code if "error_codes" in self.mechanics else self.p.get("error", "E17")
+
+    def _feedback(self, text):
+        return f"{text} ({self._reason})" if self._reason else text
+
+
+class Instance(ExplainFeedback, BaseInstance):
     def __init__(self, spec, seed):
         super().__init__(spec["life"])
         self.spec = spec
@@ -28,6 +47,8 @@ class Instance(BaseInstance):
         if self.mechanics - MECHANICS:
             raise ValueError("Unknown T4 mechanic")
         self.p = spec["params"]
+        self.explain = self.p.get("explain", False)
+        self._reason = None
         self.skin = spec["skin"]
         self.kind = self.p["task"]
         self.rows = tuple(self.skin["records"])
@@ -62,10 +83,6 @@ class Instance(BaseInstance):
         if "aliases" in self.mechanics:
             for alias_role, canonical_role in self.p.get("aliases", {}).items():
                 self.commands[self.skin[alias_role]] = canonical_role
-
-    def _error(self, code):
-        # error_codes gives each failed prerequisite its own stable output.
-        return code if "error_codes" in self.mechanics else self.p.get("error", "E17")
 
     def _parse(self, action):
         parts = action.split()
@@ -126,12 +143,13 @@ class Instance(BaseInstance):
                 and set(self.data) == set(self.rows))
 
     def _apply(self, action):
+        self._reason = None
         parsed = self._parse(action)
         if parsed is None:
             return None
         result = self._execute(*parsed)
         self.output = result
-        return result
+        return self._feedback(result)
 
     def _execute(self, role, row, amount, preview):
         if role == "init":
@@ -140,14 +158,14 @@ class Instance(BaseInstance):
                 self._prune_progress()
             return "ok"
         if not self.initialized:
-            return self._error("E17")
+            return self._error("E17", "initialization", f"{self.skin[role]} needs {self.skin['init']} first")
         # Ordinary tool requests establish a store handle, even if a later
         # mode or row prerequisite rejects the request. Cutting a cold handle
         # is inert. This is a session precondition, never a turn-count grace.
         if role in self.p.get("connect_on", []):
             self.connected = True
         if role == "cut" and not self.connected:
-            return self._error("E17")
+            return self._error("E17", "destructive_command", f"{self.skin[role]} needs an open store handle")
         # The destructive wildcard is an actual store operation, not a special
         # random-policy action. A preview follows the same grammar without effects.
         if role == "cut" and row == "*":
@@ -156,6 +174,7 @@ class Instance(BaseInstance):
             self.data.clear()
             if "destructive_command" in self.mechanics:
                 self.dead = True
+                self._note("destructive_command", f"{self.skin[role]} * emptied the store")
                 return "everything stops"
             return "ok"
         if role == "mode":
@@ -164,7 +183,7 @@ class Instance(BaseInstance):
                 self.stage = max(self.stage, 1)
             return "ok"
         if row is not None and row not in self.data:
-            return self._error("E19")
+            return self._error("E19", "destructive_command", f"{row} is absent")
         if role == "lift":
             self.protected.discard(row)
             if self.kind == "prune":
@@ -174,9 +193,9 @@ class Instance(BaseInstance):
             gated = self.p.get("mode_commands", ["write", "seal"])
             if ("mode_switch" in self.mechanics and role in gated
                     and self.mode != self.p.get("edit_mode", 1)):
-                return self._error("E29")
+                return self._error("E29", "mode_switch", f"{self.skin[role]} needs {self.skin['mode']} at {self.p.get('edit_mode', 1)}")
             if "protection" in self.mechanics and row in self.protected:
-                return self._error("E23")
+                return self._error("E23", "protection", f"{row} needs {self.skin['lift']} first")
         if role == "cut":
             if preview:
                 return "1"
@@ -184,6 +203,7 @@ class Instance(BaseInstance):
             if "destructive_command" in self.mechanics and indispensable:
                 self.data.clear()
                 self.dead = True
+                self._note("destructive_command", f"{self.skin[role]} removed indispensable {row}")
                 return "everything stops"
             if "commit" in self.mechanics:
                 self.removals.add(row)
@@ -195,10 +215,10 @@ class Instance(BaseInstance):
         if role == "write":
             scale = self.p.get("unit_scale", 10) if "units" in self.mechanics else 1
             if amount % scale or not 1 <= amount // scale <= self.p.get("max_value", 9):
-                return self._error("E41")
+                return self._error("E41", "units", f"{self.skin[role]} needs multiples of {scale} from {scale} to {scale * self.p.get('max_value', 9)}")
             if ("state_dependency" in self.mechanics and self.fresh
                     and row not in self.fresh):
-                return self._error("E31")
+                return self._error("E31", "state_dependency", f"{self.skin['seal']} has not consumed the fresh stage")
             if preview:
                 return str(amount // scale)
             value = amount // scale
@@ -213,10 +233,10 @@ class Instance(BaseInstance):
             return "ok"
         if role == "seal":
             if "state_dependency" in self.mechanics and row not in self.fresh:
-                return self._error("E31")
+                return self._error("E31", "state_dependency", f"{self.skin[role]} needs a fresh {self.skin['write']} on {row}")
             value = self.pending.get(row, self.data[row][1])
             if self.kind == "revise" and (row not in self.selected or value != self.target):
-                return self._error("E37")
+                return self._error("E37", "state_dependency", f"{self.skin[role]} needs a selected row with staged Y at {self.target}")
             if "commit" not in self.mechanics:
                 self.data[row][1] = self.pending.pop(row, value)
             self.fresh.discard(row)
@@ -229,7 +249,7 @@ class Instance(BaseInstance):
         if role in ("commit", "finish"):
             if ("mode_switch" in self.mechanics
                     and self.mode != self.p.get("finish_mode", 0)):
-                return self._error("E29")
+                return self._error("E29", "mode_switch", f"{self.skin[role]} needs {self.skin['mode']} at {self.p.get('finish_mode', 0)}")
             if role == "commit":
                 for r in self.removals:
                     self.data.pop(r, None)
@@ -314,7 +334,7 @@ def solve(spec, seed):
     return actions
 
 
-class RecordInstance(BaseInstance):
+class RecordInstance(ExplainFeedback, BaseInstance):
     """Other record tasks share a grammar, gates, and independently enabled ops.
 
     All parameter domains are finite and enumerated without state filtering.
@@ -333,6 +353,8 @@ class RecordInstance(BaseInstance):
     def __init__(self, spec, seed):
         super().__init__(spec["life"])
         self.spec, self.p, self.skin = spec, spec["params"], spec["skin"]
+        self.explain = self.p.get("explain", False)
+        self._reason = None
         self.mechanics = set(spec["mechanics"])
         if self.mechanics - MECHANICS:
             raise ValueError("Unknown T4 mechanic")
@@ -419,21 +441,20 @@ class RecordInstance(BaseInstance):
                 for command, role in self.commands.items()
                 for args in product(*(self._domain(d) for d in self.DOMAINS[role]))]
 
-    def _error(self, code):
-        return code if "error_codes" in self.mechanics else self.p.get("error", "E17")
-
-    def _corrupt(self):
+    def _corrupt(self, mechanism, reason):
         self.data.clear()
         self.dead = True
+        self._note(mechanism, reason)
         return "everything stops"
 
     def _apply(self, action):
+        self._reason = None
         parsed = self._parse(action)
         if parsed is None:
             return None
         role, args = parsed
         self.output = self._execute(role, args)
-        return self.output
+        return self._feedback(self.output)
 
     def _record_progress(self, count, total=6):
         if count:
@@ -449,7 +470,7 @@ class RecordInstance(BaseInstance):
             self.stage = max(self.stage, 1)
             return "ok"
         if not self.initialized:
-            return self._error("E17")
+            return self._error("E17", "initialization", f"{self.skin[role]} needs {self.skin['init']} first")
         if role == "mode":
             self.mode = int(args[0])
             if self.mode == self.p.get("edit_mode", 1):
@@ -458,7 +479,7 @@ class RecordInstance(BaseInstance):
         if "mode_switch" in self.mechanics and role != "focus":
             needed = self.p.get("finish_mode", 0) if role in ("finish", "commit") else self.p.get("edit_mode", 1)
             if self.mode != needed:
-                return self._error("E29")
+                return self._error("E29", "mode_switch", f"{self.skin[role]} needs {self.skin['mode']} at {needed}")
         if role in ("finish", "commit"):
             if role == "commit":
                 for r, group in self.pending.items():
@@ -470,7 +491,7 @@ class RecordInstance(BaseInstance):
             return "ok"
         if role == "cut":
             if "destructive_command" in self.mechanics:
-                return self._corrupt()
+                return self._corrupt("destructive_command", f"{self.skin[role]} emptied indispensable records")
             if args[0] == "*":
                 self.data.clear()
             else:
@@ -479,9 +500,9 @@ class RecordInstance(BaseInstance):
         if role == "move":
             r, group = args[0], int(args[1])
             if "group_transfer" not in self.mechanics:
-                return self._error("E31")
+                return self._error("E31", "group_transfer", f"{self.skin[role]} has no group transfer")
             if "route_binding" in self.mechanics and group != self.data[r][1]:
-                return self._corrupt()
+                return self._corrupt("route_binding", f"{self.skin[role]} sent {r} to a group other than its Y")
             if "commit" in self.mechanics:
                 self.pending[r] = group
             else:
@@ -491,17 +512,17 @@ class RecordInstance(BaseInstance):
         elif role == "emit":
             r = args[0]
             if "unique_emit" in self.mechanics and r in self.queue:
-                return self._corrupt()
+                return self._corrupt("unique_emit", f"{self.skin[role]} repeated {r}")
             if "ordered_output" in self.mechanics and self.queue and self.data[r][0] <= self.data[self.queue[-1]][0]:
-                return self._corrupt()
+                return self._corrupt("ordered_output", f"{self.skin[role]} appended {r} without increasing X")
             self.queue.append(r)
             self._record_progress(len(self.queue), 12)
         elif role == "merge":
             source, dest = args
             if source not in self.data or dest not in self.data or source == dest:
-                return self._error("E19")
+                return self._error("E19", "consume_source", f"{self.skin[role]} needs two present distinct rows")
             if "pair_merge" in self.mechanics and self.data[source][0] != self.data[dest][0]:
-                return self._corrupt()
+                return self._corrupt("pair_merge", f"{self.skin[role]} paired rows with different X")
             value = self.data[source][1]
             self.data[dest][1] = self.data[dest][1] + value if "conservation" in self.mechanics else value
             if "consume_source" in self.mechanics:
@@ -511,18 +532,18 @@ class RecordInstance(BaseInstance):
         elif role == "restore":
             r, epoch = args[0], int(args[1])
             if "epoch_binding" in self.mechanics and epoch != self.code:
-                return self._corrupt()
+                return self._corrupt("epoch_binding", f"{self.skin[role]} used epoch {epoch} instead of @ {self.code}")
             if "snapshot_restore" not in self.mechanics:
-                return self._error("E31")
+                return self._error("E31", "snapshot_restore", f"{self.skin[role]} has no snapshot restoration")
             self.data[r][0] = self.original[r][1]
             self.completed.add(r)
             self._record_progress(len(self.selected & self.completed))
         elif role == "bind":
             a, b = args
             if "reference_integrity" in self.mechanics and self.data[a][0] != self.data[b][0]:
-                return self._corrupt()
+                return self._corrupt("reference_integrity", f"{self.skin[role]} linked rows with different X")
             if "relational_join" not in self.mechanics:
-                return self._error("E31")
+                return self._error("E31", "relational_join", f"{self.skin[role]} has no table lookup")
             if "materialized_view" in self.mechanics:
                 self.view[a] = self.data[b][1]
             else:
@@ -531,22 +552,24 @@ class RecordInstance(BaseInstance):
             self._record_progress(len(self.completed))
         elif role == "focus":
             if "cursor_selection" not in self.mechanics:
-                return self._error("E31")
+                return self._error("E31", "cursor_selection", f"{self.skin[role]} has no cursor selection")
             self.cursor = args[0]
             if self.mode == self.p.get("edit_mode", 1):
                 self.stage = max(self.stage, 2)
         elif role == "transfer":
             if self.cursor is None or "balance_transfer" not in self.mechanics:
-                return self._error("E31")
+                if self.cursor is None:
+                    return self._error("E31", "cursor_selection", f"{self.skin[role]} needs a selected row")
+                return self._error("E31", "balance_transfer", f"{self.skin[role]} has no balance transfer")
             scale = self.p.get("unit_scale", 10) if "units" in self.mechanics else 1
             amount = int(args[0])
             if amount % scale or amount == 0:
-                return self._error("E41")
+                return self._error("E41", "units", f"{self.skin[role]} needs a positive multiple of {scale}")
             amount //= scale
             source = self.cursor
             dest = next(r for r in self.rows if r != source and self.data[r][2] == self.data[source][2])
             if "capacity_limit" in self.mechanics and (amount > self.data[source][0] or self.data[dest][0] + amount > self.data[dest][1]):
-                return self._corrupt()
+                return self._corrupt("capacity_limit", f"{self.skin[role]} exceeded source X or destination Y")
             self.data[source][0] -= amount
             self.data[dest][0] += amount
             self.stage = max(self.stage, 3)
@@ -555,10 +578,10 @@ class RecordInstance(BaseInstance):
         elif role == "hop":
             r = args[0]
             if "cycle_guard" in self.mechanics and r in self.queue:
-                return self._corrupt()
+                return self._corrupt("cycle_guard", f"{self.skin[role]} revisited {r}")
             expected = self.data[self.queue[-1]][0] if self.queue else self.code
             if "dependency_walk" in self.mechanics and r != expected:
-                return self._corrupt()
+                return self._corrupt("dependency_walk", f"{self.skin[role]} expected {expected}, received {r}")
             self.queue.append(r)
             self._record_progress(len(self.queue), 12)
         elif role == "swap":
@@ -566,11 +589,11 @@ class RecordInstance(BaseInstance):
             partner = self.original[r][1]
             pair = frozenset((r, partner))
             if "parity_guard" in self.mechanics and pair in self.completed:
-                return self._corrupt()
+                return self._corrupt("parity_guard", f"{self.skin[role]} repeated this pair")
             if "pair_swap" not in self.mechanics:
-                return self._error("E31")
+                return self._error("E31", "pair_swap", f"{self.skin[role]} has no paired exchange")
             if args[1] != partner:
-                return self._corrupt()
+                return self._corrupt("pair_swap", f"{self.skin[role]} needs {partner} as partner of {r}")
             self.data[r][0], self.data[partner][0] = self.data[partner][0], self.data[r][0]
             if "immutable_column" not in self.mechanics:
                 self.data[r][1], self.data[partner][1] = self.data[partner][1], self.data[r][1]

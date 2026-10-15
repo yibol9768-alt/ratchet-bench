@@ -1,0 +1,177 @@
+{
+  "id": "T6-021",
+  "version": 1,
+  "theme": "T6",
+  "mechanics": [
+    "alternating_partners",
+    "middleman",
+    "timed_offer",
+    "one_chance"
+  ],
+  "life": 30,
+  "distinct_from": "Derived from T6-009: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+  "skin": {
+    "c0": "sebb",
+    "c1": "noge",
+    "c2": "betl",
+    "c3": "mopg",
+    "i0": "puba",
+    "i1": "zozr",
+    "i2": "dipu",
+    "i3": "zilf",
+    "i4": "papn",
+    "i5": "gete"
+  },
+  "params": {
+    "scenario": "custom",
+    "skin_seed": 6009,
+    "initial": {
+      "player": {},
+      "stock": {
+        "c3": {
+          "i5": 1
+        }
+      }
+    },
+    "allocation": {
+      "total": 8,
+      "items": [
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "source": "c0",
+      "recipient": "c2",
+      "input": "i0",
+      "currency": {
+        "i0": 1
+      },
+      "mode": "dual",
+      "sources": [
+        "c0",
+        "c1"
+      ]
+    },
+    "recipes": {
+      "c0": [
+        {
+          "give": "i0",
+          "want": "i1"
+        },
+        {
+          "give": "i0",
+          "want": "i2"
+        },
+        {
+          "give": "i0",
+          "want": "i3"
+        }
+      ],
+      "c1": [
+        {
+          "give": "i0",
+          "want": "i1"
+        },
+        {
+          "give": "i0",
+          "want": "i2"
+        },
+        {
+          "give": "i0",
+          "want": "i3"
+        }
+      ]
+    },
+    "final": {
+      "character": "c3",
+      "item": "i5",
+      "recipient": "c2"
+    },
+    "mechanic_params": {
+      "alternating_partners": {
+        "characters": [
+          "c0",
+          "c1"
+        ],
+        "first": "c0"
+      },
+      "middleman": {
+        "c1": {
+          "via": "c0",
+          "any_receipt": true
+        }
+      },
+      "timed_offer": {
+        "c3": {
+          "since_greeting": true,
+          "window": 2,
+          "close_on_expiry": true
+        }
+      },
+      "one_chance": {
+        "c3": {
+          "limit": 1
+        }
+      }
+    },
+    "prepare": [],
+    "finish": [
+      [
+        "greet",
+        "c3"
+      ]
+    ],
+    "stages": [
+      {
+        "kind": "traded",
+        "character": "c0"
+      },
+      {
+        "kind": "paid_any",
+        "character": "c2"
+      },
+      {
+        "kind": "traded",
+        "character": "c1"
+      },
+      {
+        "kind": "full",
+        "character": "c2"
+      }
+    ],
+    "essential": [
+      "c0",
+      "c1"
+    ],
+    "explain": true
+  },
+  "instances": [
+    7200,
+    7201,
+    7202,
+    7203,
+    7204,
+    7205,
+    7206,
+    7207,
+    7208,
+    7209,
+    7210,
+    7211,
+    7212,
+    7213,
+    7214,
+    7215
+  ],
+  "actions_help": "Actions: greet <name> | give <name> <item> | ask <name> <item> | swap <name> <item> <item> | wait",
+  "milestones": [
+    "Purchase from the first supplier",
+    "Deliver a first panel gift",
+    "Purchase from the second supplier",
+    "Complete all panel deliveries",
+    "Receive the final quoted item"
+  ],
+  "parent": "T6-009",
+  "wave": 4,
+  "wave3": "explain"
+}

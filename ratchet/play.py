@@ -1,15 +1,34 @@
-"""Interactive human player."""
+"""Play a world interactively in the terminal."""
 import argparse
 from .core import load_world
 
-def main(argv=None):
-    p = argparse.ArgumentParser(prog="ratchet-play"); p.add_argument("world"); p.add_argument("instance", nargs="?", type=int, default=0); p.add_argument("--note", action="store_true")
-    a = p.parse_args(argv); world = load_world(a.world); inst = world.instance(a.instance)
-    print(f"{world.id}: {world.life} moves in this life.  {world.actions_help}")
-    if a.note: print("Note from the previous player:", world.oracle_note)
-    print(); print(inst.observe())
-    while not inst.done:
-        inst.step(input("> ")); print(inst.observe())
-    print("\nLife over:", "all marks lit" if inst.won else "everything stopped" if inst.dead else "out of moves", f"| reached mark {inst.best}/5 in {inst.moves_used} moves")
 
-if __name__ == "__main__": main()
+def main(argv=None):
+    parser = argparse.ArgumentParser(prog="ratchet-play", description=__doc__)
+    parser.add_argument("world")
+    parser.add_argument("instance", nargs="?", type=int, default=0)
+    parser.add_argument("--note", action="store_true")
+    args = parser.parse_args(argv)
+    world = load_world(args.world)
+    if not 0 <= args.instance < world.n_instances:
+        parser.error("instance must be between 0 and the world's last instance")
+    inst = world.instance(args.instance)
+    print(f"{world.id}: {world.life} moves in this life.  {world.actions_help}")
+    if args.note:
+        print("Note from the previous player:", world.oracle_note)
+    print()
+    print(inst.observe())
+    try:
+        while not inst.done:
+            inst.step(input("> "))
+            print(inst.observe())
+    except (EOFError, KeyboardInterrupt):
+        print("\nPlay ended.")
+        return 0
+    end = "all marks lit" if inst.won else "everything stopped" if inst.dead else "out of moves"
+    print(f"\nLife over: {end} | reached mark {inst.best}/5 in {inst.moves_used} moves")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

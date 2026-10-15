@@ -1,0 +1,275 @@
+{
+  "id": "T3-023",
+  "theme": "T3",
+  "version": 1,
+  "distinct_from": "Derived from T3-007: combining two equivalent partners consumes both without products; depletion can end the life without a displayed processing-supply threshold.",
+  "mechanics": [
+    "charge_consumption",
+    "equivalent_substitution",
+    "ratio",
+    "batch_completion",
+    "ruinous_combination"
+  ],
+  "life": 34,
+  "actions_help": "Actions: combine <A> <B> | heat <A> | cool <A> | drop <A>",
+  "skin": {
+    "a": "X",
+    "b": "G",
+    "c": "U",
+    "d": "R",
+    "e": "Y",
+    "f": "V",
+    "k": "P",
+    "x": "I"
+  },
+  "params": {
+    "initial": {
+      "a": 2,
+      "k": 6,
+      "x": 6
+    },
+    "milestone_items": [
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "milestone_counts": [
+      1,
+      1,
+      1,
+      4,
+      8
+    ],
+    "reserves": [
+      {
+        "minimum": 8,
+        "weights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1,
+          "e": 1,
+          "f": 1
+        }
+      }
+    ],
+    "charges": {
+      "k": 3,
+      "x": 3
+    },
+    "equivalents": [
+      [
+        "k",
+        "x"
+      ]
+    ],
+    "generator": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "count": 8,
+      "costs": [
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "work": 44,
+      "temperature": "ambient"
+    },
+    "processing_budget": {
+      "costs": {
+        "a": 4.5,
+        "b": 3.5,
+        "c": 2.5,
+        "d": 1.5,
+        "e": 0.5,
+        "f": 0
+      },
+      "target": 8,
+      "partners": [
+        "k",
+        "x"
+      ],
+      "resource": "charges"
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "a",
+          "k"
+        ],
+        "outputs": [
+          [
+            "b",
+            1
+          ]
+        ],
+        "charged": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "b",
+          "k"
+        ],
+        "outputs": [
+          [
+            "c",
+            1
+          ]
+        ],
+        "charged": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "c",
+          "k"
+        ],
+        "outputs": [
+          [
+            "d",
+            1
+          ]
+        ],
+        "charged": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "d",
+          "k"
+        ],
+        "outputs": [
+          [
+            "e",
+            1
+          ]
+        ],
+        "charged": [
+          "k"
+        ]
+      },
+      {
+        "inputs": [
+          "e",
+          "k"
+        ],
+        "outputs": [
+          [
+            "f",
+            2
+          ]
+        ],
+        "charged": [
+          "k"
+        ],
+        "amounts": {
+          "e": 2
+        }
+      }
+    ],
+    "solution": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "target": 8,
+      "route": [
+        {
+          "partner": "k",
+          "charged": true,
+          "partners": [
+            "k",
+            "x"
+          ]
+        },
+        {
+          "partner": "k",
+          "charged": true,
+          "partners": [
+            "k",
+            "x"
+          ]
+        },
+        {
+          "partner": "k",
+          "charged": true,
+          "partners": [
+            "k",
+            "x"
+          ]
+        },
+        {
+          "partner": "k",
+          "charged": true,
+          "partners": [
+            "k",
+            "x"
+          ]
+        },
+        {
+          "partner": "k",
+          "charged": true,
+          "partners": [
+            "k",
+            "x"
+          ]
+        }
+      ]
+    },
+    "ruinous": [
+      {
+        "inputs": [
+          "k",
+          "x"
+        ]
+      }
+    ]
+  },
+  "milestones": [
+    "Produce W",
+    "Produce M",
+    "Produce K",
+    "Produce four S",
+    "Produce 8 F"
+  ],
+  "instances": [
+    33700,
+    33701,
+    33702,
+    33703,
+    33705,
+    33706,
+    33707,
+    33708,
+    33711,
+    33712,
+    33713,
+    33714,
+    33716,
+    33718,
+    33720,
+    33721
+  ],
+  "parent": "T3-007",
+  "wave3": "harder",
+  "added_mechanism": "ruinous_combination"
+}

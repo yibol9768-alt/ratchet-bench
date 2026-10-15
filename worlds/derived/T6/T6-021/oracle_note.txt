@@ -1,0 +1,1 @@
+Swap puba for panel items at sebb and noge, alternating from sebb. noge needs a receipt from sebb. Give each item to betl. Fill the panel before greeting mopg and asking it for gete next. Breaking the alternation twice or asking mopg unsuccessfully twice ends relations.

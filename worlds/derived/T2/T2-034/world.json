@@ -1,0 +1,184 @@
+{
+  "id": "T2-034",
+  "theme": "T2",
+  "version": 1,
+  "distinct_from": "Derived from T2-005: event-specific explanations only for timed_window; rules and instances are unchanged.",
+  "mechanics": [
+    "timed_window",
+    "slow_drift",
+    "reset_condition",
+    "ordered_start"
+  ],
+  "life": 33,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "The timed window opens.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "a": "depo",
+    "b": "pazz",
+    "arm": "lepi",
+    "run": "labo",
+    "guard": "vapp",
+    "aux": "zonz",
+    "la": "barn",
+    "lb": "mivk",
+    "lp": "nafv",
+    "ll": "tert",
+    "lc": "votb"
+  },
+  "params": {
+    "controls": {
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "b": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "arm": {
+        "kind": "press"
+      },
+      "run": {
+        "kind": "press"
+      },
+      "guard": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "aux": {
+        "kind": "binary",
+        "initial": 0
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a",
+        "b"
+      ],
+      "first_mark": [
+        [
+          "channel",
+          "armed",
+          1
+        ]
+      ],
+      "style": "window"
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lb": {
+        "kind": "target",
+        "control": "b"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "ll": {
+        "kind": "scalar",
+        "scalar": "age"
+      },
+      "lc": {
+        "kind": "channel",
+        "channel": "armed"
+      }
+    },
+    "mechanisms": {
+      "timed_window": {
+        "trigger": [
+          "press",
+          "arm"
+        ],
+        "consumer": [
+          "press",
+          "run"
+        ],
+        "channel": "armed",
+        "scalar": "age",
+        "age": 2,
+        "maximum": 3
+      },
+      "slow_drift": {
+        "scalar": "age",
+        "period": 1,
+        "amount": 1
+      },
+      "reset_condition": {
+        "trigger": [
+          "press",
+          "arm"
+        ],
+        "conditions": [],
+        "scalar": "age",
+        "value": 0
+      },
+      "ordered_start": {
+        "sequence": [
+          "run",
+          "run",
+          "run",
+          "run"
+        ],
+        "conditions": [
+          [
+            "control",
+            "a",
+            "target"
+          ],
+          [
+            "control",
+            "b",
+            "target"
+          ]
+        ]
+      }
+    },
+    "explain": [
+      "timed_window"
+    ]
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "parent": "T2-005",
+  "wave": 4,
+  "wave3": "explain-partial",
+  "explain_fraction": 0.5
+}

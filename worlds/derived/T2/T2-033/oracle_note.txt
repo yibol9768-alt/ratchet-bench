@@ -1,0 +1,1 @@
+The vevk and fepb states off/dim/bright/blink mean zedn and livv 0/1/2/3. Match both dials before each kubu. Press fudv to restart the timer, wait once, then press kubu. If three moves pass after fudv without a matching kubu, everything stops. Four matching kubu presses light all marks.

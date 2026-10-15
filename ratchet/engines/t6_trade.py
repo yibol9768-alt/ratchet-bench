@@ -31,6 +31,9 @@ class Instance(CoreInstance):
         super().__init__(spec["life"])
         self.spec, self.seed = spec, seed
         self.params = spec["params"]
+        self.explain = self.params.get("explain", False)
+        self._rejection = self._ending = None
+        self._closures = {}
         self.skin = dict(spec["skin"])
         self.reverse = {v: k for k, v in self.skin.items()}
         if len(self.reverse) != len(self.skin):
@@ -120,6 +123,21 @@ class Instance(CoreInstance):
     def rule(self, mechanic, c):
         return self.rules.get(mechanic, {}).get(c)
 
+    def explains(self, mechanism):
+        return self.explain is True or (isinstance(self.explain, list)
+                                        and mechanism in self.explain)
+
+    def _reject(self, mechanism, reason):
+        if self._rejection is None:
+            self._rejection = (mechanism, reason)
+        return False
+
+    def _feedback(self, text):
+        cause = self._ending if self.dead else self._rejection
+        if cause and self.explains(cause[0]):
+            return f"{text} ({cause[1]})"
+        return text
+
     def _close(self, c):
         self.closed.add(c)
         if (c in self.params.get("essential", []) or
@@ -132,8 +150,34 @@ class Instance(CoreInstance):
         if c in self.closed:
             return
         self.warnings[(c, reason)] += 1
+        mechanism = {"request": "one_chance", "rest": "rest_interval",
+                     "alternation": "alternating_partners", "order": "ordered_gifts",
+                     "capacity": "capacity", "quantity": "exact_payment",
+                     "gift": "offending_gift", "expiry": "timed_offer"}.get(reason, "mutual_exclusion")
+        name = self.skin[c]
+        messages = {
+            "request": f"{name} refused a stock request",
+            "rest": f"{name} needs more moves between visits",
+            "alternation": f"this visit to {name} breaks the supplier alternation",
+            "order": f"{name} needs the next unfilled panel column",
+            "capacity": f"the requested items exceed carrying capacity at {name}",
+            "quantity": f"{name} already has that panel quantity",
+            "gift": f"{name} refuses this offered item",
+            "expiry": f"{name} offer expired",
+        }
+        if reason.startswith("exclusion:"):
+            rival = self.skin[reason.split(":", 1)[1]]
+            message = f"a trade with {rival} costs relations with {name}"
+        else:
+            message = messages[reason]
+        # A failed request can have an earlier, more specific guard. Closure is
+        # separately attributed to the rule that actually ends relations.
+        self._reject(mechanism, message)
         if self.warnings[(c, reason)] >= 2:
             self._close(c)
+            self._closures[c] = mechanism
+            if self.dead and self._ending is None:
+                self._ending = (mechanism, message + "; relations ended")
 
     def _pending_full(self, c):
         return bool(self.demand[c]) and all(self.pending[(c, i)] == n
@@ -145,33 +189,34 @@ class Instance(CoreInstance):
 
     def _guard(self, c, offered=None, wanted=None, introducing=False):
         if c in self.closed:
-            return False
+            return self._reject(self._closures.get(c, "relations"), f"relations with {self.skin[c]} have ended")
         if c in self.rules.get("greeting", {}).get("characters", []) and c not in self.greeted:
-            return False
+            return self._reject("greeting", f"{self.skin[c]} needs a greeting first")
         mid = self.rule("middleman", c)
         if mid:
             if mid.get("any_receipt"):
                 if not any(self.received[(mid["via"], i)] for i in self.items):
-                    return False
+                    return self._reject("middleman", f"{self.skin[c]} needs an item receipt from {self.skin[mid['via']]}")
             elif not self.received[(mid["via"], mid.get("item", offered))]:
-                return False
+                return self._reject("middleman", f"{self.skin[c]} needs a {self.skin[mid.get('item', offered)]} receipt from {self.skin[mid['via']]}")
             if mid.get("require_holding") and not self.player[mid["item"]]:
-                return False
+                return self._reject("middleman", f"{self.skin[c]} needs {self.skin[mid['item']]} still carried")
         witness = self.rule("witness", c)
         if witness and witness["character"] not in self.greeted:
-            return False
+            return self._reject("witness", f"{self.skin[c]} needs {self.skin[witness['character']]} greeted")
         phrase = self.rule("code_phrase", c)
         if phrase and c not in self.introduced and not introducing:
-            return False
+            return self._reject("code_phrase", f"{self.skin[c]} needs its item introduction first")
         rep = self.rule("reputation", c)
         if rep and wanted in rep.get("requests", self.items):
             if self.reputation[rep.get("observer", c)] < rep["threshold"]:
-                return False
+                return self._reject("reputation", f"{self.skin[c]} needs reputation {rep['threshold']} at {self.skin[rep.get('observer', c)]}")
         timed = self.rule("timed_offer", c)
         if timed:
             start = self.greet_time.get(c) if timed.get("since_greeting") else 0
             if start is None or self.moves_used - start >= timed["window"]:
-                return False
+                return self._reject("timed_offer", f"{self.skin[c]} needs a greeting to open its offer" if start is None
+                                    else f"{self.skin[c]} offer expired")
         return True
 
     def _success(self, c, gift=None, amount=1):
@@ -241,7 +286,7 @@ class Instance(CoreInstance):
         # Passing the phrase bypasses only its own introduction guard.
         if phrase and item == phrase["item"]:
             if not self.received[(phrase["source"], item)]:
-                return False
+                return self._reject("code_phrase", f"{self.skin[item]} needs a receipt from {self.skin[phrase['source']]}")
             if not self._guard(c, offered=item, introducing=True):
                 return False
             self.player[item] -= 1
@@ -253,7 +298,7 @@ class Instance(CoreInstance):
             return False
         prefs = self.rule("asymmetric_preferences", c)
         if prefs is not None and item not in prefs.get("gifts", []):
-            return False
+            return self._reject("asymmetric_preferences", f"{self.skin[c]} does not accept {self.skin[item]} as a gift")
         exact = self.rule("exact_payment", c)
         escrow = self.rule("escrow", c)
         if exact is not None and item in self.demand[c]:
@@ -273,7 +318,7 @@ class Instance(CoreInstance):
             self.pending[(c, item)] += 1
             size = pair.get("size", 2)
             if self.pending[(c, item)] < size:
-                return False
+                return self._reject("paired_items", f"{self.skin[c]} needs {size} {self.skin[item]} units together")
             self.pending[(c, item)] -= size
             amount = size
         else:
@@ -291,10 +336,12 @@ class Instance(CoreInstance):
         is_final = c == self.final.get("character") and item == self.final.get("item")
         if is_final:
             recipient = self.final["recipient"]
-            if not self._full(recipient) or any(self.debt.values()):
-                return False
+            if not self._full(recipient):
+                return self._reject("panel_completion", f"{self.skin[recipient]} panel is not full")
+            if any(self.debt.values()):
+                return self._reject("loan_return", "borrowed items remain unreturned")
             if self.rule("code_phrase", recipient) and recipient not in self.introduced:
-                return False
+                return self._reject("code_phrase", f"{self.skin[recipient]} needs its item introduction first")
         elif item not in self.params.get("asks", {}).get(c, []):
             return False
         if not self._fits(c, item, 1):
@@ -302,7 +349,7 @@ class Instance(CoreInstance):
         escrow = self.rule("escrow", c)
         if escrow and item == escrow["receipt"]:
             if not self._pending_full(c):
-                return False
+                return self._reject("escrow", f"{self.skin[c]} needs every pending panel quantity")
             for i, n in self.demand[c].items():
                 self.pending[(c, i)] -= n
                 self.stock[c][i] += n
@@ -322,7 +369,7 @@ class Instance(CoreInstance):
         if not self._guard(c, offered, wanted):
             return False
         if self.rule("stock_rotation", c) and wanted != self.rotation[c]:
-            return False
+            return self._reject("stock_rotation", f"{self.skin[c]} offers only the item beside its dot")
         for recipe in self.recipes.get(c, []):
             if (recipe["give"], recipe["want"]) != (offered, wanted):
                 continue
@@ -338,6 +385,12 @@ class Instance(CoreInstance):
             if repeat and self.trades[c] >= repeat.get("after", 1):
                 count *= repeat.get("multiplier", 2)
             if any(self.player[i] < n for i, n in cost.items()) or self.stock[c][wanted] < count:
+                missing = next((i for i, n in cost.items() if self.player[i] < n), None)
+                if missing is not None:
+                    mechanism = "bundled_trade" if bundle and missing in bundle.get("extras", {}) else "paired_items" if pair else "asymmetric_preferences"
+                    return self._reject(mechanism, f"this swap needs {cost[missing]} {self.skin[missing]} carried")
+                if repeat:
+                    return self._reject("returning_customer", f"{self.skin[c]} needs stock for {count} {self.skin[wanted]}")
                 return False
             if any(i in self.rules.get("offending_gift", {}).get(c, []) for i in cost):
                 self._offend(c, "gift")
@@ -361,6 +414,15 @@ class Instance(CoreInstance):
         return False
 
     def _apply(self, action):
+        self._rejection = self._ending = None
+        result = self._perform(action)
+        # A warning inflicted on another character by an otherwise successful
+        # trade is not a rejection of that trade.
+        if result in ("nothing happens", "a still face", "everything stops"):
+            return self._feedback(result)
+        return result
+
+    def _perform(self, action):
         # Optional offer expiry can end relations even on a non-trade action.
         for c, timed in self.rules.get("timed_offer", {}).items():
             start = self.greet_time.get(c) if timed.get("since_greeting") else 0
@@ -386,6 +448,7 @@ class Instance(CoreInstance):
             return "everything stops" if self.dead else "a still face"
         if verb == "greet":
             if c in self.closed:
+                self._reject(self._closures.get(c, "relations"), f"relations with {self.skin[c]} have ended")
                 return "nothing happens"
             self.greeted.add(c)
             self.greet_time.setdefault(c, self.moves_used)

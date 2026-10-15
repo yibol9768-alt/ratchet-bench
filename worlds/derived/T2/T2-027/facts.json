@@ -1,0 +1,146 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The tova and benz states off, dim, bright and blink mean surp and gegf positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Before every sipu press, set surp from tova and then gegf from benz.",
+    "quiz": {
+      "question": "In what order should the dials be set before sipu?",
+      "options": {
+        "A": "gegf first, then surp.",
+        "B": "surp from tova, then gegf from benz.",
+        "C": "Set only surp.",
+        "D": "Set both once at the start.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Press mafv before each sipu operation.",
+    "quiz": {
+      "question": "When is mafv needed?",
+      "options": {
+        "A": "Only once at startup.",
+        "B": "After all four operations.",
+        "C": "Before every sipu operation.",
+        "D": "Only when both lamps are off.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "An accepted sipu consumes the preceding mafv press.",
+    "quiz": {
+      "question": "Can one mafv press supply two accepted sipu operations?",
+      "options": {
+        "A": "Yes, always.",
+        "B": "Yes, if the dials do not change.",
+        "C": "Yes, if the lamps are bright.",
+        "D": "No; each accepted operation consumes it.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Pressing sipu with fewer than 2 intervening moves stops everything.",
+    "quiz": {
+      "question": "What must separate two sipu presses?",
+      "options": {
+        "A": "At least 2 moves.",
+        "B": "No moves.",
+        "C": "One move.",
+        "D": "The dials may be left unchanged instead.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching sipu operations light all marks.",
+    "quiz": {
+      "question": "How many matching sipu operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Each mafv press loads one item that an accepted sipu consumes.",
+    "quiz": {
+      "question": "When is the item loaded by mafv consumed?",
+      "options": {
+        "A": "On an accepted sipu operation.",
+        "B": "On any sipu attempt.",
+        "C": "On the next dial setting.",
+        "D": "After two moves.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F8",
+    "type": "danger",
+    "required": true,
+    "statement": "Pressing mafv while its item remains unused stops everything.",
+    "quiz": {
+      "question": "What happens if mafv reloads before an accepted sipu?",
+      "options": {
+        "A": "Two items accumulate.",
+        "B": "The item is replaced.",
+        "C": "Nothing happens.",
+        "D": "Everything stops.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  }
+]

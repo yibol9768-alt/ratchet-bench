@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "dakv 1 enables restoration.",
+    "quiz": {
+      "question": "What enables restoration?",
+      "options": {
+        "A": "dakv 0",
+        "B": "vota",
+        "C": "dakv 1",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "goal",
+    "required": true,
+    "statement": "Restore each differing X from its snapshot Y.",
+    "quiz": {
+      "question": "Which rows need restoration?",
+      "options": {
+        "A": "Only rows with X equal to Y",
+        "B": "Rows with X different from Y",
+        "C": "Every row with X equal to @",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "mapv takes a row followed by the visible snapshot epoch @.",
+    "quiz": {
+      "question": "What follows the row?",
+      "options": {
+        "A": "The summary @",
+        "B": "Its X",
+        "C": "Its Y",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "danger",
+    "required": true,
+    "statement": "An epoch other than @ ends life in mode 1.",
+    "quiz": {
+      "question": "Which epoch ends life?",
+      "options": {
+        "A": "The summary @",
+        "B": "Every epoch",
+        "C": "Any epoch other than @",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "When all X values equal Y, dakv 0 then vota completes restoration.",
+    "quiz": {
+      "question": "What finishes restoration?",
+      "options": {
+        "A": "dakv 1 then vota",
+        "B": "dakv 0 then vota",
+        "C": "vota",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "exception",
+    "required": false,
+    "statement": "Restoring a row whose X already equals Y is unnecessary.",
+    "quiz": {
+      "question": "Which row needs no restoration?",
+      "options": {
+        "A": "A row with X equal to Y",
+        "B": "A row with X different from Y",
+        "C": "A row with Y equal to @",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

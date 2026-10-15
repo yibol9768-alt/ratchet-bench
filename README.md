@@ -42,6 +42,19 @@ Every model loses at the handoff. On the worlds where the loss is largest, letti
 record of earlier lives (Compaction relay) recovers 70–83% of the loss for the two strongest models with the same 300
 characters, and when the screen names the rule that ended a life, the loss disappears.
 
+**Derived worlds (analysis split).** Each derived world copies a core world and changes one thing: when a rule ends a life or
+refuses an action, the screen names that rule. For GPT-6.1 Sol, on the parents where it loses at least one mark (Memory − Relay,
+lives 5–8):
+
+| Derived worlds | Pairs | Parent loss | Derived loss |
+|---|---|---|---|
+| wave 3, every rule named (machine, craft) | 5 | 3.10 | 0.30 |
+| wave 4, every rule named (machine, craft, tool, care, trade) | 7 | 1.93 | 0.15 |
+| wave 4, only one rule named (4 parents, 9 worlds) | 9 | 3.31 | 1.34 |
+
+With one rule named, the loss lands between the parent and the fully explained world on all four parents, and on each parent one
+specific rule, named alone, removes nearly all of it. The live numbers for every model are on the website's paper page.
+
 ## The six conditions
 
 | Condition | What the next life gets | Who plays | Isolates |

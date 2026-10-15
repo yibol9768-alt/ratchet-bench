@@ -16,7 +16,7 @@ const diff = w => { const v = Object.values(w.models).map(m => m.first_goal); re
 function list() {
   const groups = {};
   for (const w of worlds) (groups[w.split === "core" ? w.theme : "derived"] ||= []).push(w);
-  qs("#wlist").innerHTML = Object.entries(groups).map(([g, ws]) => `<div class="grp">${g === "derived" ? "derived (wave 3)" : g + " " + TN[g]}</div>` +
+  qs("#wlist").innerHTML = Object.entries(groups).map(([g, ws]) => `<div class="grp">${g === "derived" ? "derived (waves 3–4)" : g + " " + TN[g]}</div>` +
     ws.map(w => `<a href="?w=${w.id}" data-w="${w.id}" class="${w.id === W.id ? "on" : ""}"><span>${w.id}${store.get("done." + w.id) ? " ✓" : ""}</span><span class="d">${diff(w)}</span></a>`).join("")).join("");
   qs("#wlist").querySelectorAll("a").forEach(a => a.onclick = e => { e.preventDefault(); pick(byId[a.dataset.w]); });
   qs("#wlist a.on")?.scrollIntoView({ block: "center" });

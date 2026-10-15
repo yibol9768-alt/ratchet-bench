@@ -1,0 +1,1 @@
+The barn and mivk states off/dim/bright/blink mean depo and pazz 0/1/2/3. Match both dials before each labo. Press lepi to restart the timer, wait once, then press labo. If three moves pass after lepi without a matching labo, everything stops. Four matching labo presses light all marks.

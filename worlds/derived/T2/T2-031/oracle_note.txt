@@ -1,0 +1,1 @@
+Keep pupo at 1. On vepp and finr, off/dim/bright/blink mean liki and lure 0/1/2/3. For each rise, set liki then lure from those lamps and press fifo once; two unused loads stop everything. Raise votr from 0 to 1 to spend the load. Lower votr between rises. Four matching rises light all marks.

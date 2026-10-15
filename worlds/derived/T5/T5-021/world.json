@@ -1,0 +1,88 @@
+{
+  "id": "T5-021",
+  "theme": "T5",
+  "version": 2,
+  "mechanics": [
+    "growth_erosion",
+    "saturation",
+    "resource_competition",
+    "periodic_rhythm"
+  ],
+  "params": {
+    "skin_seed": 51009,
+    "bodies": 2,
+    "resources": 1,
+    "quantities": [
+      1,
+      2,
+      3
+    ],
+    "initial": {
+      "a": [
+        3,
+        6
+      ],
+      "b": [
+        0,
+        0
+      ],
+      "one_closed": true
+    },
+    "growth_band": [
+      4,
+      4
+    ],
+    "growth_cost": 0,
+    "saturation": {
+      "cap": 6
+    },
+    "growth_erosion": {
+      "loss": 1,
+      "on_beat": true,
+      "preserve_completed": true
+    },
+    "solver_width": 40,
+    "drain": 1,
+    "periodic_rhythm": {
+      "period": 2,
+      "drain": 1
+    },
+    "explain": true
+  },
+  "skin": {
+    "body0": "vidv",
+    "body1": "zufn",
+    "resource0": "reko"
+  },
+  "milestones": [
+    "Both bodies reach growth 1",
+    "Both bodies reach growth 3",
+    "Both bodies reach growth 5",
+    "Both bodies reach growth 7",
+    "Both bodies reach growth 9"
+  ],
+  "life": 30,
+  "distinct_from": "Derived from T5-009: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+  "actions_help": "Actions: add <resource> <1-3> | open <name> | close <name> | wait",
+  "instances": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    516,
+    517,
+    518
+  ],
+  "parent": "T5-009",
+  "wave": 4,
+  "wave3": "explain"
+}

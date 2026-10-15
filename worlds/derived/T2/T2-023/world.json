@@ -1,0 +1,207 @@
+{
+  "id": "T2-023",
+  "theme": "T2",
+  "version": 1,
+  "distinct_from": "Derived from T2-009: event explanations identify the rule or missing prerequisite; the mechanism and instances are unchanged.",
+  "mechanics": [
+    "alternating_bank",
+    "sample_hold",
+    "interlock",
+    "delayed_effect"
+  ],
+  "life": 33,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "A sample is captured.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "a": "tebb",
+    "b": "kolg",
+    "sample": "vezo",
+    "left": "nuzi",
+    "right": "tafa",
+    "guard": "sufm",
+    "la": "mibo",
+    "lb": "vigd",
+    "lp": "tegk",
+    "ld": "bakg",
+    "ll": "gurn"
+  },
+  "params": {
+    "controls": {
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "b": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "sample": {
+        "kind": "press"
+      },
+      "left": {
+        "kind": "press"
+      },
+      "right": {
+        "kind": "press"
+      },
+      "guard": {
+        "kind": "binary",
+        "initial": 1
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a",
+        "b"
+      ],
+      "first_mark": [
+        [
+          "channel",
+          "sampled",
+          1
+        ]
+      ],
+      "style": "banks"
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lb": {
+        "kind": "target",
+        "control": "b"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "ld": {
+        "kind": "pending"
+      },
+      "ll": {
+        "kind": "channel",
+        "channel": "sampled"
+      }
+    },
+    "mechanisms": {
+      "alternating_bank": {
+        "triggers": [
+          [
+            "press",
+            "left"
+          ],
+          [
+            "press",
+            "right"
+          ]
+        ],
+        "conditions": [
+          [
+            "control",
+            "guard",
+            1
+          ]
+        ]
+      },
+      "sample_hold": {
+        "trigger": [
+          "press",
+          "sample"
+        ],
+        "consumers": [
+          [
+            "press",
+            "left"
+          ],
+          [
+            "press",
+            "right"
+          ]
+        ],
+        "controls": [
+          "a",
+          "b"
+        ],
+        "channel": "sampled"
+      },
+      "interlock": {
+        "triggers": [
+          [
+            "press",
+            "left"
+          ],
+          [
+            "press",
+            "right"
+          ]
+        ],
+        "conditions": [
+          [
+            "control",
+            "guard",
+            1
+          ]
+        ]
+      },
+      "delayed_effect": {
+        "triggers": [
+          [
+            "press",
+            "left"
+          ],
+          [
+            "press",
+            "right"
+          ]
+        ],
+        "steps": 1,
+        "stable": [
+          "a",
+          "b",
+          "guard"
+        ]
+      }
+    },
+    "explain": true
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "parent": "T2-009",
+  "wave3": "explain"
+}

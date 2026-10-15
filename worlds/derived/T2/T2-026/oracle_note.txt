@@ -1,0 +1,1 @@
+lakv and lori off/dim/bright/blink mean pobd and tods 0/1/2/3. Before each nibr, set pobd then tods from those lamps and press zubm. A matching nibr uses that zubm. Leave two moves between nibr presses or life ends. Four matched nibr presses finish. A fifth nibr attempt, effective or not, ends life.

@@ -1,0 +1,226 @@
+{
+  "id": "T3-021",
+  "theme": "T3",
+  "version": 1,
+  "distinct_from": "Derived from T3-004: event explanations identify the rule or missing prerequisite; the mechanism and instances are unchanged.",
+  "mechanics": [
+    "capacity_limit",
+    "byproduct",
+    "residue_inhibition",
+    "batch_completion"
+  ],
+  "life": 42,
+  "actions_help": "Actions: combine <A> <B> | heat <A> | cool <A> | drop <A>",
+  "skin": {
+    "a": "O",
+    "b": "K",
+    "c": "M",
+    "d": "Y",
+    "e": "I",
+    "f": "L",
+    "k": "T",
+    "x": "N"
+  },
+  "params": {
+    "initial": {
+      "a": 2,
+      "k": 50,
+      "x": 1
+    },
+    "milestone_items": [
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "milestone_counts": [
+      1,
+      1,
+      1,
+      1,
+      8
+    ],
+    "reserves": [
+      {
+        "minimum": 8,
+        "weights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1,
+          "e": 1,
+          "f": 1
+        }
+      }
+    ],
+    "generator": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "count": 8,
+      "costs": [
+        7,
+        4,
+        3,
+        2,
+        1
+      ],
+      "work": 26,
+      "temperature": "ambient"
+    },
+    "processing_budget": {
+      "costs": {
+        "a": 5,
+        "b": 4,
+        "c": 3,
+        "d": 2,
+        "e": 1,
+        "f": 0
+      },
+      "target": 8,
+      "partners": [
+        "k"
+      ],
+      "resource": "units"
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "a",
+          "k"
+        ],
+        "outputs": [
+          [
+            "b",
+            1
+          ]
+        ],
+        "byproducts": [
+          [
+            "x",
+            2
+          ]
+        ]
+      },
+      {
+        "inputs": [
+          "b",
+          "k"
+        ],
+        "outputs": [
+          [
+            "c",
+            1
+          ]
+        ],
+        "inhibitors": [
+          "x"
+        ]
+      },
+      {
+        "inputs": [
+          "c",
+          "k"
+        ],
+        "outputs": [
+          [
+            "d",
+            1
+          ]
+        ]
+      },
+      {
+        "inputs": [
+          "d",
+          "k"
+        ],
+        "outputs": [
+          [
+            "e",
+            1
+          ]
+        ]
+      },
+      {
+        "inputs": [
+          "e",
+          "k"
+        ],
+        "outputs": [
+          [
+            "f",
+            1
+          ]
+        ]
+      }
+    ],
+    "capacity": 61,
+    "solution": {
+      "kind": "workpieces",
+      "roles": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "target": 8,
+      "route": [
+        {
+          "partner": "k",
+          "clear": [
+            "x"
+          ]
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        },
+        {
+          "partner": "k"
+        }
+      ],
+      "opening_drop": "x"
+    },
+    "explain": true
+  },
+  "milestones": [
+    "Produce W",
+    "Produce I",
+    "Produce O",
+    "Produce G",
+    "Produce 8 J"
+  ],
+  "instances": [
+    33400,
+    33401,
+    33404,
+    33405,
+    33406,
+    33408,
+    33409,
+    33412,
+    33413,
+    33414,
+    33415,
+    33418,
+    33422,
+    33434,
+    33440,
+    33451
+  ],
+  "parent": "T3-004",
+  "wave3": "explain"
+}

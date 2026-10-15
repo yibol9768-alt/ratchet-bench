@@ -1,0 +1,128 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The dusk states off, dim, bright and blink mean kibb positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What kibb position does dusk bright indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Before every ring press, kibb must match the current dusk reading.",
+    "quiz": {
+      "question": "When should kibb be matched to dusk?",
+      "options": {
+        "A": "Only before the first press.",
+        "B": "Before every ring press.",
+        "C": "Only after the last press.",
+        "D": "Only when no marks are lit.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Each mung press adds one charge.",
+    "quiz": {
+      "question": "What does each mung press add?",
+      "options": {
+        "A": "Two charges.",
+        "B": "A completed operation.",
+        "C": "One charge.",
+        "D": "A different dial position.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "Each matching ring press requires and spends one charge.",
+    "quiz": {
+      "question": "How much charge does a matching ring spend?",
+      "options": {
+        "A": "None.",
+        "B": "All charges.",
+        "C": "Two charges.",
+        "D": "One charge.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "A third unspent charge stops everything.",
+    "quiz": {
+      "question": "What happens if mung is pressed three times without a matching ring?",
+      "options": {
+        "A": "Everything stops.",
+        "B": "Three marks light.",
+        "C": "The third press does nothing.",
+        "D": "The dial changes.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching ring operations light all marks.",
+    "quiz": {
+      "question": "How many matching ring operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "danger",
+    "required": true,
+    "statement": "Fewer than two moves between ring attempts end life.",
+    "quiz": {
+      "question": "What happens if ring is repeated with fewer than two intervening moves?",
+      "options": {
+        "A": "Nothing happens.",
+        "B": "Everything stops.",
+        "C": "One charge is added.",
+        "D": "Only successful presses need spacing.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

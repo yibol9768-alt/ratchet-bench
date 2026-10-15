@@ -379,7 +379,17 @@ class Instance(CoreInstance):
             entries = self.p["mechanisms"][name]
             if isinstance(entries, dict):
                 entries = [entries]
-            self.rules.extend(MECHANISMS[name](self, entry) for entry in entries)
+            for entry in entries:
+                rule = MECHANISMS[name](self, entry)
+                rule.name = name
+                self.rules.append(rule)
+
+    def explains(self, mechanism):
+        return self.explain is True or (isinstance(self.explain, list)
+                                        and mechanism in self.explain)
+
+    def rule_reason(self, rule, reason):
+        return reason if self.explains(rule.name) else None
 
     def condition_reason(self, action, conditions):
         missing = [c for c in conditions if not self.conditions([c])]
@@ -404,8 +414,10 @@ class Instance(CoreInstance):
 
     def stop(self, rule):
         """Record the first rule that ends this event; never replace it later."""
+        if self.dead:
+            return
         self.dead = True
-        if not self.explain or self._reason:
+        if not self.explains(rule.name):
             return
         p = rule.p
         trigger = self.names[p["trigger"][1]] if "trigger" in p else None
@@ -445,23 +457,24 @@ class Instance(CoreInstance):
             if isinstance(rule, ResetCondition) and matches:
                 reason = self.condition_reason(action, p["conditions"])
                 if reason:
-                    return reason
+                    return self.rule_reason(rule, reason)
             if (isinstance(rule, Consumable) and matches
                     and self.previous_scalars[p["scalar"]] and not p.get("reject_overwrite")):
-                return f"{subject} needs an empty slot"
+                return self.rule_reason(rule, f"{subject} needs an empty slot")
         if not relevant:
             return None
         if self.pending:
-            return f"{subject} needs the pending operation to settle"
+            return (f"{subject} needs the pending operation to settle"
+                    if self.explains("delayed_effect") else None)
         if self.phase >= self.rounds:
-            return f"{subject} has no remaining operation"
+            return self.rule_reason(relevant[0], f"{subject} has no remaining operation")
         for rule in relevant:
             p = rule.p
             if isinstance(rule, OrderedStart) and action[1] != p["sequence"][self.phase]:
-                return f"{subject} needs {self.names[p['sequence'][self.phase]]} first"
+                return self.rule_reason(rule, f"{subject} needs {self.names[p['sequence'][self.phase]]} first")
             reason = self.condition_reason(action, p.get("conditions", []))
             if reason:
-                return reason
+                return self.rule_reason(rule, reason)
         for rule in self.rules:
             if rule.permits(action):
                 continue
@@ -469,18 +482,18 @@ class Instance(CoreInstance):
             if isinstance(rule, TimedWindow):
                 opening = self.names[p["trigger"][1]]
                 if not self.channels[p["channel"]]:
-                    return f"{subject} needs an opening press of {opening}"
-                return f"{subject} needs age {p['age']} after {opening}; age is {self.scalars[p['scalar']]}"
+                    return self.rule_reason(rule, f"{subject} needs an opening press of {opening}")
+                return self.rule_reason(rule, f"{subject} needs age {p['age']} after {opening}; age is {self.scalars[p['scalar']]}")
             if isinstance(rule, (ChargeReservoir, Consumable)):
-                return f"{subject} needs {p.get('cost', 1)} stored unit"
+                return self.rule_reason(rule, f"{subject} needs {p.get('cost', 1)} stored unit")
             if isinstance(rule, (PulsePair, Confirmation, RatchetRelease)):
-                return f"{subject} needs a fresh {self.names[p['trigger'][1]]} press"
+                return self.rule_reason(rule, f"{subject} needs a fresh {self.names[p['trigger'][1]]} press")
             if isinstance(rule, SampleHold):
-                return f"{subject} needs a sample matching the lamps"
+                return self.rule_reason(rule, f"{subject} needs a sample matching the lamps")
             if isinstance(rule, EdgeTrigger):
-                return f"{subject} needs a {p['from']}-to-{p['to']} change"
+                return self.rule_reason(rule, f"{subject} needs a {p['from']}-to-{p['to']} change")
             if isinstance(rule, AlternatingBank):
-                return f"{subject} needs {self.names[p['triggers'][self.phase % 2][1]]} next"
+                return self.rule_reason(rule, f"{subject} needs {self.names[p['triggers'][self.phase % 2][1]]} next")
         return None
 
     def feedback(self, text, reason):
@@ -607,12 +620,12 @@ class Instance(CoreInstance):
                 event = self.pending
                 if any(self.values[r] != v for r, v in event["values"].items()):
                     self.pending = None
-                    if self.explain:
+                    if self.explains("delayed_effect"):
                         rejected = "a captured position changed before settling"
                 elif self.clock >= event["due"]:
                     self.pending = None
                     self.commit()
-        if self.dead and self.explain:
+        if self.dead and self._reason:
             return self.feedback("everything stops", self._reason)
         if parsed is None:
             return None

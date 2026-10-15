@@ -31,6 +31,14 @@
   <section class="panel"><span class="tag">figure 1 <span class="dim">— two chains on the same world</span></span><div class="fig"><img src="assets/img/fig1_teaser.svg" alt="Relay and Compaction relay notes on world T2-005, and mean marks per life"></div></section>
   <section class="panel"><span class="tag">the worlds</span><div class="fig"><img src="assets/img/fig3_worlds.svg" alt="Six themes and one world in full"></div></section>
   <section class="panel"><span class="tag">six conditions and the decomposition</span><div class="fig"><img src="assets/img/fig2_protocol.svg" alt="The six conditions and what each step of the handoff costs"></div></section>
+  <section class="panel"><span class="tag">when the screen explains <span class="dim">— derived worlds, waves 3–4</span></span>
+    <p class="dim" style="font-size:13.5px">Each derived world copies a parent and changes one thing: when a life ends or a move is refused,
+      the screen names the rule involved. <b>All</b> = every rule is named; <b>one rule</b> = only one of the parent's n rules is named.
+      Handoff loss = Memory − Relay, lives 5–8. Rows count only parents where the model loses at least 1 point. Live from <code>data/explain.json</code>.</p>
+    <div id="xsum" style="overflow-x:auto"></div>
+    <p class="dim" style="font-size:13.5px;margin-top:14px">Dose: for each parent, nothing named → one rule named → all named.</p>
+    <div id="xdose" style="overflow-x:auto"></div>
+  </section>
   <section class="panel"><span class="tag">cite</span>
     <button class="btn copy" id="cp">copy</button>
 <pre class="code" id="bib">@misc{ratchet2026,
@@ -43,6 +51,23 @@
 </main>
 <script type="module">
 import { shell, qs } from "./assets/js/shell.js"; shell("paper");
+import { data, fmt } from "./assets/js/shell.js";
+const X = await data("explain"), W = await data("worlds");
+const mean = a => a.reduce((s, x) => s + x, 0) / a.length, short = m => m.replace("gpt-", "").replace("deepseek-v4.1-flash", "deepseek");
+const groups = [["wave 3 · all named (T2–T3)", x => x.wave === 3 && x.explain === "all"], ["wave 4 · all named (T2–T6)", x => x.wave === 4 && x.explain === "all"],
+                ["wave 4 · one rule named", x => x.explain !== "all"]];
+let rows = "";
+for (const [g, f] of groups) for (const m of [...new Set(X.map(x => x.model))]) {
+  const P = X.filter(x => f(x) && x.model === m && x.parent_loss >= 1); if (!P.length) continue;
+  rows += `<tr><td class="l">${g}</td><td class="l">${short(m)}</td><td>${P.length}</td><td>${fmt.n(mean(P.map(x => x.parent_loss)))}</td><td class="amber">${fmt.n(mean(P.map(x => x.loss)))}</td><td class="dim">${P.filter(x => x.loss < x.parent_loss).length}/${P.length}</td></tr>`;
+}
+qs("#xsum").innerHTML = `<table class="tbl"><tr><th class="l">worlds</th><th class="l">model</th><th>pairs</th><th>parent loss</th><th>derived loss</th><th>fell</th></tr>${rows}</table>`;
+let dose = "";
+for (const m of [...new Set(X.map(x => x.model))]) for (const par of [...new Set(X.filter(x => x.explain !== "all" && x.model === m).map(x => x.parent))]) {
+  const one = X.filter(x => x.model === m && x.parent === par && x.explain !== "all"), all = X.find(x => x.model === m && x.parent === par && x.explain === "all");
+  dose += `<tr><td class="l">${short(m)}</td><td class="l">${par}</td><td>${fmt.n(one[0].parent_loss)}</td><td class="l">${one.map(x => `<span class="dim">${x.explain.join(",")}</span> ${fmt.n(x.loss)}`).join("<br>")}</td><td class="amber">${all ? fmt.n(all.loss) : "–"}</td></tr>`;
+}
+qs("#xdose").innerHTML = dose ? `<table class="tbl"><tr><th class="l">model</th><th class="l">parent</th><th>nothing named</th><th class="l">one rule named</th><th>all named</th></tr>${dose}</table>` : '<p class="faint">no runs yet</p>';
 qs("#cp").onclick = async () => { try { await navigator.clipboard.writeText(qs("#bib").textContent); qs("#cp").textContent = "copied"; } catch {} };
 </script>
 </body></html>

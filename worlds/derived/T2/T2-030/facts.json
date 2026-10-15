@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The film and vutd states off, dim, bright and blink mean pavt and fafg positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Press budp once as the first action to make narm bright before any sampling round.",
+    "quiz": {
+      "question": "What must be the first action, before any sampling round?",
+      "options": {
+        "A": "Press fegz.",
+        "B": "Press budp once to make narm bright.",
+        "C": "Press dilp.",
+        "D": "Set the dials equal to one another.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "In every round, set pavt to the value shown by film and fafg to the value shown by vutd before pressing fegz.",
+    "quiz": {
+      "question": "How should the dials be set before each fegz?",
+      "options": {
+        "A": "Set pavt and fafg equal to each other.",
+        "B": "Use the values from the previous round.",
+        "C": "Set pavt from film and fafg from vutd.",
+        "D": "Leave both unchanged.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "After fegz, press kugr and then dilp without changing the dial settings.",
+    "quiz": {
+      "question": "When must kugr be pressed?",
+      "options": {
+        "A": "Before fegz.",
+        "B": "Only at startup.",
+        "C": "After dilp.",
+        "D": "After each fegz and before dilp.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Pressing fegz again before an accepted dilp changes the target lamps ends the life.",
+    "quiz": {
+      "question": "What must happen before fegz may be pressed again?",
+      "options": {
+        "A": "dilp must be accepted and change the target lamps.",
+        "B": "Any dilp press is sufficient, even if nothing happens.",
+        "C": "kugr alone must be pressed.",
+        "D": "The dials must be set equal to each other.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching dilp operations light all marks.",
+    "quiz": {
+      "question": "How many matching dilp operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "id": "T2-026",
+  "theme": "T2",
+  "version": 1,
+  "distinct_from": "Derived from T2-004: A fifth nibr attempt, effective or not, ends life.",
+  "mechanics": [
+    "pulse_pair",
+    "cooldown",
+    "ordered_start",
+    "coupling",
+    "limited_use"
+  ],
+  "life": 26,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "bavg matches konr.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "a": "pobd",
+    "b": "tods",
+    "pair": "zubm",
+    "run": "nibr",
+    "guard": "regk",
+    "aux": "fudm",
+    "la": "lakv",
+    "lb": "lori",
+    "lp": "zitt",
+    "lc": "fepn",
+    "ll": "nalz"
+  },
+  "params": {
+    "controls": {
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "b": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "pair": {
+        "kind": "press"
+      },
+      "run": {
+        "kind": "press"
+      },
+      "guard": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "aux": {
+        "kind": "binary",
+        "initial": 0
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a",
+        "b"
+      ],
+      "first_mark": [
+        [
+          "control",
+          "a",
+          "target"
+        ]
+      ],
+      "style": "paired",
+      "exclude_link": {
+        "b": {
+          "source": "a",
+          "offset": 0
+        }
+      }
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lb": {
+        "kind": "target",
+        "control": "b"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "lc": {
+        "kind": "cooldown"
+      },
+      "ll": {
+        "kind": "channel",
+        "channel": "pulse"
+      }
+    },
+    "mechanisms": {
+      "pulse_pair": {
+        "trigger": [
+          "press",
+          "pair"
+        ],
+        "consumer": [
+          "press",
+          "run"
+        ],
+        "channel": "pulse"
+      },
+      "cooldown": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "steps": 2
+      },
+      "ordered_start": {
+        "sequence": [
+          "run",
+          "run",
+          "run",
+          "run"
+        ],
+        "conditions": [
+          [
+            "control",
+            "a",
+            "target"
+          ],
+          [
+            "control",
+            "b",
+            "target"
+          ]
+        ]
+      },
+      "coupling": {
+        "trigger": [
+          "set",
+          "a"
+        ],
+        "source": "a",
+        "target": "b",
+        "offset": 0,
+        "modulus": 4
+      },
+      "limited_use": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "count": 4
+      }
+    }
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "parent": "T2-004",
+  "wave3": "harder",
+  "added_mechanism": "limited_use"
+}

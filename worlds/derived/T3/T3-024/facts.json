@@ -1,0 +1,128 @@
+[
+  {
+    "id": "F1",
+    "type": "quantity",
+    "required": true,
+    "statement": "S and D remain in recipes but must have a charge, which is consumed.",
+    "quiz": {
+      "question": "Which partner should be selected?",
+      "options": {
+        "A": "One with a positive charge.",
+        "B": "One with zero charges.",
+        "C": "Either, even if both have no charge.",
+        "D": "Only a cold one.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "quantity",
+    "required": true,
+    "statement": "Two Z react with one charged partner to produce two N.",
+    "quiz": {
+      "question": "How many Z are consumed per final reaction?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Three.",
+        "D": "Eight.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine H, E, J or G with a charged partner to obtain E, J, G or Z, respectively.",
+    "quiz": {
+      "question": "How do later intermediates reach N?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 8 N lights all marks.",
+    "quiz": {
+      "question": "How many N must you make?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Ten.",
+        "D": "Eight.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 8 N impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Keep it for the listed recipes.",
+        "B": "Drop a unit before every reaction.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Heating S or D permanently transforms that partner into H.",
+    "quiz": {
+      "question": "What does heating S or D do?",
+      "options": {
+        "A": "Restores its charges.",
+        "B": "Permanently turns it into H.",
+        "C": "Only changes its temperature.",
+        "D": "Adds its charges to another partner.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "danger",
+    "required": true,
+    "statement": "When partner loss leaves insufficient charges to finish eight N, the life ends.",
+    "quiz": {
+      "question": "What happens when remaining partner charges cannot finish eight N?",
+      "options": {
+        "A": "The life ends.",
+        "B": "Charges regenerate.",
+        "C": "The final quota decreases.",
+        "D": "Heating the source restores a partner.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

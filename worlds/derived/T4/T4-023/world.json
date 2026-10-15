@@ -1,0 +1,76 @@
+{
+  "id": "T4-023",
+  "theme": "T4",
+  "version": 1,
+  "mechanics": [
+    "initialization",
+    "group_transfer",
+    "route_binding",
+    "commit"
+  ],
+  "life": 13,
+  "actions_help": "Actions: russ | mokv <r> <0|1|2> | vamb; r: listed row",
+  "milestones": [
+    "Initialize session",
+    "First record operation",
+    "Half the record operations",
+    "All required record operations",
+    "Finalize the resulting store or output"
+  ],
+  "skin": {
+    "init": "russ",
+    "move": "mokv",
+    "commit": "vamb",
+    "records": [
+      "zono",
+      "rimb",
+      "darg",
+      "verk",
+      "lavb",
+      "ditr",
+      "nenz",
+      "bivl",
+      "muvp",
+      "gogs",
+      "zugi",
+      "nobl"
+    ]
+  },
+  "params": {
+    "task": "route",
+    "commands": [
+      "init",
+      "move",
+      "commit"
+    ],
+    "modes": [
+      0,
+      1
+    ],
+    "edit_mode": 1,
+    "finish_mode": 0,
+    "explain": true
+  },
+  "instances": [
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611,
+    612,
+    613,
+    614,
+    615,
+    616
+  ],
+  "distinct_from": "Derived from T4-003: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+  "parent": "T4-003",
+  "wave": 4,
+  "wave3": "explain"
+}

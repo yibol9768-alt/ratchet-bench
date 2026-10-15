@@ -1,0 +1,1 @@
+Run russ first. For every row whose X equals @, run mokv with its name and its Y to stage that group move. Leave other rows alone. A destination other than Y ends life after initialization. When all matches are staged, run vamb to apply them.

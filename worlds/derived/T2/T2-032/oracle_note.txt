@@ -1,0 +1,1 @@
+Keep rimk at 1. The rigv states off/dim/bright/blink mean toge 0/1/2/3. Before each press, match toge to rigv. Press vedr, tapb, sagt, then dild to light all marks. After each, wait three moves without changing toge. Press bezn after sagt and before dild or everything stops.

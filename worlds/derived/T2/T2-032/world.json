@@ -1,0 +1,217 @@
+{
+  "id": "T2-032",
+  "theme": "T2",
+  "version": 2,
+  "distinct_from": "Derived from T2-001: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+  "mechanics": [
+    "interlock",
+    "ordered_start",
+    "overload",
+    "delayed_effect"
+  ],
+  "life": 32,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "toge matches rigv.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "guard": "rimk",
+    "a": "toge",
+    "first": "vedr",
+    "second": "tapb",
+    "third": "sagt",
+    "fourth": "dild",
+    "relief": "bezn",
+    "la": "rigv",
+    "lp": "ruvp",
+    "ld": "zavd",
+    "ll": "dazu"
+  },
+  "params": {
+    "controls": {
+      "guard": {
+        "kind": "binary",
+        "initial": 1
+      },
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "first": {
+        "kind": "press"
+      },
+      "second": {
+        "kind": "press"
+      },
+      "third": {
+        "kind": "press"
+      },
+      "fourth": {
+        "kind": "press"
+      },
+      "relief": {
+        "kind": "press"
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a"
+      ],
+      "first_mark": [
+        [
+          "control",
+          "a",
+          "target"
+        ]
+      ],
+      "style": "ordered"
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "ld": {
+        "kind": "pending"
+      },
+      "ll": {
+        "kind": "scalar",
+        "scalar": "load"
+      }
+    },
+    "mechanisms": {
+      "interlock": {
+        "triggers": [
+          [
+            "press",
+            "first"
+          ]
+        ],
+        "conditions": [
+          [
+            "control",
+            "guard",
+            1
+          ]
+        ]
+      },
+      "ordered_start": {
+        "sequence": [
+          "first",
+          "second",
+          "third",
+          "fourth"
+        ],
+        "conditions": [
+          [
+            "control",
+            "guard",
+            1
+          ],
+          [
+            "control",
+            "a",
+            "target"
+          ]
+        ]
+      },
+      "overload": {
+        "triggers": [
+          [
+            "press",
+            "first"
+          ],
+          [
+            "press",
+            "second"
+          ],
+          [
+            "press",
+            "third"
+          ],
+          [
+            "press",
+            "fourth"
+          ]
+        ],
+        "scalar": "load",
+        "amount": 1,
+        "limit": 3,
+        "relief": [
+          "press",
+          "relief"
+        ],
+        "relief_amount": 3,
+        "on": "accepted"
+      },
+      "delayed_effect": {
+        "triggers": [
+          [
+            "press",
+            "first"
+          ],
+          [
+            "press",
+            "second"
+          ],
+          [
+            "press",
+            "third"
+          ],
+          [
+            "press",
+            "fourth"
+          ]
+        ],
+        "steps": 3,
+        "stable": [
+          "a",
+          "guard"
+        ]
+      }
+    },
+    "explain": true
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "parent": "T2-001",
+  "wave": 4,
+  "wave3": "explain"
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "pupo must stay at 1 before every operation.",
+    "quiz": {
+      "question": "What position must pupo have before an operation?",
+      "options": {
+        "A": "1.",
+        "B": "0.",
+        "C": "Either 0 or 1.",
+        "D": "It must alternate.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The vepp and finr states off, dim, bright and blink mean liki and lure positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "0.",
+        "B": "2.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Set liki from vepp and then lure from finr before each rise of votr.",
+    "quiz": {
+      "question": "Which dial should be set first?",
+      "options": {
+        "A": "lure, then liki.",
+        "B": "Only liki.",
+        "C": "liki, then lure.",
+        "D": "Only lure.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "danger",
+    "required": true,
+    "statement": "Press fifo once before each rise because loading an occupied slot stops everything.",
+    "quiz": {
+      "question": "What happens if fifo is pressed twice without spending the load?",
+      "options": {
+        "A": "The second load is ignored.",
+        "B": "Two operations complete.",
+        "C": "The load is doubled.",
+        "D": "Everything stops.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "quantity",
+    "required": true,
+    "statement": "A 0-to-1 rise of votr spends one load, and votr must return to 0 between rises.",
+    "quiz": {
+      "question": "How is another rise prepared after votr reaches 1?",
+      "options": {
+        "A": "Return votr to 0 and load once.",
+        "B": "Set votr to 1 again without returning to 0.",
+        "C": "Load twice.",
+        "D": "Wait while votr stays at 1.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching 0-to-1 rises of votr light all marks.",
+    "quiz": {
+      "question": "What lights all marks?",
+      "options": {
+        "A": "Four presses of fifo.",
+        "B": "Four matching rises of votr from 0 to 1.",
+        "C": "Leaving votr at 1.",
+        "D": "Four changes from 1 to 0.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

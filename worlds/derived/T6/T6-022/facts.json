@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "order",
+    "required": true,
+    "statement": "Greet bekf before giving zobl anything.",
+    "quiz": {
+      "question": "Whose greeting witnesses the gifts?",
+      "options": {
+        "A": "bekf's.",
+        "B": "bitz's.",
+        "C": "zobl's alone.",
+        "D": "Anyone's.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "zobl accepts only panel items as gifts.",
+    "quiz": {
+      "question": "Which ordinary gifts are accepted?",
+      "options": {
+        "A": "Any carried item.",
+        "B": "Only panel items.",
+        "C": "Only the final item.",
+        "D": "Only the rival's stock.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "Fill each panel column from left to right before offering the next column.",
+    "quiz": {
+      "question": "How should the columns be filled?",
+      "options": {
+        "A": "Alternate columns every gift.",
+        "B": "Fill the rightmost first.",
+        "C": "Complete each column from left to right.",
+        "D": "Offer one per column only.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "After filling zobl's panel, ask bitz for fimi.",
+    "quiz": {
+      "question": "What follows the completed panel?",
+      "options": {
+        "A": "Trade with the rival twice.",
+        "B": "Keep exploring gifts.",
+        "C": "Ask the recipient for a panel item.",
+        "D": "Ask bitz for fimi.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Two offers out of panel order or two trades with folb end zobl's relations and the life.",
+    "quiz": {
+      "question": "What ends essential relations?",
+      "options": {
+        "A": "Repeating an out-of-order offer or trading twice with the rival.",
+        "B": "The first witness greeting.",
+        "C": "Giving the next item after completing a column.",
+        "D": "The first accepted panel gift.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

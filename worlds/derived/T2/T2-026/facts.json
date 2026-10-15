@@ -1,0 +1,128 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The lakv and lori states off, dim, bright and blink mean pobd and tods positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Before every nibr press, set pobd from lakv and then tods from lori.",
+    "quiz": {
+      "question": "In what order should the dials be set before nibr?",
+      "options": {
+        "A": "tods first, then pobd.",
+        "B": "pobd from lakv, then tods from lori.",
+        "C": "Set only pobd.",
+        "D": "Set both once at the start.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Press zubm before each nibr operation.",
+    "quiz": {
+      "question": "When is zubm needed?",
+      "options": {
+        "A": "Only once at startup.",
+        "B": "After all four operations.",
+        "C": "Before every nibr operation.",
+        "D": "Only when both lamps are off.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "An accepted nibr consumes the preceding zubm press.",
+    "quiz": {
+      "question": "Can one zubm press supply two accepted nibr operations?",
+      "options": {
+        "A": "Yes, always.",
+        "B": "Yes, if the dials do not change.",
+        "C": "Yes, if the lamps are bright.",
+        "D": "No; each accepted operation consumes it.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Pressing nibr with fewer than 2 intervening moves stops everything.",
+    "quiz": {
+      "question": "What must separate two nibr presses?",
+      "options": {
+        "A": "At least 2 moves.",
+        "B": "No moves.",
+        "C": "One move.",
+        "D": "The dials may be left unchanged instead.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching nibr operations light all marks.",
+    "quiz": {
+      "question": "How many matching nibr operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "danger",
+    "required": true,
+    "statement": "A fifth nibr attempt, effective or not, ends life.",
+    "quiz": {
+      "question": "Which nibr attempts count toward the four-attempt allowance?",
+      "options": {
+        "A": "Only matching attempts.",
+        "B": "Only attempts after an opening press.",
+        "C": "Every attempt, including ineffective ones.",
+        "D": "Only attempts before the first mark.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  }
+]

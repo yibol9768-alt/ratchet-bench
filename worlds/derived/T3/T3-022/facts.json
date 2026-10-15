@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Heating J makes H and K, which can recombine to restore J.",
+    "quiz": {
+      "question": "What does heating J produce?",
+      "options": {
+        "A": "H and K.",
+        "B": "Only H.",
+        "C": "Only K.",
+        "D": "D and B.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "K must remain while H reacts, then all K must be dropped after all H is used.",
+    "quiz": {
+      "question": "When should all K be dropped?",
+      "options": {
+        "A": "Before making any D.",
+        "B": "After all H is used, before making Y.",
+        "C": "After making all G.",
+        "D": "While unprocessed H remains.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine H with B for D, D with B for Y, Y with B for S, and S with B for G.",
+    "quiz": {
+      "question": "How do later intermediates reach G?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 8 G lights all marks.",
+    "quiz": {
+      "question": "How many G must you make?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Ten.",
+        "D": "Eight.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 8 G impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Keep it for the listed recipes.",
+        "B": "Drop a unit before every reaction.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

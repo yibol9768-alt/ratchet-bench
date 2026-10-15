@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "goal",
+    "required": true,
+    "statement": "Both b values must reach 9.",
+    "quiz": {
+      "question": "When is care finished?",
+      "options": {
+        "A": "When both b values reach 9.",
+        "B": "When either b reaches 9.",
+        "C": "When both a values reach 9.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Each reko unit raises the lowest open a by 1, with ties to vidv and a dosing cap of 6.",
+    "quiz": {
+      "question": "Where does a reko unit go?",
+      "options": {
+        "A": "To the highest open a.",
+        "B": "To the lowest open a, with ties to vidv and cap 6.",
+        "C": "To both bodies equally.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "order",
+    "required": true,
+    "statement": "Feed to reach a=5 before phase 0, which removes 1 a then gains 1 b at a=4.",
+    "quiz": {
+      "question": "What reserve should be prepared before a phase 0 beat?",
+      "options": {
+        "A": "a=4, so drain leaves a=3.",
+        "B": "a=6, so drain leaves a=5.",
+        "C": "a=5, so drain leaves a=4 for growth.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "An unfinished body loses 1 b on a phase 0 beat when it does not grow.",
+    "quiz": {
+      "question": "What happens on a missed growth beat before b=9?",
+      "options": {
+        "A": "Lose 1 b, down to 0.",
+        "B": "b freezes.",
+        "C": "Lose all b.",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "exception",
+    "required": true,
+    "statement": "Close a body at b=9; its b never falls and its a freezes.",
+    "quiz": {
+      "question": "What should be done with a completed body?",
+      "options": {
+        "A": "Leave it draining without care.",
+        "B": "Close it; completed b is retained and closed a freezes.",
+        "C": "Its b must keep falling even while closed.",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "Keep a between 1 and 9.",
+    "quiz": {
+      "question": "Which a values must be avoided?",
+      "options": {
+        "A": "Only values above 9.",
+        "B": "Only values below 1.",
+        "C": "Values below 1 or above 9.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  }
+]

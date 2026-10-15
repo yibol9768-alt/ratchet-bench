@@ -131,12 +131,17 @@ class Instance(BaseInstance):
     def _matches(self, actual, expected):
         return actual in self._pool(expected)
 
-    def feedback(self, text, reason):
-        return f"{text} ({reason})" if self.explain and reason else text
+    def explains(self, mechanism):
+        return self.explain is True or (isinstance(self.explain, list)
+                                        and mechanism in self.explain)
 
-    def reject(self, reason):
-        if self.explain and self._rejection is None:
-            self._rejection = reason
+    def feedback(self, text, reason, mechanism="binary_combination"):
+        return f"{text} ({reason})" if self.explains(mechanism) and reason else text
+
+    def reject(self, reason, mechanism="binary_combination"):
+        # Keep the first failed prerequisite even if its mechanism is unlisted.
+        if self._rejection is None:
+            self._rejection = (reason, mechanism)
 
     def _plan(self, recipe, operands):
         """Return a non-mutating consumption plan, or None for an unavailable recipe."""
@@ -164,16 +169,16 @@ class Instance(BaseInstance):
                                   if u.charges >= recipe.get("charge_cost", 1)]
                 if len(candidates) < amount:
                     if "charge_consumption" in self.mechanics and e in recipe.get("charged", []):
-                        self.reject(f"{self.names[a]} needs {recipe.get('charge_cost', 1)} charge")
+                        self.reject(f"{self.names[a]} needs {recipe.get('charge_cost', 1)} charge", "charge_consumption")
                     else:
-                        self.reject(f"this reaction needs {amount} {self.names[a]} units")
+                        self.reject(f"this reaction needs {amount} {self.names[a]} units", "ratio")
                     available = False
                     break
                 chosen = candidates[:amount]
                 condition = recipe.get("temperatures", {}).get(e)
                 if ("thermal_product" in self.mechanics and condition and
                         any(unit.temperature != condition for _, unit in chosen)):
-                    self.reject(f"{self.names[a]} needs to be {condition}")
+                    self.reject(f"{self.names[a]} needs to be {condition}", "thermal_product")
                     available = False
                     break
                 charged = "charge_consumption" in self.mechanics and e in recipe.get("charged", [])
@@ -189,15 +194,15 @@ class Instance(BaseInstance):
                 if not available:
                     missing = next((r for r in recipe.get("requires", []) if not self.items[r]), None)
                     if missing:
-                        self.reject(f"this reaction needs {self.names[missing]} present")
+                        self.reject(f"this reaction needs {self.names[missing]} present", "recipe_interlock")
                     else:
                         present = next(r for r in recipe["absent"] if self.items[r])
-                        self.reject(f"this reaction needs no {self.names[present]} remaining")
+                        self.reject(f"this reaction needs no {self.names[present]} remaining", "recipe_interlock")
             if available and "residue_inhibition" in self.mechanics:
                 available = not any(self.items[r] for r in recipe.get("inhibitors", []))
                 if not available:
                     present = next(r for r in recipe["inhibitors"] if self.items[r])
-                    self.reject(f"{self.names[present]} remains and prevents this reaction")
+                    self.reject(f"{self.names[present]} remains and prevents this reaction", "residue_inhibition")
             if available:
                 return selected, temperatures, debits, contacts
         return None
@@ -218,6 +223,7 @@ class Instance(BaseInstance):
                         return "something shifts"
                     for role, unit, _ in plan[0]:
                         self._remove(role, unit)
+                    self._loss_mechanism = "ruinous_combination"
                     return "something shifts"
         for recipe in self.params.get("recipes", []):
             plan = self._plan(recipe, operands)
@@ -236,7 +242,7 @@ class Instance(BaseInstance):
             resulting = sum(map(len, self.items.values())) - used + sum(n for _, n in outputs)
             if ("capacity_limit" in self.mechanics and
                     resulting > self.params["capacity"]):
-                return self.feedback("nothing happens", f"this reaction needs space for {resulting} units")
+                return self.feedback("nothing happens", f"this reaction needs space for {resulting} units", "capacity_limit")
             for role, unit, retained in plan[0]:
                 if id(unit) in plan[2]:
                     unit.charges -= plan[2][id(unit)]
@@ -249,8 +255,10 @@ class Instance(BaseInstance):
                 self._add(role, count, temperature)
                 self.produced[role] += count
             return "appears: " + ", ".join(f"{self.names[r]} {n}" for r, n in outputs)
-        reason = self._rejection or f"{self.names[operands[0]]} with {self.names[operands[1]]} has no reaction"
-        return self.feedback("nothing happens", reason)
+        reason, mechanism = self._rejection or (
+            f"{self.names[operands[0]]} with {self.names[operands[1]]} has no reaction",
+            "order_sensitive" if "order_sensitive" in self.mechanics else "binary_combination")
+        return self.feedback("nothing happens", reason, mechanism)
 
     def _perform(self, action):
         parts = action.split()
@@ -275,7 +283,7 @@ class Instance(BaseInstance):
         if (split and verb == split["action"] and "capacity_limit" in self.mechanics
                 and sum(map(len, self.items.values())) - 1 + sum(n for _, n in split["outputs"])
                 > self.params["capacity"]):
-            return self.feedback("nothing happens", "this separation needs more space")
+            return self.feedback("nothing happens", "this separation needs more space", "capacity_limit")
         unit.wrapped = False
         unit.temperature = "hot" if verb == "heat" else "cold"
         if "catalyst_regeneration" in self.mechanics:
@@ -305,6 +313,7 @@ class Instance(BaseInstance):
         if "irreversible_degradation" in self.mechanics:
             target = self.params.get("degradation", {}).get(role, {}).get(verb)
             if target:
+                self._loss_mechanism = "irreversible_degradation"
                 self._remove(role, unit)
                 self._add(target, temperature=unit.temperature)
                 self.produced[target] += 1
@@ -321,6 +330,10 @@ class Instance(BaseInstance):
         return "something shifts"
 
     def _apply(self, action):
+        # Material feasibility is shared infrastructure, independent of the
+        # selected milestone/quota mechanic. Do not invent a batch-completion
+        # cause for a drop: only full explain describes an unnamed constraint.
+        self._loss_mechanism = None
         feedback = self._perform(action)
         parts = action.split()
         event = (" ".join(parts) if ((len(parts) == 2 and parts[0] in ("heat", "cool", "drop")
@@ -346,7 +359,9 @@ class Instance(BaseInstance):
                     lost = next((r for r in expired if r in reserve["weights"]), None)
                     reason = (f"{self.names[lost]} expired; too little processing material remains" if lost
                               else f"{event} left too little processing material")
-                    return self.feedback("everything stops", reason)
+                    mechanism = "unstable_item" if lost else self._loss_mechanism
+                    if self.explains(mechanism):
+                        return self.feedback("everything stops", reason, mechanism)
                 return None if feedback is None else "everything stops"
         budget = self.params.get("processing_budget")
         if budget:
@@ -360,7 +375,9 @@ class Instance(BaseInstance):
                     lost = next((r for r in expired if r in budget["partners"]), None)
                     reason = (f"{self.names[lost]} expired; too little processing supply remains" if lost
                               else f"{event} left too little processing supply")
-                    return self.feedback("everything stops", reason)
+                    mechanism = "unstable_item" if lost else self._loss_mechanism
+                    if self.explains(mechanism):
+                        return self.feedback("everything stops", reason, mechanism)
                 return None if feedback is None else "everything stops"
         milestones = self.params.get("milestone_items", [])
         counts = (self.params.get("milestone_counts", [1] * len(milestones))

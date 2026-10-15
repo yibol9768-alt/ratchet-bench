@@ -1,0 +1,128 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The buzu and bifu states off, dim, bright and blink mean luro and fake positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Match both dials to their lamps before raising bolu.",
+    "quiz": {
+      "question": "When should both dials be matched?",
+      "options": {
+        "A": "Only at startup.",
+        "B": "Before each rise of bolu.",
+        "C": "After each rise.",
+        "D": "Only after nenf.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "After each rise, lizt lowers bolu to 0 and permits another rise.",
+    "quiz": {
+      "question": "What prepares another rise after an accepted operation?",
+      "options": {
+        "A": "Leave bolu at 1.",
+        "B": "Set bolu to 1 again.",
+        "C": "Press lizt to lower bolu.",
+        "D": "Press nenf while bolu stays at 1.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "After lizt, press nenf while bolu is 0 to clear load.",
+    "quiz": {
+      "question": "When can nenf clear the load?",
+      "options": {
+        "A": "While bolu is 1.",
+        "B": "Only after all marks light.",
+        "C": "Only before the first rise.",
+        "D": "After lizt, while bolu is 0.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Operations and moves with bolu at 1 add load, and load over 5 stops everything.",
+    "quiz": {
+      "question": "What happens if load rises above 5?",
+      "options": {
+        "A": "Everything stops.",
+        "B": "One mark lights.",
+        "C": "The load resets itself.",
+        "D": "Only nenf is affected.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching 0-to-1 rises of bolu light all marks.",
+    "quiz": {
+      "question": "What lights all marks?",
+      "options": {
+        "A": "Keeping bolu at 1 for four moves.",
+        "B": "Four matching 0-to-1 rises.",
+        "C": "Four lizt presses.",
+        "D": "Four nenf presses.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "danger",
+    "required": true,
+    "statement": "A fifth bolu setting, to either value and effective or not, ends life.",
+    "quiz": {
+      "question": "Which settings count toward the four bolu attempts?",
+      "options": {
+        "A": "Only rises that advance.",
+        "B": "Only settings to 1.",
+        "C": "Both 0 and 1, including ineffective settings.",
+        "D": "Only settings made without physical release.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  }
+]

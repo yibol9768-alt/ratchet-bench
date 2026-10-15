@@ -1,0 +1,1 @@
+The semg states off/dim/bright/blink mean kubn 0/1/2/3. Before each vazi, match kubn to semg and press nenr once. Each nenr adds one charge; each matching vazi spends one. A third unspent charge stops everything. Four matching vazi presses light all marks. Only four vazi attempts are allowed.

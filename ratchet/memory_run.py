@@ -9,13 +9,13 @@ Results: runs/<world>/<model>-memory-<time>/run<r>.json and SUMMARY.json.
 """
 import argparse
 import concurrent.futures as cf
-import json
 import os
 import re
 import time
 
 from ratchet.core import MARKS, load_world
 from ratchet.harness import ASK_MOVE, MAX_BAD, call, grab
+from ratchet.release_io import read_json, write_json
 
 SYSTEM = (
     "You are dropped into an unknown world. Nobody tells you its rules or what you are supposed to achieve. "
@@ -76,22 +76,25 @@ def run(a):
     def one(r):
         done, err = os.path.join(out, f"run{r}.json"), os.path.join(out, f"run{r}-ERROR.json")
         if a.resume and os.path.exists(done):      # keep the runs that finished, redo only the failed ones
-            return [x["milestone"] for x in json.load(open(done))["lives"]]
+            milestones = [x["milestone"] for x in read_json(done)["lives"]]
+            if os.path.exists(err):
+                os.remove(err)
+            return milestones
         if os.path.exists(err):
             os.remove(err)
         try:
             res = play(a, world, r)
         except Exception as e:      # transport failure: record and stop this run, no retry
-            json.dump({"error": repr(e)}, open(os.path.join(out, f"run{r}-ERROR.json"), "w"))
+            write_json(os.path.join(out, f"run{r}-ERROR.json"), {"error": repr(e)})
             print(f"{world.id} run{r} transport error: {e}", flush=True)
             return None
-        json.dump(res, open(os.path.join(out, f"run{r}.json"), "w"), ensure_ascii=False, indent=1)
+        write_json(os.path.join(out, f"run{r}.json"), res)
         return [x["milestone"] for x in res["lives"]]
 
     with cf.ThreadPoolExecutor(max_workers=a.parallel) as pool:
         table = list(pool.map(one, range(a.runs)))
-    json.dump({"world": world.id, "model": a.model, "condition": "memory", "reasoning_effort": a.reasoning_effort,
-               "milestones": table}, open(os.path.join(out, "SUMMARY.json"), "w"), indent=1)
+    write_json(os.path.join(out, "SUMMARY.json"), {"world": world.id, "model": a.model, "condition": "memory", "reasoning_effort": a.reasoning_effort,
+               "milestones": table})
     print(f"{world.id} memory milestones: {table}", flush=True)
 
 

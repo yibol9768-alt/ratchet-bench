@@ -27,6 +27,8 @@ class Instance(CoreInstance):
         super().__init__(spec["life"])
         self.spec = spec
         self.params = spec.get("params", {})
+        self.explain = self.params.get("explain", False)
+        self._ending = self._rejection = None
         self.mechanics = frozenset(spec["mechanics"])
         unknown = self.mechanics.difference(MECHANICS)
         if unknown:
@@ -82,6 +84,20 @@ class Instance(CoreInstance):
     def cfg(self, name):
         return self.params.get(name, {})
 
+    def explains(self, mechanism):
+        return self.explain is True or (isinstance(self.explain, list)
+                                        and mechanism in self.explain)
+
+    def _note(self, mechanism, reason, ending=False):
+        field = "_ending" if ending else "_rejection"
+        if getattr(self, field) is None:
+            setattr(self, field, (mechanism, reason))
+
+    def _feedback(self, text, cause):
+        if cause and self.explains(cause[0]):
+            return f"{text} ({cause[1]})"
+        return text
+
     def _quantities(self):
         return tuple(zip(self.a, self.b, self.c))
 
@@ -121,8 +137,13 @@ class Instance(CoreInstance):
 
     def _deliver(self, resource, quantity, dosed):
         if self.has("timed_uptake") and self.phase != self.cfg("timed_uptake").get("phase", 1):
+            self._note("timed_uptake", f"{self.resources[resource]} needs phase {self.cfg('timed_uptake').get('phase', 1)}")
             return
         allocation = self._allocation(resource, quantity)
+        if not any(allocation):
+            mechanism = "resource_competition" if self.has("resource_competition") else "substitution" if self.has("substitution") else "uptake"
+            self._note(mechanism, f"{self.resources[resource]} has no open recipient" if not any(self.opened)
+                       else f"{self.resources[resource]} supplies no units to an open recipient")
         inhibition = self.cfg("mutual_inhibition").get("amount", 1)
         delta = allocation[:]
         if self.has("reserve_inversion"):
@@ -148,11 +169,18 @@ class Instance(CoreInstance):
             if self.has("saturation") and allocation[i] > 0:
                 self.a[i] = min(self.a[i], self.cfg("saturation").get("cap", 7))
 
-    def _bounds(self):
+    def _bounds(self, mechanism="reserve_bounds"):
         upper = self.cfg("lethal_overdose").get("limit", 9) if self.has("lethal_overdose") else 9
-        if any(a <= 0 or a > upper for a in self.a):
+        breached = next((i for i, a in enumerate(self.a) if a <= 0 or a > upper), None)
+        if breached is not None:
+            if not self.dead:
+                owner = "lethal_overdose" if self.a[breached] > upper and self.has("lethal_overdose") else mechanism
+                self._note(owner, f"{self.bodies[breached]} a left 1..{upper}", ending=True)
             self.dead = True
         if self.has("cumulative_toxicity") and any(c > self.cfg("cumulative_toxicity").get("limit", 6) for c in self.c):
+            if not self.dead:
+                i = next(i for i, c in enumerate(self.c) if c > self.cfg("cumulative_toxicity").get("limit", 6))
+                self._note("cumulative_toxicity", f"{self.bodies[i]} c passed {self.cfg('cumulative_toxicity').get('limit', 6)}", ending=True)
             self.dead = True
 
     def _growth_rules(self):
@@ -164,6 +192,7 @@ class Instance(CoreInstance):
         return band, cost
 
     def _apply(self, action):
+        self._ending = self._rejection = None
         command = self._commands.get(action) if action in self._commands else self._parse(action)
         self.time += 1
         dosed = [False] * self.n
@@ -177,12 +206,13 @@ class Instance(CoreInstance):
                     amount = self.cfg("gate_exchange").get("amount", 1)
                     self.a[i] -= amount
                     self.a[(i + 1) % self.n] += amount
-                    self._bounds()
+                    self._bounds("gate_exchange")
                 self.opened[i] = opening
             elif command[0] == "add":
                 _, resource, quantity = command
                 dose_limit = self.cfg("lethal_overdose").get("dose_limit")
                 if self.has("lethal_overdose") and dose_limit is not None and quantity > dose_limit:
+                    self._note("lethal_overdose", f"{self.resources[resource]} quantity {quantity} passed {dose_limit}", ending=True)
                     self.dead = True
                 else:
                     delay = self.cfg("delayed_effect").get("ticks", 2) if self.has("delayed_effect") else 0
@@ -193,7 +223,8 @@ class Instance(CoreInstance):
             if not self.dead:
                 self._deliver(resource, quantity, dosed)
                 # Separate arrivals cannot conceal a temporary boundary breach.
-                self._bounds()
+                mechanism = next((m for m in ("reserve_transfer", "reserve_inversion", "mutual_inhibition", "lethal_overdose") if self.has(m)), "reserve_bounds")
+                self._bounds(mechanism)
         if self.has("threshold_transition") and not self.dead:
             cfg = self.cfg("threshold_transition")
             for i in range(self.n):
@@ -201,7 +232,7 @@ class Instance(CoreInstance):
                 if high and not self.threshold_high[i]:
                     self.a[i] += cfg.get("jump", 1)
                 self.threshold_high[i] = high
-        self._bounds()
+        self._bounds("threshold_transition" if self.has("threshold_transition") else "reserve_bounds")
         if not self.dead:
             if self.has("closed_recharge"):
                 cfg = self.cfg("closed_recharge")
@@ -220,7 +251,7 @@ class Instance(CoreInstance):
             if beat:
                 drain = self.cfg("periodic_rhythm").get("drain", 1) if self.has("periodic_rhythm") else self.params.get("drain", 0)
                 self.a = [a - drain if self.opened[i] else a for i, a in enumerate(self.a)]
-                self._bounds()
+                self._bounds("periodic_rhythm" if self.has("periodic_rhythm") else "reserve_bounds")
             for i in range(self.n):
                 if self.has("acclimation"):
                     ticks = self.cfg("acclimation").get("ticks", 2)
@@ -241,7 +272,7 @@ class Instance(CoreInstance):
                         self.a[i] -= cost
                         self.b[i] += 1
                         grew[i] = True
-                self._bounds()
+                self._bounds("stage_change" if self.has("stage_change") else "growth_cost")
             if self.has("growth_erosion") and (beat or not self.cfg("growth_erosion").get("on_beat", False)):
                 loss = self.cfg("growth_erosion").get("loss", 1)
                 for i in range(self.n):
@@ -254,10 +285,10 @@ class Instance(CoreInstance):
             self.won = True
         self.history.append(self._quantities())
         if self.dead:
-            return "everything stops"
+            return self._feedback("everything stops", self._ending)
         if self.won:
             return "all marks lit"
-        return None if command is None else "something shifts"
+        return None if command is None else self._feedback("something shifts", self._rejection)
 
     def _state_text(self):
         clock = f"time: {self.time}"

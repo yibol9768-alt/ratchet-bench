@@ -1,0 +1,1 @@
+Heat J to split it into H and K; combining these restores J. Keep K while combining H with B for D. When all H is used, drop all K. Combine D with B for Y, Y with B for S, and S with B for G. Make eight G. Never drop other items.

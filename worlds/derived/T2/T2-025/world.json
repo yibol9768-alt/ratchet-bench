@@ -1,0 +1,171 @@
+{
+  "id": "T2-025",
+  "theme": "T2",
+  "version": 1,
+  "distinct_from": "Derived from T2-003: Fewer than two moves between ring attempts end life.",
+  "mechanics": [
+    "charge_reservoir",
+    "combination_condition",
+    "overload",
+    "lamp_code",
+    "cooldown"
+  ],
+  "life": 20,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "One charge is present.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "a": "kibb",
+    "run": "ring",
+    "load": "mung",
+    "guard": "roza",
+    "aux": "nuta",
+    "spare": "zeps",
+    "la": "dusk",
+    "lp": "futg",
+    "ll": "dugb",
+    "lc": "zogp"
+  },
+  "params": {
+    "controls": {
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "run": {
+        "kind": "press"
+      },
+      "load": {
+        "kind": "press"
+      },
+      "guard": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "aux": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "spare": {
+        "kind": "press"
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a"
+      ],
+      "first_mark": [
+        [
+          "scalar",
+          "stock",
+          1
+        ]
+      ],
+      "style": "charge"
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "ll": {
+        "kind": "code"
+      },
+      "lc": {
+        "kind": "channel",
+        "channel": "mode"
+      }
+    },
+    "mechanisms": {
+      "charge_reservoir": {
+        "trigger": [
+          "press",
+          "load"
+        ],
+        "consumer": [
+          "press",
+          "run"
+        ],
+        "scalar": "stock"
+      },
+      "combination_condition": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "conditions": [
+          [
+            "control",
+            "a",
+            "target"
+          ]
+        ]
+      },
+      "overload": {
+        "triggers": [],
+        "scalar": "stock",
+        "amount": 0,
+        "limit": 2
+      },
+      "lamp_code": {
+        "scalar": "stock",
+        "lamp": "ll",
+        "boundaries": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cooldown": {
+        "trigger": [
+          "press",
+          "run"
+        ],
+        "steps": 2
+      }
+    }
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "parent": "T2-003",
+  "wave3": "harder",
+  "added_mechanism": "cooldown"
+}

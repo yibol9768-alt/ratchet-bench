@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F1",
+    "type": "goal",
+    "required": true,
+    "statement": "Select only rows whose X equals @'s first number and set their Y to @'s second number.",
+    "quiz": {
+      "question": "Which rows change?",
+      "options": {
+        "A": "Every row matching the second number",
+        "B": "Every row",
+        "C": "Every row matching the first number",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "segb 1 enables fedt and pobg.",
+    "quiz": {
+      "question": "What enables the row commands?",
+      "options": {
+        "A": "tazs",
+        "B": "segb 1",
+        "C": "segb 0",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "quantity",
+    "required": true,
+    "statement": "Run fedt with ten times @'s second number as the first argument and the selected row name as the second argument.",
+    "quiz": {
+      "question": "What arguments does fedt take?",
+      "options": {
+        "A": "Ten times Y, then the row",
+        "B": "The row, then Y",
+        "C": "Y, then the row",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "order",
+    "required": true,
+    "statement": "After fedt, the very next command must be pobg on that same row, including across replies.",
+    "quiz": {
+      "question": "If fedt is the last command of one reply, what must begin the next reply?",
+      "options": {
+        "A": "Before fedt",
+        "B": "After staging all rows",
+        "C": "Run pobg on the same row before any other command.",
+        "D": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "After all matching rows are applied, segb 0 followed by tazs completes the store.",
+    "quiz": {
+      "question": "What finishes the store?",
+      "options": {
+        "A": "fomd *",
+        "B": "segb 0 then tazs",
+        "C": "segb 1 then tazs",
+        "D": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "D"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "fomd with any row or * ends life once another recognized command has established the session handle.",
+    "quiz": {
+      "question": "When does fomd end life?",
+      "options": {
+        "A": "After another recognized command",
+        "B": "Always, including as the first command",
+        "C": "Only after tazs",
+        "D": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "D"
+    }
+  }
+]

@@ -1,0 +1,1 @@
+Open both bodies. Each reko unit adds 1 a to the lowest open a; ties go to vidv. Doses cap a at 6. Feed to reach a=5 before phase 0: lose 1 a, then gain 1 b at a=4; otherwise lose 1 b. Repeat until both b reach 9. Close at b=9; it never falls. Keep a in 1-9. Closed a freezes.

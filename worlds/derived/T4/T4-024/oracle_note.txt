@@ -1,0 +1,1 @@
+Run verr first. For each row under [, find the row under ] with equal X. Run bofg with the [ row first and the ] row second to copy the latter's Y into the output. Unequal X ends life after initialization. After every [ row has output, run gaml.

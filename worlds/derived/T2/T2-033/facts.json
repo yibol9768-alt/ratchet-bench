@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The vevk and fepb states off, dim, bright and blink mean zedn and livv positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Match zedn to vevk and livv to fepb before opening each timed operation.",
+    "quiz": {
+      "question": "When should both dials be matched?",
+      "options": {
+        "A": "Only at startup.",
+        "B": "Before opening each operation with fudv.",
+        "C": "After pressing kubu.",
+        "D": "While the timer expires.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Pressing fudv restarts the timer and opens one operation.",
+    "quiz": {
+      "question": "What does fudv do to the timer?",
+      "options": {
+        "A": "Pauses it forever.",
+        "B": "Advances an operation immediately.",
+        "C": "Restarts it.",
+        "D": "Changes the dials.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "quantity",
+    "required": true,
+    "statement": "A matching kubu is accepted after fudv, one wait and then kubu.",
+    "quiz": {
+      "question": "What should follow fudv?",
+      "options": {
+        "A": "Press kubu immediately.",
+        "B": "Wait three times, then press kubu.",
+        "C": "Wait until all marks light.",
+        "D": "Wait once, then press kubu.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Three moves after fudv without an accepted kubu stop everything.",
+    "quiz": {
+      "question": "What happens if three moves pass after fudv without a matching kubu?",
+      "options": {
+        "A": "Everything stops.",
+        "B": "The timer pauses.",
+        "C": "An operation completes automatically.",
+        "D": "The next dial value appears.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching kubu operations light all marks.",
+    "quiz": {
+      "question": "How many matching kubu operations light all marks?",
+      "options": {
+        "A": "One.",
+        "B": "Four.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  }
+]

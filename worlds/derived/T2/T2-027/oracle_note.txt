@@ -1,0 +1,1 @@
+tova and benz off/dim/bright/blink mean surp and gegf 0/1/2/3. Before each sipu, set surp then gegf from those lamps and press mafv. Leave two moves between sipu presses or life ends. Four matched sipu presses finish. Each mafv loads an item spent by matching sipu; reloading before then ends life.

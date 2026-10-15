@@ -1,0 +1,1 @@
+Drop N first to make space. Combine O with T for K and two N; drop both N before continuing. Combine K with T for M, M with T for Y, Y with T for I, and I with T for L. Make eight L. Never drop other items; losing too much material ends the life.

@@ -1,0 +1,191 @@
+{
+  "id": "T2-031",
+  "theme": "T2",
+  "version": 1,
+  "distinct_from": "Derived from T2-007: event-specific explanations for all rejecting or life-ending rules; rules and instances are unchanged.",
+  "mechanics": [
+    "consumable",
+    "coupling",
+    "edge_trigger",
+    "interlock"
+  ],
+  "life": 31,
+  "actions_help": "Actions: press <name> | set <name> <0-3> | wait",
+  "milestones": [
+    "An item is loaded.",
+    "One operation completes.",
+    "Two operations complete.",
+    "Three operations complete.",
+    "Four operations complete."
+  ],
+  "skin": {
+    "a": "liki",
+    "b": "lure",
+    "load": "fifo",
+    "run": "votr",
+    "guard": "pupo",
+    "spare": "vapz",
+    "la": "vepp",
+    "lb": "finr",
+    "lp": "zobt",
+    "ll": "zanr"
+  },
+  "params": {
+    "controls": {
+      "a": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "b": {
+        "kind": "dial",
+        "initial": "different"
+      },
+      "load": {
+        "kind": "press"
+      },
+      "run": {
+        "kind": "binary",
+        "initial": 0
+      },
+      "guard": {
+        "kind": "binary",
+        "initial": 1
+      },
+      "spare": {
+        "kind": "press"
+      }
+    },
+    "scalars": {
+      "load": 0,
+      "age": 0,
+      "stock": 0
+    },
+    "channels": {
+      "mode": 0,
+      "pulse": 0,
+      "armed": 0,
+      "sampled": 0,
+      "confirmed": 0,
+      "latched": 0
+    },
+    "program": {
+      "rounds": 4,
+      "targets": [
+        "a",
+        "b"
+      ],
+      "first_mark": [
+        [
+          "scalar",
+          "stock",
+          1
+        ]
+      ],
+      "style": "edges",
+      "exclude_link": {
+        "b": {
+          "source": "a",
+          "offset": 0
+        }
+      }
+    },
+    "lamps": {
+      "la": {
+        "kind": "target",
+        "control": "a"
+      },
+      "lb": {
+        "kind": "target",
+        "control": "b"
+      },
+      "lp": {
+        "kind": "phase"
+      },
+      "ll": {
+        "kind": "scalar",
+        "scalar": "stock"
+      }
+    },
+    "mechanisms": {
+      "consumable": {
+        "trigger": [
+          "press",
+          "load"
+        ],
+        "consumer": [
+          "set",
+          "run"
+        ],
+        "scalar": "stock",
+        "reject_overwrite": true
+      },
+      "coupling": {
+        "trigger": [
+          "set",
+          "a"
+        ],
+        "source": "a",
+        "target": "b",
+        "offset": 0,
+        "modulus": 4
+      },
+      "edge_trigger": {
+        "trigger": [
+          "set",
+          "run"
+        ],
+        "from": 0,
+        "to": 1,
+        "conditions": [
+          [
+            "control",
+            "a",
+            "target"
+          ],
+          [
+            "control",
+            "b",
+            "target"
+          ]
+        ]
+      },
+      "interlock": {
+        "triggers": [
+          [
+            "set",
+            "run"
+          ]
+        ],
+        "conditions": [
+          [
+            "control",
+            "guard",
+            1
+          ]
+        ]
+      }
+    },
+    "explain": true
+  },
+  "instances": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "parent": "T2-007",
+  "wave": 4,
+  "wave3": "explain"
+}

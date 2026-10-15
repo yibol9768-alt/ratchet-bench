@@ -1,0 +1,128 @@
+[
+  {
+    "id": "F1",
+    "type": "mechanism",
+    "required": true,
+    "statement": "The tonv and poko states off, dim, bright and blink mean maga and muna positions 0, 1, 2 and 3.",
+    "quiz": {
+      "question": "What position does a bright calibration lamp indicate?",
+      "options": {
+        "A": "2.",
+        "B": "0.",
+        "C": "1.",
+        "D": "3.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "Before every zaru press, read the current lamps and set maga from tonv and then muna from poko.",
+    "quiz": {
+      "question": "In what order should the dials be set before zaru?",
+      "options": {
+        "A": "muna first, then maga.",
+        "B": "maga from tonv, then muna from poko.",
+        "C": "Set only maga.",
+        "D": "Set both once at the start.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Press lavp once in each round after setting the dials to make zulr match letp.",
+    "quiz": {
+      "question": "What should follow the two dial settings in each round?",
+      "options": {
+        "A": "Press zaru anyway.",
+        "B": "Change muna.",
+        "C": "Press lavp once to make zulr match letp.",
+        "D": "Wait without changing anything.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "danger",
+    "required": true,
+    "statement": "The maga setting, muna setting and lavp press provide the three intervening actions required between zaru presses.",
+    "quiz": {
+      "question": "What must separate two zaru presses?",
+      "options": {
+        "A": "No moves.",
+        "B": "One move.",
+        "C": "The dials may be left unchanged instead.",
+        "D": "At least 3 moves.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "goal",
+    "required": true,
+    "statement": "Four matching zaru operations light all marks.",
+    "quiz": {
+      "question": "How many matching zaru operations light all marks?",
+      "options": {
+        "A": "Four.",
+        "B": "One.",
+        "C": "Three.",
+        "D": "Five.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F6",
+    "type": "danger",
+    "required": true,
+    "statement": "The fifth zaru press stops everything, even if earlier presses did not advance.",
+    "quiz": {
+      "question": "Which zaru attempts count toward the four-press allowance?",
+      "options": {
+        "A": "Only matching attempts.",
+        "B": "All attempts.",
+        "C": "Only attempts after the first mark.",
+        "D": "Only attempts with zulr bright.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F7",
+    "type": "danger",
+    "required": true,
+    "statement": "A fifth lavp press overloads the stored amount and ends life.",
+    "quiz": {
+      "question": "What happens on the fifth lavp press?",
+      "options": {
+        "A": "The stored amount resets.",
+        "B": "Nothing happens.",
+        "C": "One operation completes.",
+        "D": "The stored amount exceeds its limit and life ends.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  }
+]

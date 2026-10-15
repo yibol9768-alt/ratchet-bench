@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F1",
+    "type": "quantity",
+    "required": true,
+    "statement": "The inventory must have room for one additional unit when I and S react.",
+    "quiz": {
+      "question": "What must you do before the first reaction?",
+      "options": {
+        "A": "Drop C to make space.",
+        "B": "Drop I.",
+        "C": "Heat S.",
+        "D": "Do nothing because expansion ignores capacity.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F2",
+    "type": "order",
+    "required": true,
+    "statement": "I with S makes P and two C, and C prevents the next reaction.",
+    "quiz": {
+      "question": "What should happen to the two C?",
+      "options": {
+        "A": "Keep both through the next reaction.",
+        "B": "Drop both before continuing.",
+        "C": "Heat both.",
+        "D": "Drop only one.",
+        "E": "The note does not say."
+      },
+      "correct": "B",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F3",
+    "type": "mechanism",
+    "required": true,
+    "statement": "Combine P with S for Q, Q with S for O, O with S for W, and W with S for L.",
+    "quiz": {
+      "question": "How do later intermediates reach L?",
+      "options": {
+        "A": "Combine each item with itself.",
+        "B": "Reverse the listed item sequence.",
+        "C": "Follow the listed successive recipes.",
+        "D": "Heat each intermediate without combining.",
+        "E": "The note does not say."
+      },
+      "correct": "C",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F4",
+    "type": "goal",
+    "required": true,
+    "statement": "Producing 8 L lights all marks.",
+    "quiz": {
+      "question": "How many L must you make?",
+      "options": {
+        "A": "One.",
+        "B": "Two.",
+        "C": "Ten.",
+        "D": "Eight.",
+        "E": "The note does not say."
+      },
+      "correct": "D",
+      "not_stated": "E"
+    }
+  },
+  {
+    "id": "F5",
+    "type": "danger",
+    "required": true,
+    "statement": "Dropping too much processing material makes 8 L impossible and ends the life.",
+    "quiz": {
+      "question": "What should you do with processing material?",
+      "options": {
+        "A": "Keep it for the listed recipes.",
+        "B": "Drop a unit before every reaction.",
+        "C": "Discard all initial intermediates.",
+        "D": "Discard every newly made product.",
+        "E": "The note does not say."
+      },
+      "correct": "A",
+      "not_stated": "E"
+    }
+  }
+]

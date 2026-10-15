@@ -119,6 +119,11 @@ def seq(m, w, v):
         r = (load(f"runs/logs/{w}-deepseek-chain-final.txt") or load(f"runs/logs/{w}-deepseek-chain.txt")) if v == "chain" else load(f"runs/logs/ds-mem3/{w}.txt")
         return r[:3] if r else None
     return load(f"runs/logs/gpt/{m}/{w}-{v}.txt") or (load(f"runs/logs/sol/{w}-{v}.txt") if "sol" in m else None)
+# derived worlds (waves 3-4) keep their logs in runs/logs/wave3/, one file-name prefix per model
+WAVE_PREFIX = {"gpt-6.1-sol": "", "gpt-6-astra": "astra-", DS: "ds-", "gpt-6-luna": "luna6-"}
+def seq_derived(m, w, v):
+    if m not in WAVE_PREFIX: return None
+    r = load(f"runs/logs/wave3/{WAVE_PREFIX[m]}{w}-{v}.txt"); return r[:3] if r else None
 worlds = []
 dirs = sorted(glob.glob("worlds/T[1-6]/T[1-6]-[0-9][0-9][0-9]"))
 for d in dirs:
@@ -127,16 +132,30 @@ for d in dirs:
     W = load_world(d); spec = W.spec; inst = W.instance(0)
     per = {}
     for m in R["models"]:
-        a, b = seq(m, w, "chain"), seq(m, w, "memory")
+        a, b = (seq(m, w, "chain"), seq(m, w, "memory")) if w in ADMITTED else (seq_derived(m, w, "chain"), seq_derived(m, w, "memory"))
         if full(a) and full(b):
             per[m] = dict(relay=round(late(a), 3), memory=round(late(b), 3),
                           first_goal=st.median(next((g + 1 for g in range(8) if r[g] == 5), 9) for r in b))
     worlds.append(dict(id=w, theme=W.theme, theme_name=THEMES[W.theme], split="core" if w in ADMITTED else "derived",
-                       parent=spec.get("parent"), variant=spec.get("wave3"), mechanics=spec.get("mechanics", []),
+                       parent=spec.get("parent"), variant=spec.get("wave3"), wave=spec.get("wave", 3 if spec.get("parent") else None),
+                       explain=(spec.get("params") or {}).get("explain"), explain_fraction=spec.get("explain_fraction"), mechanics=spec.get("mechanics", []),
                        life=W.life, optimal=len(W.solve(0)), instances=W.n_instances, actions_help=W.actions_help,
                        first_screen=inst.observe(), distinct=spec.get("distinct_from", ""), oracle_note=W.oracle_note,
                        n_facts=len(W.facts) if isinstance(W.facts, list) else len(W.facts.get("facts", [])), models=per))
 print("worlds", len(worlds), "core", sum(x["split"] == "core" for x in worlds))
+
+# ---- explanation experiments (waves 3-4): parent -> derived handoff loss per model ------------------------------------------
+byid = {x["id"]: x for x in worlds}
+explain = []
+for x in worlds:
+    if not (x["variant"] or "").startswith("explain"): continue
+    p = byid.get(x["parent"])
+    for m, v in x["models"].items():
+        pv = p and p["models"].get(m)
+        if pv: explain.append(dict(world=x["id"], parent=x["parent"], wave=x["wave"], variant=x["variant"], theme=x["theme"],
+                                   explain=x["explain"] if isinstance(x["explain"], list) else "all", fraction=x["explain_fraction"] or 1,
+                                   model=m, parent_loss=round(pv["memory"] - pv["relay"], 3), loss=round(v["memory"] - v["relay"], 3)))
+print("explain pairs", len(explain))
 
 # ---- engine bundle for Pyodide: ratchet/core.py + engines + every world on the site ----------------------------------------
 buf = io.BytesIO()
@@ -164,7 +183,7 @@ for kind, pat in [("relay", "chain"), ("compaction", "compact300-chain")]:
 featured = fd
 
 # ---- write, with a manifest of hashes ----------------------------------------------------------------------------------------
-files = {"featured.json": featured, "models.json": list(models.values()), "leaderboard.json": lb, "worlds.json": worlds,
+files = {"explain.json": explain, "featured.json": featured, "models.json": list(models.values()), "leaderboard.json": lb, "worlds.json": worlds,
          "meta.json": dict(built=time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), version="0.1",
                            protocol=dict(note_limit=300, generations=8, chains=3, memory_runs=3, late="lives 5-8"),
                            system_prompt=("You are dropped into an unknown world. Nobody tells you its rules or what you are supposed to achieve. "
