@@ -166,3 +166,32 @@ pre.code .c { color: var(--faint); } pre.code .p { color: var(--green); user-sel
   .panel > .tag { position: static; display: block; margin: -10px 0 10px; padding: 0; background: none; }
   .ascii { font-size: 6.4px; } h1 { font-size: 21px; }
 }
+
+/* ---- graphical game view (humans play pictures; models get the text) -------------------------------------------------- */
+main.wide { max-width: 1520px; }
+main.wide .play { grid-template-columns: 190px minmax(0, 1fr) 270px; }
+@media (max-width: 1100px) { main.wide .play { grid-template-columns: 1fr; } }
+.scene { line-height: 0; background: #101a29; border-radius: 0 0 var(--r) var(--r); overflow-x: auto; }
+.scene svg { display: block; width: 100%; min-width: 640px; height: auto; max-height: 74vh; }
+.scene.inactive .scene-hit { pointer-events: none; cursor: default; }
+.scene-hit { cursor: pointer; touch-action: none; }
+.scene-hit:hover { filter: brightness(1.15); }
+.scene-hit:focus-visible, .scene-hit.selected { outline: none; filter: drop-shadow(0 0 6px #ffe6a8); }
+.scene-hit.dragging { opacity: .55; }
+.gstatus { padding: 8px 12px; font-size: 14px; min-height: 1.6em; border-top: 1px solid #1e2830; color: #c9d4de; }
+.gstatus .good { color: var(--green); } .gstatus .bad { color: var(--red); }
+#scene-controls { margin-top: 10px; }
+#scene-controls .button-row { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
+#scene-controls .game-control { font: inherit; font-size: 14px; color: var(--fg); background: var(--panel); border: 1px solid var(--line2);
+  padding: 6px 14px; border-radius: var(--r); cursor: pointer; }
+#scene-controls .game-control:hover { border-color: var(--amber); color: var(--amber); }
+#scene-controls .selection-status { margin: 4px 0; font-size: 13px; color: var(--dim); }
+#scene-controls select { font: inherit; background: var(--panel); color: var(--fg); border: 1px solid var(--line2); margin: 0 6px; padding: 4px; }
+details.textview { margin-top: 12px; border: 1px solid var(--line2); border-radius: var(--r); }
+details.textview > summary { cursor: pointer; padding: 6px 10px; color: var(--dim); font-size: 13px; }
+details.textview[open] > summary { border-bottom: 1px solid var(--line2); }
+.filmstrip { display: flex; gap: 8px; align-items: center; margin: 6px 0; font-size: 13px; }
+.filmstrip input[type=range] { flex: 1; accent-color: var(--amber); }
+.earlier .scene svg { min-width: 0; }
+@media (prefers-reduced-motion: reduce) { .scene-hit { transition: none; } }
+.grid2 .scene svg, .scene.small svg { min-width: 0; max-height: 64vh; }

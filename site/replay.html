@@ -11,6 +11,7 @@
   <h1><span class="amber">$</span> ratchet replay <span class="cyan" id="title"></span></h1>
   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:6px">
     <select id="msel" class="btn"></select><select id="wsel" class="btn"></select>
+    <div class="seg" id="view"><button data-v="picture" class="on">picture</button><button data-v="text">text (what the model read)</button></div>
     <span class="dim" style="font-size:13px">keys: <kbd>h</kbd>/<kbd>l</kbd> step · <kbd>[</kbd>/<kbd>]</kbd> life · <kbd>space</kbd> play</span>
   </div>
   <div style="display:flex;gap:10px;align-items:center;margin:12px 0">
@@ -19,9 +20,9 @@
     <span id="pos" class="dim num" style="min-width:10em;text-align:right"></span>
   </div>
   <div class="grid2">
-    <section><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t" id="rbar">relay</span></div><pre id="rscr" class="screen-scroll" style="min-height:420px"></pre></div>
+    <section><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t" id="rbar">relay</span></div><div id="rpic" class="scene"></div><pre id="rscr" class="screen-scroll" style="min-height:420px" hidden></pre></div>
       <div class="note" id="rnote" style="margin-top:10px"></div></section>
-    <section><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t" id="mbar">memory</span></div><pre id="mscr" class="screen-scroll" style="min-height:420px"></pre></div>
+    <section><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t" id="mbar">memory</span></div><div id="mpic" class="scene"></div><pre id="mscr" class="screen-scroll" style="min-height:420px" hidden></pre></div>
       <div id="mtrack" class="lifelog" style="margin-top:10px"></div></section>
   </div>
 </main>

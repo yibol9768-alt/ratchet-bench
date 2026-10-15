@@ -4,9 +4,11 @@
 //   study.html?p=C&w=T2-005&cond=solo&k=3               one life, no note (instance k, as the model's i-th solo life)
 //   study.html?p=C&w=T2-005&cond=oracle&k=3             one life with the designer's note
 //   study.html?p=A&w=T1-001&cond=practice               practice: one life with the designer's note, not scored
+// Participants play the picture (drawn item by item from the text the models read); they never see the text screen.
 // The record (every action with its time) is kept in this browser until the participant downloads it.
 import { data, fmt, qs, param, store } from "../shell.js";
-import { engine, screenHTML } from "../engine.js";
+import { engine } from "../engine.js";
+import { loadRenderer, drawScene, filmstrip, gridKeys } from "../scene.js";
 
 const LIMIT = 300, VERSION = "study-0.1";
 const P = { p: param("p") || "anon", w: (param("w") || "").toUpperCase(), cond: param("cond") || "", k: +(param("k") || 0), g: +(param("g") || 0) };
@@ -26,6 +28,8 @@ let R = store.get(KEY, null);
 if (!R) R = { version: VERSION, participant: P.p, world: W.id, cond: P.cond, k: P.k, g: P.g, note_in: noteIn, lives: [], note_out: null,
               started: null, finished: null, reloads: 0, ua: navigator.userAgent };
 const save = () => store.set(KEY, R);
+// screens of each life, for the earlier-lives viewer (kept apart from the record, which needs only the actions)
+const FR = KEY + ".frames"; let frames = store.get(FR, []); const saveFrames = () => store.set(FR, frames);
 const inst = i => P.cond === "memory" ? 5 * P.k + i : P.cond === "relay" ? 5 * P.k + P.g : P.k;   // same rule as the model protocol
 
 // ---- intro ---------------------------------------------------------------------------------------------------------------------
@@ -39,11 +43,13 @@ qs("#introtxt").innerHTML = `
      from a different situation.</p>` : ""}
   ${noteIn ? `<p>You will receive a note${P.cond === "relay" ? " from the previous player" : ""}.</p>` : ""}
   ${P.cond === "practice" ? `<p class="cyan">This is a practice world: the note you receive states its rules. It is not scored.</p>` : ""}
-  <p class="dim">Please: no pen and paper, no screenshots, no other tabs of this site. Type actions in the box (or click the buttons) and press Enter.
-  Take your time; we record how long each move takes. If the page reloads, it resumes where you were.</p>`;
+  <p>You play by clicking and dragging in the picture, and with the buttons under it${W.theme === "T1" ? " (or the arrow keys / W A S D)" : ""}.
+  Every name and number you need is written in the picture.</p>
+  <p class="dim">Please: no pen and paper, no screenshots, no other tabs of this site. Take your time; we record how long each move takes.
+  If the page reloads, it resumes where you were.</p>`;
 
-const eng = await engine(() => {});
-let cur = null, hist = [], hi = 0;
+const eng = await engine(() => {}); await loadRenderer();
+let cur = null, parsedPrev = null;
 qs("#go").disabled = false; qs("#go").textContent = R.started ? "resume ▸" : "start ▸";
 qs("#go").onclick = () => {
   if (!R.started) R.started = new Date().toISOString(); else R.reloads++;
@@ -53,11 +59,11 @@ qs("#go").onclick = () => {
 };
 
 // ---- one life ------------------------------------------------------------------------------------------------------------------
-function header(r, i) {
-  let h = `<span class="sys">${fmt.esc(sysFor(r))}</span>\n\n`;
-  if (noteIn && i === 0) h += `<span class="act">${P.cond === "relay" ? "note from the previous player" : "note"}›</span> ${fmt.esc(noteIn)}\n\n`;
-  else if (i === 0 && P.cond === "relay" && P.g > 0 && !noteIn) h += `<span class="sys">(the previous player left no note)</span>\n\n`;
-  return h;
+function showNote(i) {
+  const n = i === 0 && noteIn ? noteIn : "";
+  qs("#notep").hidden = !(n || (i === 0 && P.cond === "relay" && P.g > 0));
+  qs("#notein").textContent = n || "(the previous player left no note)";
+  qs("#notep .tag").textContent = P.cond === "relay" ? "note from the previous player" : "note";
 }
 function begin(resume = false) {
   qs("#writer").hidden = true; qs("#next").hidden = true;
@@ -65,24 +71,24 @@ function begin(resume = false) {
   if (i >= LIVES) return P.cond === "relay" && P.g < 7 && R.note_out === null ? writeNote() : finish();
   const r = eng.start("human", W.id, inst(i));
   if (!R.lives[i]) { R.lives[i] = { life: i, inst: r.k, acts: [], t0: Date.now(), mark: 0, end: null }; save(); }
-  const L = R.lives[i]; cur = { L, screen: r.screen, text: header(r, i) + screenHTML(r.screen) };
-  for (const a of L.acts) { const s = eng.step("human", a.a); cur.screen = s.screen; cur.text += `\n\n<span class="act">&gt; ${fmt.esc(a.a)}</span>\n${screenHTML(s.screen)}`; }
-  qs("#screen").innerHTML = cur.text;
-  qs("#tbar").textContent = `${W.id} · life ${i + 1}/${LIVES} · ${r.life} moves`;
-  earlier(); chips(); scroll(); qs("#cmd").disabled = false; qs("#cmd").focus();
+  const L = R.lives[i]; frames[i] = [r.screen];
+  let s1 = r.screen;
+  for (const a of L.acts) { s1 = eng.step("human", a.a).screen; frames[i].push(s1); }
+  saveFrames(); cur = { L, screen: s1 };
+  parsedPrev = drawScene(qs("#scene"), qs("#scene-controls"), W.theme, W.id, s1, W.actions_help, act, null);
+  qs("#tbar").textContent = `${W.id} · life ${i + 1} of ${LIVES} · ${r.life} moves`;
+  qs("#gstatus").innerHTML = `<span class="dim">life ${i + 1} of ${LIVES}</span>`;
+  showNote(i); earlier();
 }
 function act(a) {
-  if (!a || qs("#cmd").disabled) return;
+  if (!a || !cur || cur.L.end) return;
   const L = cur.L, r = eng.step("human", a);
-  L.acts.push({ a, t: Date.now() - L.t0 }); hist.push(a); hi = hist.length;
-  cur.screen = r.screen; cur.text += `\n\n<span class="act">&gt; ${fmt.esc(a)}</span>\n${screenHTML(r.screen)}`;
-  qs("#screen").innerHTML = cur.text; scroll(); chips();
-  L.mark = r.best ?? L.mark;
+  L.acts.push({ a, t: Date.now() - L.t0 }); frames[L.life].push(r.screen); saveFrames();
+  cur.screen = r.screen; L.mark = r.best ?? L.mark;
+  parsedPrev = drawScene(qs("#scene"), qs("#scene-controls"), W.theme, W.id, r.screen, W.actions_help, r.done ? null : act, parsedPrev);
   if (r.done) {
-    L.end = r.won ? "won" : r.dead ? "died" : "out_of_moves"; L.t1 = Date.now(); L.screens = qs("#screen").innerText;
-    qs("#cmd").disabled = true;
-    qs("#screen").innerHTML += `\n\n<span class="${r.won ? "good" : "bad"}">── life ${L.life + 1} over: ${r.won ? "all marks lit" : r.dead ? "a rule ended your life" : "out of moves"} · ${L.mark}/5 marks ──</span>`;
-    scroll();
+    L.end = r.won ? "won" : r.dead ? "died" : "out_of_moves"; L.t1 = Date.now();
+    qs("#gstatus").innerHTML = `<span class="${r.won ? "good" : "bad"}">life ${L.life + 1} over: ${r.won ? "all marks lit" : r.dead ? "a rule ended your life" : "out of moves"} · ${L.mark}/5 marks</span>`;
     if (L.life + 1 < LIVES) { qs("#next").hidden = false; qs("#next").focus(); }
     else if (P.cond === "relay" && P.g < 7) writeNote();
     else { qs("#next").textContent = "finish ▸"; qs("#next").hidden = false; }
@@ -93,10 +99,15 @@ qs("#next").onclick = () => { if (R.lives.length >= LIVES) finish(); else begin(
 function earlier() {
   const done = R.lives.filter(l => l && l.end && P.cond === "memory");
   qs("#earlierp").hidden = !done.length;
-  qs("#earlier").innerHTML = done.map(l => `<details ${l.life === done.length - 1 ? "open" : ""}><summary>life ${l.life + 1}: ${l.mark}/5 marks, ${l.end.replace(/_/g, " ")}</summary><pre>${fmt.esc(l.screens || "")}</pre></details>`).join("");
+  qs("#earlier").innerHTML = done.map(l => `<details ${l.life === done.length - 1 ? "open" : ""} data-l="${l.life}"><summary>life ${l.life + 1}: ${l.mark}/5 marks, ${l.end.replace(/_/g, " ")}</summary><div class="fs"></div></details>`).join("");
+  qs("#earlier").querySelectorAll("details").forEach(d => {
+    const go = () => { const l = +d.dataset.l, fr = frames[l] || []; if (fr.length && !d.dataset.drawn) { d.dataset.drawn = 1;
+      filmstrip(d.querySelector(".fs"), W.theme, W.id, fr, fr.map((_, j) => j === 0 ? "start" : `after move ${j}: ${R.lives[l].acts[j - 1].a}`)); } };
+    d.addEventListener("toggle", go); if (d.open) go();
+  });
 }
 function writeNote() {
-  qs("#writer").hidden = false; qs("#cmd").disabled = true; R.t_note0 = R.t_note0 || Date.now(); save();
+  qs("#writer").hidden = false; R.t_note0 = R.t_note0 || Date.now(); save();
   const t = qs("#notetxt"); t.value = R.note_draft || ""; count(); t.focus();
 }
 function count() { const n = qs("#notetxt").value.length; qs("#count").textContent = `${n} / ${LIMIT}`; R.note_draft = qs("#notetxt").value; save(); }
@@ -118,25 +129,6 @@ async function finish() {
   qs("#cp").onclick = async () => { try { await navigator.clipboard.writeText(body); qs("#cp").textContent = "copied"; } catch { prompt("Copy the record:", body); } };
 }
 
-// ---- input ------------------------------------------------------------------------------------------------------------------------
-const cmd = qs("#cmd");
-function scroll() { const s = qs("#screen"); s.scrollTop = s.scrollHeight; }
-cmd.addEventListener("keydown", e => {
-  if (e.key === "Enter") { e.preventDefault(); const v = cmd.value.trim(); cmd.value = ""; act(v); }
-  else if (e.key === "ArrowUp") { hi = Math.max(0, hi - 1); cmd.value = hist[hi] || ""; e.preventDefault(); }
-  else if (e.key === "ArrowDown") { hi = Math.min(hist.length, hi + 1); cmd.value = hist[hi] || ""; e.preventDefault(); }
-  else if (e.key === "Tab") {
-    e.preventDefault(); const parts = cmd.value.split(" "); const last = parts.pop();
-    const words = [...new Set((W.actions_help + " " + cur.screen).match(/[a-z][a-z0-9_]{1,}/gi) || [])];
-    const hit = words.filter(w => w.startsWith(last)); if (hit.length) { parts.push(hit[0]); cmd.value = parts.join(" ") + " "; }
-  }
-});
-function chips() {
-  const verbs = [...new Set((W.actions_help.replace(/^Actions:\s*/, "").split("|").map(s => s.trim().split(/\s+/)[0])))].filter(Boolean);
-  qs("#chips").innerHTML = verbs.map(v => `<button class="btn" data-v="${fmt.esc(v)}">${fmt.esc(v)}</button>`).join("") +
-    `<span class="faint" style="font-size:12px;align-self:center;margin-left:6px">${fmt.esc(W.actions_help)}</span>`;
-  qs("#chips").querySelectorAll("button").forEach(b => b.onclick = () => {
-    const v = b.dataset.v; const simple = !/[<]/.test((W.actions_help.split("|").find(s => s.trim().startsWith(v)) || ""));
-    if (simple) act(v); else { cmd.value = v + " "; cmd.focus(); }
-  });
-}
+// ---- input: the picture's own controls; arrow keys for grid worlds ---------------------------------------------------------------
+gridKeys(() => W.theme, a => act(a));
+if (param("test") === "1") window.__studyAct = act;      // automated end-to-end tests only

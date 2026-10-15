@@ -1,16 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Play · RATCHET</title>
-<meta name="description" content="Play a RATCHET world in your browser: the same screens and rules the models saw. Hand over through a 300-character note.">
+<meta name="description" content="Play a RATCHET world in your browser as a picture drawn from exactly what the models read. Hand over through a 300-character note.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
 </head><body>
-<main>
+<main class="wide">
   <h1><span class="amber">$</span> ratchet play <span id="wtitle" class="cyan"></span></h1>
-  <p class="dim" style="font-size:13.5px">You see exactly what the models saw: a text screen and a list of actions. Nobody tells you what the lamps mean,
-    what earns a mark, or what ends your life. Eight lives; each starts from a different situation, so only the rules carry over.</p>
+  <p class="dim" style="font-size:13.5px">You play a picture drawn from exactly the text the models read — every item on their screen, nothing more.
+    Nobody tells you what the lamps mean, what earns a mark, or what ends your life. Eight lives; each starts from a different situation,
+    so only the rules carry over. Click and drag in the picture; the text the models see is one click away below it.</p>
   <div class="play">
     <aside>
       <div class="seg" id="mode" style="margin-bottom:10px"><button data-v="relay" class="on">relay</button><button data-v="memory">memory</button></div>
@@ -20,10 +21,16 @@
     <section>
       <div class="term">
         <div class="bar"><i></i><i></i><i></i><span class="t" id="tbar">booting…</span></div>
-        <pre id="screen" class="screen-scroll"><span class="loading" id="boot">loading</span></pre>
-        <div class="cmdline"><span>›</span><input id="cmd" placeholder="type an action, e.g. press dimn   (tab completes, ↑ history)" autocomplete="off" spellcheck="false" disabled></div>
+        <div id="scene" class="scene"><pre class="screen-scroll" style="line-height:1.5"><span class="loading" id="boot">loading</span></pre></div>
+        <div class="gstatus" id="gstatus"></div>
       </div>
-      <div class="actions" id="chips"></div>
+      <div id="scene-controls"></div>
+      <div id="result"></div>
+      <details class="textview" id="textview"><summary>the text the models see · type an action</summary>
+        <pre id="screen" class="screen-scroll"></pre>
+        <div class="cmdline"><span>›</span><input id="cmd" placeholder="type an action, e.g. press dimn   (tab completes, ↑ history)" autocomplete="off" spellcheck="false" disabled></div>
+        <div class="actions" id="chips"></div>
+      </details>
     </section>
     <aside>
       <section class="panel" style="margin-top:0"><span class="tag">life <span id="lifeno">1</span>/8</span>

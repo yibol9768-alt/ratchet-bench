@@ -7,10 +7,8 @@
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
 <style>
-  .study { max-width: 980px; margin: 0 auto; }
-  .study .screen-scroll { max-height: 56vh; }
-  .earlier { max-height: 32vh; overflow: auto; font-size: 12.5px; }
-  .earlier details { margin: 4px 0; } .earlier pre { white-space: pre-wrap; margin: 4px 0 8px 14px; }
+  .study { max-width: 1180px; margin: 0 auto; }
+  .earlier details { margin: 4px 0; font-size: 13px; } .earlier .scene svg { max-height: 46vh; }
   .code-big { font-size: 28px; letter-spacing: 3px; }
 </style>
 </head><body>
@@ -18,14 +16,16 @@
   <h1><span class="amber">$</span> ratchet study <span id="sid" class="cyan"></span></h1>
   <section class="panel" id="intro"><span class="tag">before you start</span><div id="introtxt"></div>
     <p style="margin-top:12px"><button class="btn primary" id="go" disabled>loading the game…</button></p></section>
-  <section class="panel" id="earlierp" hidden><span class="tag">your earlier lives in this world</span><div class="earlier" id="earlier"></div></section>
+  <section class="panel" id="notep" hidden><span class="tag">note</span><div id="notein" class="note"></div></section>
+  <section class="panel" id="earlierp" hidden><span class="tag">your earlier lives in this world</span>
+    <p class="dim" style="font-size:13px;margin:0 0 6px">Every screen of your earlier lives, step by step. Drag the slider to look back.</p><div class="earlier" id="earlier"></div></section>
   <div id="game" hidden>
     <div class="term">
       <div class="bar"><i></i><i></i><i></i><span class="t" id="tbar"></span></div>
-      <pre id="screen" class="screen-scroll"></pre>
-      <div class="cmdline"><span>›</span><input id="cmd" placeholder="type an action and press Enter" autocomplete="off" spellcheck="false"></div>
+      <div id="scene" class="scene"></div>
+      <div class="gstatus" id="gstatus"></div>
     </div>
-    <div class="actions" id="chips"></div>
+    <div id="scene-controls"></div>
     <section class="panel" id="writer" hidden><span class="tag">write a note for the next player</span>
       <p class="dim" style="font-size:13px">The next player meets the same world in a different starting situation and sees only this note (at most 300 characters).</p>
       <textarea class="note-in" id="notetxt" maxlength="300"></textarea><div class="counter" id="count">0 / 300</div>

@@ -1,5 +1,6 @@
 import { shell, data, fmt, qs, param, store } from "../shell.js";
 import { engine, screenHTML } from "../engine.js";
+import { loadRenderer, drawScene, gridKeys } from "../scene.js";
 shell("play");
 
 const LIVES = 8, LIMIT = 300;
@@ -8,7 +9,7 @@ const byId = Object.fromEntries(worlds.map(w => [w.id, w]));
 let W = byId[(param("w") || store.get("play.w", "T2-005")).toUpperCase()] || byId["T2-005"];
 let mode = param("mode") || store.get("play.mode", "relay");
 let S = null;               // game state for the current world: {mode, life, marks[], notes[], log[], history[]}
-let eng = null, hist = [], hi = 0;
+let eng = null, hist = [], hi = 0, parsedPrev = null;
 
 // ---- world list ------------------------------------------------------------------------------------------------------------
 const TN = { T1: "grid", T2: "machine", T3: "craft", T4: "tool", T5: "care", T6: "trade" };
@@ -29,8 +30,8 @@ qs("#mode").querySelectorAll("button").forEach(b => {
 
 // ---- engine boot -----------------------------------------------------------------------------------------------------------
 const boot = qs("#boot");
-try { eng = await engine(msg => { boot.textContent = msg; }); }
-catch (e) { qs("#screen").innerHTML = `<span class="bad">${fmt.esc(e.message)}.</span>\n<span class="sys">The game runs the original Python engine in your browser via Pyodide, which needs one download from cdn.jsdelivr.net.</span>`; throw e; }
+try { eng = await engine(msg => { boot.textContent = msg; }); await loadRenderer(); }
+catch (e) { qs("#scene").innerHTML = `<span class="bad">${fmt.esc(e.message)}.</span>\n<span class="sys">The game runs the original Python engine in your browser via Pyodide, which needs one download from cdn.jsdelivr.net.</span>`; throw e; }
 
 function pick(w) { W = w; store.set("play.w", W.id); history.replaceState(null, "", `?w=${W.id}`); list(); load(); }
 function key() { return `game.${mode}.${W.id}`; }
@@ -57,23 +58,29 @@ function begin() {
     head += prev ? `<span class="act">note from the previous player›</span> ${fmt.esc(prev)}\n\n` : (S.life ? `<span class="sys">(the previous player left no note)</span>\n\n` : "");
   } else if (S.history) head += `<span class="sys">── your earlier lives ──</span>\n${S.history}\n<span class="sys">── life ${S.life + 1} ──</span>\n`;
   qs("#screen").innerHTML = head + screenHTML(r.screen);
+  qs("#result").innerHTML = "";
+  parsedPrev = drawScene(qs("#scene"), qs("#scene-controls"), W.theme, W.id, r.screen, W.actions_help, act, null);
+  qs("#gstatus").innerHTML = mode === "relay" && prev_note() ? `<span class="dim">life ${S.life + 1} of 8 · read the note on the right</span>` : `<span class="dim">life ${S.life + 1} of 8</span>`;
   qs("#tbar").textContent = `${W.id} · life ${S.life + 1}/8 · instance ${r.k} · ${r.life} moves`;
   qs("#lifeno").textContent = S.life + 1;
   const n = qs("#notein"); n.hidden = !(mode === "relay" && prev); n.innerHTML = prev ? `<span class="dim">note you received:</span>\n${fmt.esc(prev)}` : "";
   chips(r.screen); drawLog(); qs("#cmd").focus(); scroll();
 }
+function prev_note() { return S.life === 0 ? (S.shared || "") : S.notes[S.life - 1] || ""; }
 function scroll() { const s = qs("#screen"); s.scrollTop = s.scrollHeight; }
 function act(a) {
   if (!a || qs("#cmd").disabled) return;
   const r = eng.step("human", a); cur.acts.push(a); hist.push(a); hi = hist.length;
   qs("#screen").innerHTML += `\n\n<span class="act">&gt; ${fmt.esc(a)}</span>\n${screenHTML(r.screen)}`;
   cur.screen = r.screen; chips(r.screen); scroll();
+  parsedPrev = drawScene(qs("#scene"), qs("#scene-controls"), W.theme, W.id, r.screen, W.actions_help, r.done ? null : act, parsedPrev);
   if (r.done) end(r);
 }
 function end(r) {
   qs("#cmd").disabled = true;
   const how = r.won ? "all marks lit" : r.dead ? "a rule ended your life" : "out of moves";
   qs("#screen").innerHTML += `\n\n<span class="${r.won ? "good" : "bad"}">── life ${S.life + 1} over: ${how} · ${r.best}/5 marks ──</span>`;
+  qs("#gstatus").innerHTML = `<span class="${r.won ? "good" : "bad"}">life ${S.life + 1} over: ${how} · ${r.best}/5 marks</span>`;
   S.marks[S.life] = r.best; S.log[S.life] = { inst: S.life, acts: cur.acts, mark: r.best, end: how };
   if (mode === "memory") S.history += `${qs("#screen").innerText.split("\n").filter(l => l.startsWith("> ") || l.startsWith("marks")).slice(-12).join("\n")}\n`;
   save(); drawLog(); scroll();
@@ -90,11 +97,15 @@ function finish() {
   qs("#cmd").disabled = true; store.set("done." + W.id, true);
   const late = S.marks.slice(4).reduce((a, b) => a + b, 0) / 4;
   const rows = Object.entries(W.models).map(([m, v]) => `<tr><td class="l">${m}</td><td>${fmt.n(v.relay)}</td><td>${fmt.n(v.memory)}</td></tr>`).join("");
+  qs("#scene-controls").replaceChildren(); qs("#scene").classList.add("inactive");
+  qs("#gstatus").innerHTML = `<span class="good">eight lives done</span>`;
   qs("#screen").innerHTML = `<span class="good">── eight lives done ──</span>\n\nmarks per life: ${S.marks.map(m => `<span class="mk">${m}</span>`).join("  ")}\n` +
     `your score (lives 5–8): <span class="mk">${fmt.n(late)}</span> / 5   <span class="sys">(${mode})</span>\n\n<span class="sys">how the models did on ${W.id} (lives 5–8):</span>`;
   qs("#screen").insertAdjacentHTML("afterend", "");
-  const tb = document.createElement("table"); tb.className = "tbl"; tb.style.margin = "0 14px 14px"; tb.style.width = "calc(100% - 28px)";
-  tb.innerHTML = `<tr><th class="l">model</th><th>relay</th><th>memory</th></tr>${rows}`; qs("#screen").append(tb);
+  const tb = document.createElement("table"); tb.className = "tbl"; tb.style.width = "100%";
+  tb.innerHTML = `<tr><th class="l">model</th><th>relay</th><th>memory</th></tr>${rows}`;
+  qs("#result").innerHTML = `<section class="panel"><span class="tag">result</span><p>marks per life: ${S.marks.map(m => `<b class="amber">${m}</b>`).join(" ")} · your score (lives 5–8): <b class="amber">${fmt.n(late)}</b> / 5 <span class="dim">(${mode})</span></p><p class="dim">how the models did on ${W.id} (lives 5–8):</p></section>`;
+  qs("#result section").append(tb);
   qs("#next").hidden = true; drawLog();
 }
 function drawLog() {
@@ -144,4 +155,5 @@ function chips(screen) {
   });
 }
 
+gridKeys(() => W.theme, a => act(a));
 list(); load();

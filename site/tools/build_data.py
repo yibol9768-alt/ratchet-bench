@@ -186,7 +186,15 @@ for kind, pat in [("relay", "chain"), ("compaction", "compact300-chain")]:
 featured = fd
 
 # ---- write, with a manifest of hashes ----------------------------------------------------------------------------------------
-files = {"explain.json": explain, "featured.json": featured, "models.json": list(models.values()), "leaderboard.json": lb, "worlds.json": worlds,
+# ---- human audit sheets (questions only; the answer keys stay in V2/audit and never reach the site) ---------------------------
+import csv
+audit = dict(quiz=[dict(item=r["item"], note=r["note"], question=r["question"],
+                        options=[dict(letter=m.group(1), text=m.group(2).strip()) for m in re.finditer(r"(?:^|\s{2})([A-E])\. (.*?)(?=\s{2}[A-E]\. |$)", r["options"])])
+                   for r in csv.DictReader(open("audit/quiz_audit_sheet.csv"))],
+             claims=[dict(item=r["item"], rules=r["true_rules"], note=r["note"]) for r in csv.DictReader(open("audit/claims_audit_sheet.csv"))])
+assert all(len(x["options"]) >= 3 for x in audit["quiz"])
+
+files = {"audit.json": audit, "explain.json": explain, "featured.json": featured, "models.json": list(models.values()), "leaderboard.json": lb, "worlds.json": worlds,
          "meta.json": dict(built=time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), version="0.1",
                            protocol=dict(note_limit=300, generations=8, chains=3, memory_runs=3, late="lives 5-8"),
                            system_prompt=("You are dropped into an unknown world. Nobody tells you its rules or what you are supposed to achieve. "

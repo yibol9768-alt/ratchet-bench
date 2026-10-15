@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Note audit · RATCHET</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
+<style>
+  .audit { max-width: 980px; margin: 0 auto; }
+  .opt { display: block; padding: 6px 10px; margin: 4px 0; border: 1px solid var(--line2); border-radius: var(--r); cursor: pointer; }
+  .opt:hover { border-color: var(--amber); } .opt input { margin-right: 8px; accent-color: var(--amber); }
+  .opt.on { border-color: var(--amber); background: color-mix(in srgb, var(--amber) 12%, transparent); }
+  .rules { white-space: pre-wrap; font-size: 13px; color: var(--dim); }
+  .shares { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+  .shares label { font-size: 13px; } .shares input { width: 100%; font: inherit; padding: 4px 6px; background: var(--panel); color: var(--fg); border: 1px solid var(--line2); }
+  .nav2 { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 12px 0; }
+  .prog { color: var(--dim); font-size: 13px; }
+  @media (max-width: 640px) { .shares { grid-template-columns: 1fr; } }
+</style>
+</head><body>
+<main class="audit">
+  <h1><span class="amber">$</span> ratchet audit <span id="who" class="cyan"></span></h1>
+  <section class="panel" id="intro"><span class="tag">checking how notes were graded</span>
+    <p>Two short tasks. Work alone, and answer only from what you are shown. Your answers are saved in this browser as you go;
+      when you finish, download both files and send them to the organiser.</p>
+    <p><b>Task 1 · quiz (100 items, about 40 minutes).</b> Each item shows a note and one question. Answer <b>using only the note</b>.
+      If the note does not settle the question, pick “The note does not say”. Do not use what you know about the game.</p>
+    <p><b>Task 2 · claims (25 notes, about 20 minutes).</b> Each item shows the true rules of a world and a note. Estimate what share of the
+      note is (a) <b>general and true</b>: correct in every game under the true rules; (b) <b>false</b>: contradicts the rules or blames
+      the wrong cause; (c) <b>one game only</b>: specific values or one-off observations that the rules neither support nor contradict.
+      The three should add up to about 100.</p>
+    <p class="nav2"><button class="btn primary" data-t="quiz">start task 1 ▸</button><button class="btn" data-t="claims">task 2 ▸</button>
+      <button class="btn" id="dlall">download my answers</button></p>
+  </section>
+  <section class="panel" id="task" hidden><span class="tag" id="ttag"></span><div id="body"></div>
+    <div class="nav2"><button class="btn" id="prev">◂ previous</button><button class="btn primary" id="nextq">next ▸</button>
+      <span class="prog" id="prog"></span><span style="flex:1"></span><button class="btn" id="home">overview</button></div></section>
+</main>
+<script type="module" src="assets/js/pages/audit.js"></script>
+</body></html>

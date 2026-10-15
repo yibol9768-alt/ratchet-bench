@@ -1,5 +1,6 @@
-import { shell, data, fmt, qs, param, MODEL_SHORT } from "../shell.js";
+import { shell, data, fmt, qs, param, store, MODEL_SHORT } from "../shell.js";
 import { engine, screenHTML } from "../engine.js";
+import { loadRenderer, drawScene } from "../scene.js";
 shell("replay");
 
 const [lb, worlds] = await Promise.all([data("leaderboard"), data("worlds")]);
@@ -27,13 +28,17 @@ function setLife(i) {
   const len = Math.max(...["relay", "memory"].map(k => (track[k][life]?.screens.length || 1)));
   qs("#slider").max = len - 1; step = 0; draw();
 }
+let view = store.get("replay.view", "picture");
 function pane(kind, scr, bar) {
+  const pic = scr === "#rscr" ? "#rpic" : "#mpic";
+  qs(scr).hidden = view !== "text"; qs(pic).hidden = view === "text";
   const L = track[kind][life];
   if (!L) { qs(scr).innerHTML = `<span class="sys">no ${kind} record for this world</span>`; qs(bar).textContent = kind; return; }
   const k = Math.min(step, L.screens.length - 1);
   const acts = L.acts.slice(0, k).slice(-4).map(a => `<span class="act">&gt; ${fmt.esc(a)}</span>`).join("\n");
+  if (view !== "text" && window.RatchetRender) drawScene(qs(pic), null, Wid.slice(0, 2), Wid, L.screens[k]);
   qs(scr).innerHTML = (acts ? acts + "\n\n" : "") + screenHTML(L.screens[k]) + (k === L.screens.length - 1 ? `\n\n<span class="${L.mark === 5 ? "good" : "bad"}">── ${L.end} · ${L.mark}/5 ──</span>` : "");
-  qs(bar).textContent = `${kind} · life ${life + 1}/8 · instance ${L.inst} · move ${k}/${L.acts.length}`;
+  qs(bar).textContent = `${kind} · life ${life + 1}/8 · instance ${L.inst} · move ${k}/${L.acts.length}` + (k ? ` · last action: ${L.acts[k - 1]}` : "") + (k === L.screens.length - 1 ? ` · ${L.end}, ${L.mark}/5` : "");
 }
 function draw() {
   qs("#slider").value = step; pane("relay", "#rscr", "#rbar"); pane("memory", "#mscr", "#mbar");
@@ -58,4 +63,6 @@ document.addEventListener("keydown", e => {
   if (e.key === "h") move(-1); else if (e.key === "l") move(1); else if (e.key === "[") setLife(life - 1); else if (e.key === "]") setLife(life + 1);
   else if (e.key === " ") { e.preventDefault(); toggle(); }
 });
+qs("#view").querySelectorAll("button").forEach(b => { b.classList.toggle("on", b.dataset.v === view); b.onclick = () => { view = b.dataset.v; store.set("replay.view", view); qs("#view").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); draw(); }; });
+await loadRenderer();
 loadModel();

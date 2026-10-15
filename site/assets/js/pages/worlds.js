@@ -1,5 +1,7 @@
 import { shell, data, fmt, qs, param, rowKeys, MODEL_SHORT } from "../shell.js";
 import { screenHTML } from "../engine.js";
+import { loadRenderer, drawScene } from "../scene.js";
+loadRenderer().catch(() => {});
 shell("worlds");
 const [worlds, lb] = await Promise.all([data("worlds"), data("leaderboard")]);
 const TN = { T1: "grid", T2: "machine", T3: "craft", T4: "tool", T5: "care", T6: "trade" };
@@ -34,12 +36,14 @@ function detail(id) {
   const P = w.parent && worlds.find(x => x.id === w.parent);
   const rows = Object.entries(w.models).map(([m, v]) => `<tr><td class="l">${m}</td><td class="amber">${fmt.n(v.relay)}</td><td>${fmt.n(v.memory)}</td><td>${fmt.n(v.memory - v.relay)}</td>${P ? `<td class="dim">${P.models[m] ? fmt.n(P.models[m].memory - P.models[m].relay) : "–"}</td>` : ""}<td class="dim">${v.first_goal === 9 ? "never" : v.first_goal}</td><td class="l"><a href="replay.html?m=${m}&w=${w.id}">replay</a></td></tr>`).join("");
   qs("#dbody").innerHTML = `<div class="grid2"><div>
-      <div class="term"><div class="bar"><i></i><i></i><i></i><span class="t">first screen · instance 0 · ${w.life} moves</span></div><pre>${screenHTML(w.first_screen)}</pre></div>
+      <div class="term"><div class="bar"><i></i><i></i><i></i><span class="t">first screen · instance 0 · ${w.life} moves</span></div><div class="scene" id="dpic"></div>
+        <details class="textview" style="margin:0;border:0;border-top:1px solid var(--line2)"><summary>the text the models read</summary><pre>${screenHTML(w.first_screen)}</pre></details></div>
       <p class="dim" style="font-size:13px;margin-top:8px">${fmt.esc(w.actions_help)}<br>shortest win ${w.optimal} moves · ${w.instances} starting situations · ${w.n_facts} graded facts</p>
       <p><a class="btn primary" href="play.html?w=${w.id}">▸ play ${w.id}</a></p></div>
     <div><table class="tbl"><tr><th class="l">model</th><th>relay</th><th>memory</th><th>loss</th>${P ? `<th>${w.parent} loss</th>` : ""}<th>memory wins at life</th><th></th></tr>${rows}</table>
       <p class="dim" style="font-size:13px;margin-top:12px">${fmt.esc(w.distinct)}</p>
       <p style="margin:6px 0 4px">designer's note <span class="dim">(spoiler — click to read)</span></p><div class="note spoiler" onclick="this.classList.add('shown')">${fmt.esc(w.oracle_note)}</div></div></div>`;
+  loadRenderer().then(() => drawScene(qs("#dpic"), null, w.theme, w.id, w.first_screen)).catch(() => {});
   d.scrollIntoView({ behavior: "smooth" });
 }
 qs("#sort").querySelectorAll("button").forEach(b => b.onclick = () => { sort = b.dataset.v; qs("#sort").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); draw(); });
