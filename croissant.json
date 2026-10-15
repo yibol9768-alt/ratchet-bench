@@ -1,1 +1,318 @@
-{"@context":"https://mlcommons.org/croissant/1.0","name":"RATCHET benchmark","version":"0.1.0","description":"Core worlds shipped in Step 1."}
+{
+ "@context": {
+  "@language": "en",
+  "@vocab": "https://schema.org/",
+  "citeAs": "cr:citeAs",
+  "column": "cr:column",
+  "conformsTo": "dct:conformsTo",
+  "cr": "http://mlcommons.org/croissant/",
+  "data": {
+   "@id": "cr:data",
+   "@type": "@json"
+  },
+  "dataType": {
+   "@id": "cr:dataType",
+   "@type": "@vocab"
+  },
+  "dct": "http://purl.org/dc/terms/",
+  "extract": "cr:extract",
+  "field": "cr:field",
+  "fileObject": "cr:fileObject",
+  "fileProperty": "cr:fileProperty",
+  "fileSet": "cr:fileSet",
+  "format": "cr:format",
+  "includes": "cr:includes",
+  "jsonPath": "cr:jsonPath",
+  "key": "cr:key",
+  "md5": "cr:md5",
+  "path": "cr:path",
+  "recordSet": "cr:recordSet",
+  "references": "cr:references",
+  "regex": "cr:regex",
+  "repeated": "cr:repeated",
+  "replace": "cr:replace",
+  "sc": "https://schema.org/",
+  "separator": "cr:separator",
+  "source": "cr:source",
+  "subField": "cr:subField",
+  "transform": "cr:transform"
+ },
+ "@type": "sc:Dataset",
+ "conformsTo": "http://mlcommons.org/croissant/1.0",
+ "name": "RATCHET",
+ "description": "RATCHET is an interactive benchmark of hidden-rule worlds for measuring what an agent loses when it hands its work to a successor through a short note. It contains 56 core worlds in six themes (grid, machine, craft, tool, care, trade), each with 16 starting situations, a list of graded facts and a designer's note, and 33 derived worlds for analysis (waves 3 and 4), together with per-life results of six models under the Solo, Oracle, Relay, Memory, Compaction relay and Record relay conditions.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "url": "https://ratchet-bench.pages.dev/",
+ "version": "0.1.0",
+ "datePublished": "2026-10-15",
+ "creator": {
+  "@type": "sc:Organization",
+  "name": "RATCHET authors"
+ },
+ "keywords": [
+  "benchmark",
+  "agents",
+  "handoff",
+  "context compaction",
+  "interactive environments",
+  "hidden rules"
+ ],
+ "citeAs": "@misc{ratchet2026, title={Agents Cannot Hand Over What They Have Not Yet Understood}, author={Anonymous}, year={2026}}",
+ "distribution": [
+  {
+   "@type": "cr:FileObject",
+   "@id": "manifest",
+   "name": "worlds/MANIFEST.json",
+   "contentUrl": "worlds/MANIFEST.json",
+   "encodingFormat": "application/json",
+   "description": "One entry per world: id, theme, split (core or derived), parent, mechanisms, life length, optimal solution lengths, file hashes."
+  },
+  {
+   "@type": "cr:FileSet",
+   "@id": "world-files",
+   "name": "world files",
+   "containedIn": {
+    "@id": "manifest"
+   },
+   "encodingFormat": "application/json",
+   "includes": "worlds/*/*/*/*.json",
+   "description": "world.json (rules as engine parameters, instances), facts.json (graded facts with quiz items), ADMISSION.json."
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "lives-csv",
+   "name": "results/lives.csv",
+   "contentUrl": "results/lives.csv",
+   "encodingFormat": "text/csv",
+   "description": "One row per played life: model, condition, note style and limit, sequence and life index, marks reached (0-5)."
+  }
+ ],
+ "recordSet": [
+  {
+   "@type": "cr:RecordSet",
+   "@id": "worlds",
+   "name": "worlds",
+   "description": "The 89 worlds (56 core for the leaderboard, 33 derived for analysis).",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "worlds/id",
+     "name": "id",
+     "description": "World id, e.g. T2-005.",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "manifest"
+      },
+      "extract": {
+       "jsonPath": "$.worlds[*].id"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "worlds/theme",
+     "name": "theme",
+     "description": "Theme T1-T6.",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "manifest"
+      },
+      "extract": {
+       "jsonPath": "$.worlds[*].theme"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "worlds/split",
+     "name": "split",
+     "description": "core (leaderboard) or derived (analysis only).",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "manifest"
+      },
+      "extract": {
+       "jsonPath": "$.worlds[*].split"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "worlds/parent",
+     "name": "parent",
+     "description": "For derived worlds, the core world they change.",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "manifest"
+      },
+      "extract": {
+       "jsonPath": "$.worlds[*].parent"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "worlds/life_length",
+     "name": "life_length",
+     "description": "Moves in one life.",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "manifest"
+      },
+      "extract": {
+       "jsonPath": "$.worlds[*].life_length"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "lives",
+   "name": "lives",
+   "description": "Per-life results used in the paper.",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "lives/model",
+     "name": "model",
+     "description": "Model id.",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "lives-csv"
+      },
+      "extract": {
+       "column": "model"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "lives/reasoning_effort",
+     "name": "reasoning_effort",
+     "description": "Reasoning effort setting, if any.",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "lives-csv"
+      },
+      "extract": {
+       "column": "reasoning_effort"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "lives/world",
+     "name": "world",
+     "description": "World id.",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "lives-csv"
+      },
+      "extract": {
+       "column": "world"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "lives/condition",
+     "name": "condition",
+     "description": "solo, oracle, relay, memory, or a relay variant.",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "lives-csv"
+      },
+      "extract": {
+       "column": "condition"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "lives/note_style",
+     "name": "note_style",
+     "description": "Note style for relay variants.",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "lives-csv"
+      },
+      "extract": {
+       "column": "note_style"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "lives/note_limit",
+     "name": "note_limit",
+     "description": "Note limit in characters for relay variants.",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "lives-csv"
+      },
+      "extract": {
+       "column": "note_limit"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "lives/sequence",
+     "name": "sequence",
+     "description": "Chain or run index.",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "lives-csv"
+      },
+      "extract": {
+       "column": "sequence"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "lives/life",
+     "name": "life",
+     "description": "Life (generation) index, 1-based.",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "lives-csv"
+      },
+      "extract": {
+       "column": "life"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "lives/marks",
+     "name": "marks",
+     "description": "Marks reached in the life, 0-5.",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "lives-csv"
+      },
+      "extract": {
+       "column": "marks"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

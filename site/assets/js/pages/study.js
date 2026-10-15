@@ -121,11 +121,18 @@ async function finish() {
   const body = JSON.stringify(R, null, 1);
   const h = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(body)))].map(b => b.toString(16).padStart(2, "0")).join("");
   const code = h.slice(0, 8).toUpperCase(), name = `ratchet-study-${P.p}-${W.id}-${P.cond}-k${P.k}-g${P.g}.json`;
+  const hand = P.cond === "relay" && R.note_out !== null ? btoa(unescape(encodeURIComponent(R.note_out))) : "";
   qs("#donetxt").innerHTML = `<p>Thank you. Your completion code:</p><p class="amber code-big">${code}</p>
-    <p>Please download your record and send it to the organiser, together with the code.</p>
+    <p><a class="btn primary" href="human.html?p=${encodeURIComponent(P.p)}">◂ back to your task list</a></p>
+    ${hand ? `<p>Hand-off code for the next player in this chain (it carries your note; your task list shows it too):</p>
+      <p style="display:flex;gap:6px"><input readonly value="${hand}" style="flex:1;font:inherit;font-size:12px;padding:4px 6px;background:var(--panel);color:var(--fg);border:1px solid var(--line2)">
+      <button class="btn" id="cph">copy</button></p>` : ""}
+    <p class="dim" style="font-size:13px">Your record is saved in this browser and included when you download your results from the task list.
+      You can also download this one session on its own:</p>
     <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" id="dl">download record</button><button class="btn" id="cp">copy record to clipboard</button></p>
     <p class="dim" style="font-size:13px">marks per life: ${R.lives.map(l => l.mark).join(" ")}</p>`;
   qs("#dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([body], { type: "application/json" })); a.download = name; a.click(); };
+  if (hand) qs("#cph").onclick = async () => { try { await navigator.clipboard.writeText(hand); qs("#cph").textContent = "copied"; } catch {} };
   qs("#cp").onclick = async () => { try { await navigator.clipboard.writeText(body); qs("#cp").textContent = "copied"; } catch { prompt("Copy the record:", body); } };
 }
 

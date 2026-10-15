@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human study · RATCHET</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0d10'/><path d='M3 12 L8 4 L13 12' stroke='%23ffb000' stroke-width='2' fill='none'/></svg>">
+<style>
+  .hub { max-width: 980px; margin: 0 auto; }
+  .task { display: grid; grid-template-columns: 28px 1fr auto; gap: 10px; align-items: center; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+  .task .st { font-size: 18px; text-align: center; } .task .st.done { color: var(--green); } .task .st.todo { color: var(--faint); }
+  .task .what { font-size: 14px; } .task .what small { color: var(--dim); display: block; font-size: 12.5px; }
+  .handoff { display: flex; gap: 6px; margin-top: 6px; } .handoff input { flex: 1; font: inherit; font-size: 12px; padding: 4px 6px; background: var(--panel); color: var(--fg); border: 1px solid var(--line2); }
+  .idbox { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; } .idbox input { font: inherit; font-size: 18px; width: 6em; padding: 4px 8px; background: var(--panel); color: var(--fg); border: 1px solid var(--amber); }
+  .q label { display: block; margin: 10px 0 4px; } .q textarea, .q select { width: 100%; font: inherit; font-size: 13px; background: var(--panel); color: var(--fg); border: 1px solid var(--line2); padding: 6px; }
+  .q textarea { min-height: 4em; }
+</style>
+</head><body>
+<main class="hub">
+  <h1><span class="amber">$</span> ratchet human-study <span id="who" class="cyan"></span></h1>
+  <section class="panel" id="login"><span class="tag">who are you</span>
+    <p>Enter the participant code you were given (for example <b>A</b>). Always use this same browser on this computer: your progress is kept in it.</p>
+    <div class="idbox"><input id="pid" maxlength="12" autocomplete="off" spellcheck="false" placeholder="A"><button class="btn primary" id="enter">enter ▸</button></div>
+  </section>
+  <div id="hub" hidden>
+    <section class="panel"><span class="tag">how it works</span>
+      <p>You play unknown worlds in your browser, as pictures. Nobody tells you the rules or the goal. Work alone; no pen and paper, no screenshots,
+        and please do not open the other pages of this site (they give the rules away). Do the tasks in order; you can stop and come back any time.</p>
+      <p class="dim" style="font-size:13px">About 6 hours in total, split as you like. When everything is done, use the button at the bottom to download one file and send it to the organiser.</p>
+    </section>
+    <section class="panel"><span class="tag">your tasks</span><div id="tasks"></div></section>
+    <section class="panel q"><span class="tag">last: a few questions</span><div id="questions"></div></section>
+    <section class="panel"><span class="tag">send your results</span>
+      <p>When you have finished (or at the end of each day, if you like), download your results and send the file to the organiser. You can download as often as you want; each file contains everything so far.</p>
+      <p><button class="btn primary" id="bundle">download my results</button> <span class="dim" id="bsum"></span></p>
+    </section>
+  </div>
+</main>
+<script type="module" src="assets/js/pages/human.js"></script>
+</body></html>

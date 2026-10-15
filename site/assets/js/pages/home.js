@@ -12,32 +12,36 @@ qs("#stats").innerHTML = `
   <div class="stat"><div class="big">${fmt.pct(maxShare.share[0])}</div><div class="lab">of what ${fmt.esc(maxShare.label)} learns alone is lost when it hands over</div></div>
   <div class="stat"><div class="big">${fmt.pct(lo)}–${fmt.pct(hi)}</div><div class="lab">of the loss comes back when the note's writer may read the full record (two strongest models, hardest worlds)</div></div>`;
 
-// ---- live dual terminal ---------------------------------------------------------------------------------------------------
-const dots = m => `<span class="mk">${"●".repeat(m)}${"○".repeat(5 - m)}</span>`;
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-function play(node, lives) {
-  let g = 0, html = "";
+// ---- live dual view: the picture of each life plays move by move, then its note is typed --------------------------------------
+import("../scene.js").then(async ({ loadRenderer, drawScene }) => {
+  await loadRenderer();
+  const dots = m => `<span class="mk">${"●".repeat(m)}${"○".repeat(5 - m)}</span>`;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const sleep = ms => new Promise(r => setTimeout(r, reduce ? 0 : ms));
-  (async function loop() {
+  async function play(pic, node, title, label, lives) {
     for (;;) {
-      html = ""; node.innerHTML = "";
-      for (g = 0; g < lives.length; g++) {
-        const L = lives[g]; const head = `<span class="sys">life ${g + 1}</span>  ${dots(L.mark)}  <span class="${L.mark === 5 ? "good" : "sys"}">${L.end}</span>\n`;
-        html += head; node.innerHTML = html + "<span class='act'>▋</span>";
-        await sleep(350);
+      for (let g = 0; g < lives.length; g++) {
+        const L = lives[g];
+        node.innerHTML = g ? `<span class="act">note received›</span> ${fmt.esc(lives[g - 1].note || "(none)")}` : `<span class="sys">life 1: no note yet</span>`;
+        for (let k = 0; k < L.frames.length; k += reduce ? L.frames.length - 1 || 1 : 1) {
+          drawScene(pic, null, "T2", "T2-005", L.frames[k]);
+          title.innerHTML = `${label} · life ${g + 1}/8 · move ${k}/${L.acts.length}`;
+          await sleep(k ? 170 : 600);
+        }
+        drawScene(pic, null, "T2", "T2-005", L.frames.at(-1));
+        title.innerHTML = `${label} · life ${g + 1}/8 · ${L.end} ${dots(L.mark)}`;
         if (g === lives.length - 1) break;
-        const note = L.note || "(no note)"; let shown = "";
-        for (let i = 0; i < note.length; i += reduce ? note.length : 3) { shown = note.slice(0, i + 3); node.innerHTML = html + `<span class="act">note›</span> ${fmt.esc(shown)}▋`; await sleep(14); }
-        html += `<span class="act">note›</span> ${fmt.esc(note)}${L.cut ? ' <span class="bad">[cut at 300]</span>' : ""}\n\n`;
-        node.innerHTML = html; node.scrollTop = node.scrollHeight; await sleep(900);
-        // keep only the last two generations on screen
-        const parts = html.split("\n\n"); if (parts.length > 3) html = parts.slice(-3).join("\n\n");
+        const note = L.note || "(no note)";
+        for (let i = 0; i < note.length; i += reduce ? note.length : 4) { node.innerHTML = `<span class="act">note written›</span> ${fmt.esc(note.slice(0, i + 4))}▋`; await sleep(14); }
+        node.innerHTML = `<span class="act">note written›</span> ${fmt.esc(note)}${L.cut ? ' <span class="bad">[cut at 300]</span>' : ""}`;
+        await sleep(1600);
       }
       await sleep(4000);
     }
-  })();
-}
-play(qs("#relay"), feat.relay); play(qs("#compact"), feat.compaction);
+  }
+  play(qs("#relaypic"), qs("#relay"), qs("#relayt"), "relay", feat.relay);
+  play(qs("#compactpic"), qs("#compact"), qs("#compactt"), "compaction relay", feat.compaction);
+});
 
 // ---- themes ---------------------------------------------------------------------------------------------------------------
 const TH = { T1: ["grid", "a tile vanishes after it is crossed once"], T2: ["machine", "lamps show what the dials must be set to"],

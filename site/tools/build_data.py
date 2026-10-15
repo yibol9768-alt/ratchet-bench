@@ -172,12 +172,18 @@ with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
 open("site/py/ratchet.zip", "wb").write(buf.getvalue())
 
 # ---- featured pair for the front page: the same world, Relay vs Compaction relay (paper Figure 1) --------------------------
+FW = load_world("worlds/T2/T2-005")
+def frames(inst, acts):
+    """Every screen of one life, so the front page can draw it without loading the engine."""
+    g = FW.instance(inst); out = [g.observe()]
+    for a in acts: g.step(a); out.append(g.observe())
+    return out
 def chain_lives(d, c=0):
     out = []
     for g in range(8):
         x = json.load(open(f"{d}/chain{c}-gen{g}.json"))
         out.append(dict(g=g, inst=x["instance"], acts=x["actions"], mark=x["milestone"], end=x["end"], note=x.get("note_out") or "",
-                        cut=bool(x.get("note_truncated"))))
+                        cut=bool(x.get("note_truncated")), frames=frames(x["instance"], x["actions"])))
     return out
 fd = dict(world="T2-005", model="gpt-6.1-sol")
 for kind, pat in [("relay", "chain"), ("compaction", "compact300-chain")]:
@@ -194,7 +200,11 @@ audit = dict(quiz=[dict(item=r["item"], note=r["note"], question=r["question"],
              claims=[dict(item=r["item"], rules=r["true_rules"], note=r["note"]) for r in csv.DictReader(open("audit/claims_audit_sheet.csv"))])
 assert all(len(x["options"]) >= 3 for x in audit["quiz"])
 
-files = {"audit.json": audit, "explain.json": explain, "featured.json": featured, "models.json": list(models.values()), "leaderboard.json": lb, "worlds.json": worlds,
+# ---- human study assignments (who plays which world in which condition; no model results) ------------------------------------
+hp = json.load(open("runs/human/plan.json"))
+human_plan = dict(practice=hp["practice"], memory=hp["memory"], chains=hp["chains"])
+
+files = {"human_plan.json": human_plan, "audit.json": audit, "explain.json": explain, "featured.json": featured, "models.json": list(models.values()), "leaderboard.json": lb, "worlds.json": worlds,
          "meta.json": dict(built=time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), version="0.1",
                            protocol=dict(note_limit=300, generations=8, chains=3, memory_runs=3, late="lives 5-8"),
                            system_prompt=("You are dropped into an unknown world. Nobody tells you its rules or what you are supposed to achieve. "

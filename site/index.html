@@ -28,15 +28,16 @@
 
 <div class="grid3" id="stats" style="margin:30px 0 8px"></div>
 
-<section class="panel"><span class="tag">live <span class="dim">— gpt-6.1-sol on world T2-005, real notes, one generation at a time</span></span>
+<section class="panel"><span class="tag">live <span class="dim">— gpt-6.1-sol on world T2-005: real lives, real notes, one generation at a time</span></span>
   <div class="grid2">
-    <div><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t">relay — each writer saw the last note + one life</span></div>
-      <pre id="relay" style="min-height:290px"></pre></div></div>
-    <div><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t">compaction relay — each writer saw the full record</span></div>
-      <pre id="compact" style="min-height:290px"></pre></div></div>
+    <div><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t" id="relayt">relay — each writer saw the last note + one life</span></div>
+      <div class="scene" id="relaypic"></div><pre class="livenote" id="relay"></pre></div></div>
+    <div><div class="term"><div class="bar"><i></i><i></i><i></i><span class="t" id="compactt">compaction relay — each writer saw the full record</span></div>
+      <div class="scene" id="compactpic"></div><pre class="livenote" id="compact"></pre></div></div>
   </div>
   <p class="dim" style="margin:10px 0 0;font-size:13px">Same model, same world, same 300 characters. The only difference: who could read what before writing the note.
-    <a href="replay.html?m=gpt-6.1-sol&w=T2-005">▸ step through every move</a></p>
+    The picture is what a human player sees; the model reads the same screen as text.
+    <a href="replay.html?m=gpt-6.1-sol&w=T2-005">▸ step through every move</a> · <a href="play.html?w=T2-005">▸ play it yourself</a></p>
 </section>
 
 <section class="panel"><span class="tag">how it works</span>

@@ -6,7 +6,7 @@ Checks every page loads without console errors, the leaderboard draws, and the p
 import functools, http.server, os, pathlib, socketserver, sys, threading
 from playwright.sync_api import sync_playwright
 
-PAGES = ["index.html", "leaderboard.html", "worlds.html", "evaluate.html", "paper.html", "audit.html?p=smoke", "study.html?p=smoke&w=T1-010&cond=practice"]
+PAGES = ["index.html", "leaderboard.html", "worlds.html", "evaluate.html", "paper.html", "audit.html?p=smoke", "study.html?p=smoke&w=T1-010&cond=practice", "human.html?p=A"]
 SOLUTION = ['set rapl 1', 'set fogn 2', 'press dimn', 'wait', 'press budo', 'set rapl 2', 'set fogn 0', 'press dimn', 'wait',
             'press budo', 'set rapl 3', 'set fogn 3', 'press dimn', 'wait', 'press budo', 'set rapl 0', 'set fogn 2', 'press dimn',
             'wait', 'press budo']          # world T2-005, instance 0 (ratchet.core.load_world(...).solve(0))

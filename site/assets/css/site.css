@@ -195,3 +195,4 @@ details.textview[open] > summary { border-bottom: 1px solid var(--line2); }
 .earlier .scene svg { min-width: 0; }
 @media (prefers-reduced-motion: reduce) { .scene-hit { transition: none; } }
 .grid2 .scene svg, .scene.small svg { min-width: 0; max-height: 64vh; }
+.livenote { margin: 0; padding: 8px 12px; min-height: 7.5em; font-size: 13px; white-space: pre-wrap; border-top: 1px solid #1e2830; color: #c9d4de; }
