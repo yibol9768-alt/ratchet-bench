@@ -192,7 +192,7 @@ for kind, pat in [("relay", "chain"), ("compaction", "compact300-chain")]:
 featured = fd
 
 # ---- write, with a manifest of hashes ----------------------------------------------------------------------------------------
-# ---- human audit sheets (questions only; the answer keys stay in V2/audit and never reach the site) ---------------------------
+# ---- human audit sheets (questions only; the answer keys stay in Ratchet/audit and never reach the site) ---------------------------
 import csv
 audit = dict(quiz=[dict(item=r["item"], note=r["note"], question=r["question"],
                         options=[dict(letter=m.group(1), text=m.group(2).strip()) for m in re.finditer(r"(?:^|\s{2})([A-E])\. (.*?)(?=\s{2}[A-E]\. |$)", r["options"])])

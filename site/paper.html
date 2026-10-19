@@ -19,10 +19,10 @@
       nothing fails and an agent given a 300-character statement of the rules succeeds. We compare one agent that plays eight lives
       and keeps its whole history with a chain of eight agents that each play one life and inherit a 300-character note.</p>
     <p>All six models we test learn less in the chain: after eight generations it stands where the single agent stood after about
-      four lives. Controlled variants of the chain decompose this <b class="amber">handoff loss</b> into three components: none from
-      changing the agent, a loss from compressing to 300 characters, and, on the worlds where the loss is large, a larger loss from
+      four lives. Controlled variants of the chain decompose this <b class="amber">handoff loss</b> into three components: none we can
+      detect from changing the agent, a loss from compressing to 300 characters, and a loss of similar or larger size from
       compressing repeatedly. When each note is written from the full record of earlier lives instead of from the previous note,
-      the same 300 characters recover 70% to 83% of the loss for the two strongest models. The loss appears in every model we test
+      the same 300 characters recover about half to four-fifths of the loss on the hardest worlds for the two strongest models. The loss appears in every model we test
       and is not alleviated by instructing the writer to record evidence, to revise the inherited note, or to keep a structured ledger.
       When the screen instead names the rule that ended each life, the loss on the hardest worlds disappears.</p>
     <p>In simpler terms, an agent cannot hand over what it has not yet understood: a note holds what its writer has worked out, and

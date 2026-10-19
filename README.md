@@ -36,10 +36,10 @@ of Relay; it is not what the runs cost us.
 | GPT-5.6 Terra | 1.41 | **2.40** | 3.07 | 4.68 | 0.67 [0.45, 0.89] | 40% | 0.056 | 56 |
 | GPT-5.6 Luna | 1.30 | **1.94** | 2.52 | 4.61 | 0.59 [0.35, 0.84] | 48% | 0.019 | 56 |
 | GPT-6 Luna | 1.25 | **1.87** | 2.13 | 4.62 | 0.26 [0.07, 0.46] | 30% | 0.003 | 56 |
-| DeepSeek V4.1 Flash | 1.12 | **1.79** | 2.22 | 4.89 | 0.43 [0.20, 0.65] | 39% | 0.047 | 31 |
+| DeepSeek V4.1 Flash | 1.24 | **1.79** | 2.27 | 4.91 | 0.48 [0.27, 0.69] | 46% | 0.047 | 56 |
 
 Every model loses at the handoff. On the worlds where the loss is largest, letting the writer of each note read the full
-record of earlier lives (Compaction relay) recovers 70–83% of the loss for the two strongest models with the same 300
+record of earlier lives (Compaction relay) recovers about half to four-fifths (44–83%, depending on how those worlds are chosen) of the loss for the two strongest models with the same 300
 characters, and when the screen names the rule that ended a life, the loss disappears.
 
 **Derived worlds (analysis split).** Each derived world copies a core world and changes one thing: when a rule ends a life or
@@ -48,7 +48,7 @@ lives 5–8):
 
 | Derived worlds | Pairs | Parent loss | Derived loss |
 |---|---|---|---|
-| wave 3, every rule named (machine, craft) | 5 | 3.10 | 0.30 |
+| wave 3, every rule named (machine, craft) | 5 | 2.95 | 0.30 |
 | wave 4, every rule named (machine, craft, tool, care, trade) | 7 | 1.93 | 0.15 |
 | wave 4, only one rule named (4 parents, 9 worlds) | 9 | 3.31 | 1.34 |
 

@@ -4,32 +4,32 @@
   "sha256": "9f1fdaeba63fb680"
  },
  "data/explain.json": {
-  "bytes": 8172,
-  "sha256": "ad0cfd97b9ccb65d"
+  "bytes": 16380,
+  "sha256": "492d40d1c59cf364"
  },
  "data/featured.json": {
-  "bytes": 63502,
-  "sha256": "bf5178c219ee749a"
+  "bytes": 93272,
+  "sha256": "99604282f9edac62"
  },
  "data/human_plan.json": {
   "bytes": 469,
-  "sha256": "c51aa40432cc3831"
+  "sha256": "cef4fdeafe31507f"
  },
  "data/leaderboard.json": {
-  "bytes": 10034,
-  "sha256": "86fa0b4987fae785"
+  "bytes": 10088,
+  "sha256": "e17250597d8c97d3"
  },
  "data/meta.json": {
   "bytes": 506,
-  "sha256": "6bfd51793a67351b"
+  "sha256": "763230cae0cb6188"
  },
  "data/models.json": {
-  "bytes": 3036,
-  "sha256": "965f5b80be862b35"
+  "bytes": 3032,
+  "sha256": "0721830b1a7a8ced"
  },
  "data/replays/deepseek-v4.1-flash.json": {
-  "bytes": 479868,
-  "sha256": "5361641e85b442ad"
+  "bytes": 500489,
+  "sha256": "2a4bbfaa269f62b7"
  },
  "data/replays/gpt-5.6-luna.json": {
   "bytes": 536454,
@@ -40,23 +40,23 @@
   "sha256": "331e231729c4a7bf"
  },
  "data/replays/gpt-6-astra.json": {
-  "bytes": 516236,
-  "sha256": "efe38d8280de6e6c"
+  "bytes": 514802,
+  "sha256": "f07023c68638c3e9"
  },
  "data/replays/gpt-6-luna.json": {
   "bytes": 521743,
   "sha256": "c0d7d2966a98a558"
  },
  "data/replays/gpt-6.1-sol.json": {
-  "bytes": 521154,
-  "sha256": "97db361fafb933f7"
+  "bytes": 522067,
+  "sha256": "5cfddc726635d758"
  },
  "data/worlds.json": {
-  "bytes": 118261,
-  "sha256": "c15f9283c74d1aee"
+  "bytes": 126935,
+  "sha256": "7e5c7cdae96284a5"
  },
  "py/ratchet.zip": {
-  "bytes": 241204,
-  "sha256": "54754a109e821eff"
+  "bytes": 252113,
+  "sha256": "c4edcbf63954d0e9"
  }
 }
