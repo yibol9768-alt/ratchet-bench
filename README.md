@@ -1,3 +1,9 @@
+<!-- repository-brand:start -->
+<p align="center"><img src=".github/assets/repository-cover.jpg" alt="RATCHET" width="100%"></p>
+<p align="center"><strong>Interactive evaluation of knowledge handoff between agents.</strong></p>
+<p align="center"><a href="https://github.com/yibol9768-alt/ratchet-bench">Code</a> · <a href="https://github.com/yibol9768-alt/ratchet-bench/issues">Issues</a></p>
+<!-- repository-brand:end -->
+
 <pre>
 ██████╗  █████╗ ████████╗ ██████╗██╗  ██╗███████╗████████╗
 ██╔══██╗██╔══██╗╚══██╔══╝██╔════╝██║  ██║██╔════╝╚══██╔══╝
