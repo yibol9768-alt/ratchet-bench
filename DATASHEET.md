@@ -10,7 +10,7 @@ RATCHET measures how much of what an agent has learned survives that handoff. It
 must be discovered by acting, a fixed protocol that compares a chain of agents linked by notes with a single agent that
 keeps its history, and the per-life results of six models.
 
-**Who created it and who funded it?** Withheld for anonymous review.
+**Who created it and who funded it?** Yibo Liu (Beijing University of Posts and Telecommunications).
 
 ## Composition
 

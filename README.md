@@ -1,7 +1,7 @@
 <!-- repository-brand:start -->
 <p align="center"><img src=".github/assets/repository-cover.jpg" alt="RATCHET" width="100%"></p>
 <p align="center"><strong>Interactive evaluation of knowledge handoff between agents.</strong></p>
-<p align="center"><a href="https://github.com/yibol9768-alt/ratchet-bench">Code</a> · <a href="https://github.com/yibol9768-alt/ratchet-bench/issues">Issues</a></p>
+<p align="center"><a href="https://ratchet-bench.pages.dev">Website</a> · <a href="https://arxiv.org/abs/2611.18642">Paper (arXiv)</a> · <a href="https://github.com/yibol9768-alt/ratchet-bench">Code</a> · <a href="https://github.com/yibol9768-alt/ratchet-bench/issues">Issues</a></p>
 <!-- repository-brand:end -->
 
 <pre>
@@ -27,7 +27,7 @@ situation and sees only the note. RATCHET measures how much of what an agent lea
   the browser on the same engine the models were evaluated on.
 - Per-life results for six models (more than 25,000 lives).
 
-> Status: under review. This repository is private until the preprint is out.
+> **Preprint:** [arXiv:2611.18642](https://arxiv.org/abs/2611.18642) · **Interactive website:** [ratchet-bench.pages.dev](https://ratchet-bench.pages.dev)
 
 ## Results at a glance
 
@@ -152,11 +152,11 @@ setting. We rerun a sample of worlds before adding an entry.
 ## Citation
 
 ```bibtex
-@misc{ratchet2026,
-  title  = {Agents Cannot Hand Over What They Have Not Yet Understood},
-  author = {Anonymous},
-  year   = {2026},
-  note   = {RATCHET benchmark}
+@article{liu2026ratchet,
+  title   = {Agents Cannot Hand Over What They Have Not Yet Understood},
+  author  = {Yibo Liu},
+  journal = {arXiv preprint arXiv:2611.18642},
+  year    = {2026}
 }
 ```
 

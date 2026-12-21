@@ -47,7 +47,7 @@
  "datePublished": "2026-10-15",
  "creator": {
   "@type": "sc:Organization",
-  "name": "RATCHET authors"
+  "name": "Yibo Liu"
  },
  "keywords": [
   "benchmark",
@@ -57,7 +57,7 @@
   "interactive environments",
   "hidden rules"
  ],
- "citeAs": "@misc{ratchet2026, title={Agents Cannot Hand Over What They Have Not Yet Understood}, author={Anonymous}, year={2026}}",
+ "citeAs": "@article{liu2026ratchet, title={Agents Cannot Hand Over What They Have Not Yet Understood}, author={Yibo Liu}, journal={arXiv preprint arXiv:2611.18642}, year={2026}}",
  "distribution": [
   {
    "@type": "cr:FileObject",

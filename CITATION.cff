@@ -4,6 +4,14 @@ title: "RATCHET: Agents Cannot Hand Over What They Have Not Yet Understood"
 type: software
 version: 0.1.0
 authors:
-  - name: "Anonymous"
+  - family-names: "Liu"
+    given-names: "Yibo"
+    affiliation: "Beijing University of Posts and Telecommunications"
+url: "https://ratchet-bench.pages.dev"
+repository-code: "https://github.com/yibol9768-alt/ratchet-bench"
+identifiers:
+  - type: url
+    value: "https://arxiv.org/abs/2611.18642"
+    description: "arXiv preprint"
 license: MIT
 keywords: [benchmark, agents, handoff, memory, compaction, interactive environments]
